@@ -1,0 +1,62 @@
+{
+ "ok": false,
+ "problems": [
+  "only 2 claims listed",
+  "quote not found in source: The Nabataeans built Al-Khazneh, a mausoleum of Nabataean king Aretas IV, in the",
+  "statement without source: Today, Petra is a UNESCO World Heritage Site, one of the New 7 Wonders of the World. (missing)"
+ ],
+ "details": [
+  {
+   "claim": "Al-Khazneh was built in the 1st century AD.",
+   "quote_found": false
+  },
+  {
+   "claim": "Petra was absorbed into the Roman Empire in 106 AD.",
+   "quote_found": true
+  },
+  {
+   "number": "1812",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "7",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "1",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "8",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "6",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "extra_statement": "Petra, the 'Rose City', an ancient marvel.",
+   "verdict": "SUPPORTED"
+  },
+  {
+   "extra_statement": "Founded by the Edomites, it flourished in the 1st century AD.",
+   "verdict": "SUPPORTED"
+  },
+  {
+   "extra_statement": "The Nabataeans built Al-Khazneh, a mausoleum of Nabataean king Aretas IV, in the 1st century AD.",
+   "verdict": "SUPPORTED"
+  },
+  {
+   "extra_statement": "By the 6th century, it was still a thriving religious center, with churches built during the Byzantine era.",
+   "verdict": "SUPPORTED"
+  },
+  {
+   "extra_statement": "Abandoned by the 8th century, rediscovered by Swiss traveler Johann Ludwig Burckhardt in 1812.",
+   "verdict": "SUPPORTED"
+  },
+  {
+   "extra_statement": "Today, Petra is a UNESCO World Heritage Site, one of the New 7 Wonders of the World.",
+   "verdict": "UNCLEAR"
+  }
+ ]
+}

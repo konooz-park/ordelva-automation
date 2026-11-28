@@ -235,6 +235,44 @@
       "status": "researching",
       "pillar": "science",
       "updated": "2026-11-27 23:50"
+    },
+    "20261128-terracotta-army": {
+      "id": "20261128-terracotta-army",
+      "created": "2026-11-28 20:58",
+      "title": "Terracotta Army",
+      "format": "short",
+      "status": "held",
+      "pillar": "history",
+      "updated": "2026-11-28 21:33",
+      "qa_failures": [
+        "narration has 81 words; required 95-160"
+      ]
+    },
+    "20261128-roanoke-colony": {
+      "id": "20261128-roanoke-colony",
+      "created": "2026-11-28 21:33",
+      "title": "Roanoke Colony",
+      "format": "short",
+      "status": "held",
+      "pillar": "history",
+      "updated": "2026-11-28 22:03",
+      "qa_failures": [
+        "narration has 91 words; required 95-160"
+      ]
+    },
+    "20261128-petra": {
+      "id": "20261128-petra",
+      "created": "2026-11-28 22:03",
+      "title": "Petra",
+      "format": "short",
+      "status": "held",
+      "pillar": "history",
+      "updated": "2026-11-28 22:45",
+      "qa_failures": [
+        "only 2 claims listed",
+        "quote not found in source: The Nabataeans built Al-Khazneh, a mausoleum of Nabataean king Aretas IV, in the",
+        "statement without source: Today, Petra is a UNESCO World Heritage Site, one of the New 7 Wonders of the World. (missing)"
+      ]
     }
   },
   "errors": [

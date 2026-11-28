@@ -1,0 +1,38 @@
+{
+ "ok": false,
+ "problems": [
+  "quote not found in source: In 1585, Sir Walter Raleigh sent a military expedition to Roanoke Island, led by",
+  "quote not found in source: Poor supplies and relations with Native tribes led to the colony's abandonment i",
+  "quote not found in source: John White arrived in 1587 with new settlers. The next year, the colony was foun"
+ ],
+ "details": [
+  {
+   "claim": "In 1585, Sir Walter Raleigh sent a military expedition to Roanoke Island, led by Ralph Lane.",
+   "quote_found": false
+  },
+  {
+   "claim": "Poor supplies and relations with Native tribes led to the colony's abandonment in 1586.",
+   "quote_found": false
+  },
+  {
+   "claim": "John White arrived in 1587 with new settlers. The next year, the colony was found deserted.",
+   "quote_found": false
+  },
+  {
+   "claim": "'CROATOAN' was carved on a tree, hinting the settlers may have moved to Croatoan Island.",
+   "quote_found": true
+  },
+  {
+   "number": "1587",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "1585",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "1586",
+   "note": "in source text but not in a cited quote"
+  }
+ ]
+}

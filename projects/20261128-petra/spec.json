@@ -1,0 +1,200 @@
+{
+ "id": "20261128-petra",
+ "format": "short",
+ "title": "Petra",
+ "pillar": "history",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "mystery",
+  "seed": 815
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "Petra, the 'Rose City', an ancient marvel.",
+   "say": "Petra, the Rose City, an ancient marvel.",
+   "scene": {
+    "type": "title",
+    "title": "PETRA",
+    "subtitle": "THE ROSE CITY",
+    "bg": {
+     "type": "image",
+     "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261128-petra/media/1b57c33f0daa.jpg",
+     "note": false
+    }
+   },
+   "sfx": []
+  },
+  {
+   "text": "Founded by the Edomites, it flourished in the 1st century AD.",
+   "say": "Founded by the Edomites, it flourished in the 1st century AD.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261128-petra/media/1b57c33f0daa.jpg",
+    "credit": "JoTB / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The Nabataeans built Al-Khazneh, a mausoleum of Nabataean king Aretas IV, in the 1st century AD.",
+   "say": "The Nabataeans built Al-Khazneh, a mausoleum of Nabataean king Aretas IV, in the 1st century AD.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261128-petra/media/49b116518418.jpg",
+    "credit": "Azurfrog / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Petra was absorbed into the Roman Empire in 106 AD, when Aulus Cornelius Palma Frontonianus was governor of Roman Syria.",
+   "say": "Petra was absorbed into the Roman Empire in 106 AD, when Aulus Cornelius Palma Frontonianus was governor of Roman Syria.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261128-petra/media/528e1a7f4e17.jpg",
+    "credit": "Bernard Gagnon / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "By the 6th century, it was still a thriving religious center, with churches built during the Byzantine era.",
+   "say": "By the 6th century, it was still a thriving religious center, with churches built during the Byzantine era.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261128-petra/media/eb19340d7b3a.jpg",
+    "credit": "Jorge Láscar from Australia / CC BY 2.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Abandoned by the 8th century, rediscovered by Swiss traveler Johann Ludwig Burckhardt in 1812.",
+   "say": "Abandoned by the 8th century, rediscovered by Swiss traveler Johann Ludwig Burckhardt in 1812.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261128-petra/media/99c4f0ea4600.jpg",
+    "credit": "hikinginjordan / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Today, Petra is a UNESCO World Heritage Site, one of the New 7 Wonders of the World.",
+   "say": "Today, Petra is a UNESCO World Heritage Site, one of the New 7 Wonders of the World.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261128-petra/media/f2a613a79b4f.jpg",
+    "credit": "Jean Housen / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Al-Khazneh was built in the 1st century AD.",
+   "quote": "The Nabataeans built Al-Khazneh, a mausoleum of Nabataean king Aretas IV, in the 1st century AD.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Petra"
+   ]
+  },
+  {
+   "claim": "Petra was absorbed into the Roman Empire in 106 AD.",
+   "quote": "In 106, when Aulus Cornelius Palma Frontonianus was governor of Roman Syria, the part of the Arabian Peninsula under the rule of Petra was absorbed into the Roman Empire as part of Arabia Petraea.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Petra"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "Le Triclinium coloré, dans le Wadi al-Farasa à Pétra.",
+   "source": "https://commons.wikimedia.org/wiki/File:20100926_petra150.JPG",
+   "author": "Jean Housen",
+   "licence": "CC BY-SA 3.0"
+  },
+  {
+   "what": "Petra Monastery Trail - Magnificent Views in Petra",
+   "source": "https://commons.wikimedia.org/wiki/File:31_Petra_Monastery_Trail_-_Magnificent_Views_in_Petra_-_panoramio.jpg",
+   "author": "hikinginjordan",
+   "licence": "CC BY-SA 3.0"
+  },
+  {
+   "what": "Soutěska Al-Siq v Petře, Jordánsko",
+   "source": "https://commons.wikimedia.org/wiki/File:Al-Siq_2.jpg",
+   "author": "JoTB",
+   "licence": "CC BY-SA 3.0"
+  },
+  {
+   "what": "Al Deir, \"The Monastery\", a monument closely resembling Al Khazneh though less ornate. It can be accessed climbing a lon",
+   "source": "https://commons.wikimedia.org/wiki/File:Al_Deir_Petra.JPG",
+   "author": "Azurfrog",
+   "licence": "CC BY-SA 3.0"
+  },
+  {
+   "what": "The Petra Church is a Byzantine church in the ancient city of Petra.",
+   "source": "https://commons.wikimedia.org/wiki/File:Bizantine_Church_(12294138186).jpg",
+   "author": "Jorge Láscar from Australia",
+   "licence": "CC BY 2.0"
+  },
+  {
+   "what": "The Great Temple of Petra, Jordan",
+   "source": "https://commons.wikimedia.org/wiki/File:Great_Temple_of_Petra_02.jpg",
+   "author": "Bernard Gagnon",
+   "licence": "CC BY-SA 3.0"
+  }
+ ],
+ "youtube": {
+  "title": "Petra: The Rose City #shorts",
+  "description": "Discover the history of Petra, from its founding by the Edomites to its rediscovery by Swiss traveler Johann Ludwig Burckhardt. #Petra #AncientCities #UNESCOWorldHeritage\n\nSources:\n- https://en.wikipedia.org/wiki/Petra\n\nImage credits (Wikimedia Commons):\n- Jean Housen – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:20100926_petra150.JPG\n- hikinginjordan – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:31_Petra_Monastery_Trail_-_Magnificent_Views_in_Petra_-_panoramio.jpg\n- JoTB – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:Al-Siq_2.jpg\n- Azurfrog – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:Al_Deir_Petra.JPG\n- Jorge Láscar from Australia – CC BY 2.0 – https://commons.wikimedia.org/wiki/File:Bizantine_Church_(12294138186).jpg\n- Bernard Gagnon – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:Great_Temple_of_Petra_02.jpg\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Petra",
+   "AncientCities",
+   "UNESCOWorldHeritage",
+   "Nabataeans",
+   "RomanEmpire",
+   "Rediscovery",
+   "JohannLudwigBurckhardt"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "PETRA",
+   "THE ROSE CITY"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Petra"
+}

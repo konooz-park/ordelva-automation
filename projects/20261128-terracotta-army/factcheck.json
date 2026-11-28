@@ -1,0 +1,69 @@
+{
+ "ok": false,
+ "problems": [
+  "number 2000 in narration not found in sources",
+  "claim UNCLEAR: Each figure has unique facial features. (While the quote mentions variations in uniforms, it does not explicitly state th)",
+  "statement without source: Historians estimate the army dates back to 210-209 BCE, the time of the first emperor's reign. (The quote states that the figures date from approximately the late 200s BCE and )",
+  "statement without source: The Terracotta Army was discovered by farmers who were digging a well near Mount Li, Shaanxi, China. (The quote explicitly mentions that the Terracotta Army was discovered on 29 Marc)",
+  "statement without source: The site has four main pits, with Pit 1 containing the main army, Pit 2 cavalry and infantry, and Pit 3 the command post (The quote describes four main pits and specifies the purpose of each, which supp)",
+  "statement without source: Each figure was originally painted with vibrant colors, but much of the paint has since flaked away. (The quote discusses the original painting of the figures with vibrant colors, wh)"
+ ],
+ "details": [
+  {
+   "claim": "The Terracotta Army was discovered in 1974 by local farmers.",
+   "quote_found": true
+  },
+  {
+   "claim": "The army consists of 8,000 terracotta figures.",
+   "quote_found": true
+  },
+  {
+   "claim": "Each figure has unique facial features.",
+   "quote_found": true
+  },
+  {
+   "claim": "The site has four main pits.",
+   "quote_found": true
+  },
+  {
+   "number": "209",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "2",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "3",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "1",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "210",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "extra_statement": "This army of 8,000 life-sized terracotta warriors was built to protect Emperor Qin Shi Huang in the afterlife.",
+   "verdict": "SUPPORTED"
+  },
+  {
+   "extra_statement": "Historians estimate the army dates back to 210-209 BCE, the time of the first emperor's reign.",
+   "verdict": null
+  },
+  {
+   "extra_statement": "The Terracotta Army was discovered by farmers who were digging a well near Mount Li, Shaanxi, China.",
+   "verdict": null
+  },
+  {
+   "extra_statement": "The site has four main pits, with Pit 1 containing the main army, Pit 2 cavalry and infantry, and Pit 3 the command post.",
+   "verdict": null
+  },
+  {
+   "extra_statement": "Each figure was originally painted with vibrant colors, but much of the paint has since flaked away.",
+   "verdict": null
+  }
+ ]
+}

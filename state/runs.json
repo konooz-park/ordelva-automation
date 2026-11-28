@@ -240,5 +240,32 @@
   "kind": "auto",
   "result": "error",
   "error": "dictionary update sequence element #0 has length 1; 2 is required"
+ },
+ {
+  "date": "2026-11-28",
+  "topic": "Terracotta Army",
+  "format": "short",
+  "kind": "auto",
+  "id": "20261128-terracotta-army",
+  "decision": "hold",
+  "result": "hold"
+ },
+ {
+  "date": "2026-11-28",
+  "topic": "Roanoke Colony",
+  "format": "short",
+  "kind": "auto",
+  "id": "20261128-roanoke-colony",
+  "decision": "hold",
+  "result": "hold"
+ },
+ {
+  "date": "2026-11-28",
+  "topic": "Petra",
+  "format": "short",
+  "kind": "auto",
+  "id": "20261128-petra",
+  "decision": "hold",
+  "result": "hold"
  }
 ]

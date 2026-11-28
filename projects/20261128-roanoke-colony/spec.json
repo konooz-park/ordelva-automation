@@ -1,0 +1,154 @@
+{
+ "id": "20261128-roanoke-colony",
+ "format": "short",
+ "title": "Roanoke Colony",
+ "pillar": "history",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "mystery",
+  "seed": 302
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "In 1585, Sir Walter Raleigh sent a military expedition to Roanoke Island, led by Ralph Lane. They faced shortages and built a fort.",
+   "say": "In 1585, Sir Walter Raleigh sent a military expedition to Roanoke Island, led by Ralph Lane. They faced shortages and built a fort.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261128-roanoke-colony/media/05c8e4fbb94b.jpg",
+    "credit": "William Ludwell Sheppard / Public domain"
+   },
+   "sfx": []
+  },
+  {
+   "text": "Poor supplies and relations with Native tribes led to the colony's abandonment in 1586. A resupply mission by Sir Richard Grenville was delayed, so Lane abandoned the colony and returned to England.",
+   "say": "Poor supplies and relations with Native tribes led to the colony's abandonment in 1586. A resupply mission by Sir Richard Grenville was delayed, so Lane abandoned the colony and returned to England.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261128-roanoke-colony/media/112c800b25fe.jpg",
+    "credit": "Uncredited / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "In 1587, John White arrived with new settlers. The next year, the colony was found deserted. 'CROATOAN' was carved on a tree, hinting the settlers may have moved to Croatoan Island.",
+   "say": "In 1587, John White arrived with new settlers. The next year, the colony was found deserted. 'CROATOAN' was carved on a tree, hinting the settlers may have moved to Croatoan Island.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261128-roanoke-colony/media/e4c32a698432.jpg",
+    "credit": "Engraving by John Parker Davis / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Historians still debate the fate of the Roanoke colonists. Follow ORDELVA for more.",
+   "say": "Historians still debate the fate of the Roanoke colonists. Follow ORDELVA for more.",
+   "scene": {
+    "type": "landscape",
+    "mood": "dawn",
+    "label": "",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In 1585, Sir Walter Raleigh sent a military expedition to Roanoke Island, led by Ralph Lane.",
+   "quote": "In 1585, Sir Walter Raleigh sent a military expedition to Roanoke Island, led by Ralph Lane.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Roanoke_Colony"
+   ]
+  },
+  {
+   "claim": "Poor supplies and relations with Native tribes led to the colony's abandonment in 1586.",
+   "quote": "Poor supplies and relations with Native tribes led to the colony's abandonment in 1586.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Roanoke_Colony"
+   ]
+  },
+  {
+   "claim": "John White arrived in 1587 with new settlers. The next year, the colony was found deserted.",
+   "quote": "John White arrived in 1587 with new settlers. The next year, the colony was found deserted.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Roanoke_Colony"
+   ]
+  },
+  {
+   "claim": "'CROATOAN' was carved on a tree, hinting the settlers may have moved to Croatoan Island.",
+   "quote": "'CROATOAN' was carved on the palisade, which White interpreted to mean that the colonists had relocated to Croatoan Island.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Roanoke_Colony"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "Baptism of Virginia Dare",
+   "source": "https://commons.wikimedia.org/wiki/File:Baptism_of_Virginia_Dare.jpeg",
+   "author": "William Ludwell Sheppard",
+   "licence": "Public domain"
+  },
+  {
+   "what": "An engraved illustration of Secotans fleeing the burning of Aquascogoc in 1585.  English explorers visited several Secot",
+   "source": "https://commons.wikimedia.org/wiki/File:Burning_of_Aquascogoc_1585.jpg",
+   "author": "Uncredited",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Engraving by John Parker Davis, depicting John White finding the ruins of the Roanoke colony in 1590. White's report des",
+   "source": "https://commons.wikimedia.org/wiki/File:Ruins_of_the_English_Settlement_at_Roanoke.jpg",
+   "author": "Engraving by John Parker Davis",
+   "licence": "Public domain"
+  }
+ ],
+ "youtube": {
+  "title": "The Mysterious Fate of the Roanoke Colony #shorts",
+  "description": "Explore the history of the Roanoke Colony, from its establishment by Sir Walter Raleigh to the mysterious disappearance of its settlers. Sources: https://en.wikipedia.org/wiki/Roanoke_Colony\n\nImage credits (Wikimedia Commons):\n- William Ludwell Sheppard – Public domain – https://commons.wikimedia.org/wiki/File:Baptism_of_Virginia_Dare.jpeg\n- Uncredited – Public domain – https://commons.wikimedia.org/wiki/File:Burning_of_Aquascogoc_1585.jpg\n- Engraving by John Parker Davis – Public domain – https://commons.wikimedia.org/wiki/File:Ruins_of_the_English_Settlement_at_Roanoke.jpg\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Roanoke Colony",
+   "Lost Colony",
+   "Sir Walter Raleigh",
+   "Virginia Dare",
+   "Historical Mysteries"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "ROANOKE MYSTERY",
+   "UNRAVELLED"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Roanoke_Colony"
+}
