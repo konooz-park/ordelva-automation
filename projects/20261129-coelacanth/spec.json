@@ -1,0 +1,214 @@
+{
+ "id": "20261129-coelacanth",
+ "format": "short",
+ "title": "Coelacanth",
+ "pillar": "science",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "mystery",
+  "seed": 547
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "In 1938, a fisherman caught a strange creature off South Africa's coast. It was a coelacanth, thought extinct for 66 million years.",
+   "say": "In nineteen thirty-eight, a fisherman caught a strange creature off South Africa's coast. It was a coelacanth, thought extinct for sixty-six million years.",
+   "scene": {
+    "type": "title",
+    "title": "COELACANTH",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": []
+  },
+  {
+   "text": "Two species were discovered: the West Indian Ocean coelacanth and the Indonesian coelacanth.",
+   "say": "Two species were discovered: the West Indian Ocean coelacanth and the Indonesian coelacanth.",
+   "scene": {
+    "type": "title",
+    "title": "COELACANTH",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Found in deep waters, coelacanths are living fossils, retaining traits from ancient times.",
+   "say": "Found in deep waters, coelacanths are living fossils, retaining traits from ancient times.",
+   "scene": {
+    "type": "title",
+    "title": "COELACANTH",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Their unique features include eight fins and a diphycercal tail.",
+   "say": "Their unique features include eight fins and a diphycercal tail.",
+   "scene": {
+    "type": "title",
+    "title": "COELACANTH",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Latimeria chalumnae, the West Indian Ocean coelacanth, was first discovered in 1938.",
+   "say": "Latimeria chalumnae, the West Indian Ocean coelacanth, was first discovered in nineteen thirty-eight.",
+   "scene": {
+    "type": "title",
+    "title": "COELACANTH",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The second species, Latimeria menadoensis, was found in 1997.",
+   "say": "The second species, Latimeria menadoensis, was found in nineteen ninety-seven.",
+   "scene": {
+    "type": "title",
+    "title": "COELACANTH",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Despite their ancient lineage, coelacanths continue to surprise scientists with their unique traits.",
+   "say": "Despite their ancient lineage, coelacanths continue to surprise scientists with their unique traits.",
+   "scene": {
+    "type": "title",
+    "title": "COELACANTH",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Follow ORDELVA for more.",
+   "say": "Follow ORDELVA for more.",
+   "scene": {
+    "type": "title",
+    "title": "COELACANTH",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The first living coelacanth species, Latimeria chalumnae, was described from specimens fished off the coast of South Africa from 1938 onward.",
+   "quote": "On 22 December 1938, the first Latimeria specimen was found off the east coast of South Africa, off the Chalumna River (now Tyolomnqa). Museum curator Marjorie Courtenay-Latimer discovered the fish among the catch of a local fisherman.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Coelacanth"
+   ]
+  },
+  {
+   "claim": "The second extant species, the Indonesian coelacanth, was first recognized in Manado, North Sulawesi, Indonesia, by Mark V. Erdmann and his wife Arnaz Mehta at a local fish market in September 1997.",
+   "quote": "The second extant species, the Indonesian coelacanth, was first recognized in Manado, North Sulawesi, Indonesia, by Mark V. Erdmann and his wife Arnaz Mehta at a local fish market in September 1997.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Coelacanth"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  }
+ ],
+ "youtube": {
+  "title": "THE COELACANTH #shorts",
+  "description": "Did you know the coelacanth was thought to be extinct for 66 million years? Discover more about this 'living fossil' and its unique features. #coelacanth #livingfossil #science\n\nSources:\n- https://en.wikipedia.org/wiki/Coelacanth\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "coelacanth",
+   "living fossil",
+   "science",
+   "ancient fish",
+   "latimeria",
+   "indonesian coelacanth",
+   "south african coelacanth",
+   "extinct species",
+   "marine life",
+   "natural history"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "COELACANTH DISCOVE",
+   "66M YEAR MYSTERY"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Coelacanth"
+}

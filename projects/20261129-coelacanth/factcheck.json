@@ -1,0 +1,24 @@
+{
+ "ok": false,
+ "problems": [
+  "only 2 claims listed"
+ ],
+ "details": [
+  {
+   "claim": "The first living coelacanth species, Latimeria chalumnae, was described from specimens fished off the coast of South Africa from 1938 onward.",
+   "quote_found": true
+  },
+  {
+   "claim": "The second extant species, the Indonesian coelacanth, was first recognized in Manado, North Sulawesi, Indonesia, by Mark V. Erdmann and his wife Arnaz Mehta at a local fish market in September 1997.",
+   "quote_found": true
+  },
+  {
+   "number": "66",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "extra_statement": "Two species were discovered: the West Indian Ocean coelacanth and the Indonesian coelacanth.",
+   "verdict": "SUPPORTED"
+  }
+ ]
+}

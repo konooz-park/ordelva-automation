@@ -273,6 +273,42 @@
         "quote not found in source: The Nabataeans built Al-Khazneh, a mausoleum of Nabataean king Aretas IV, in the",
         "statement without source: Today, Petra is a UNESCO World Heritage Site, one of the New 7 Wonders of the World. (missing)"
       ]
+    },
+    "20261129-denisovan": {
+      "id": "20261129-denisovan",
+      "created": "2026-11-29 21:20",
+      "title": "Denisovan",
+      "format": "short",
+      "status": "qa_failed",
+      "pillar": "science",
+      "updated": "2026-11-29 21:39",
+      "file": "/home/runner/work/ordelva-automation/ordelva-automation/output/20261129-denisovan.mp4",
+      "seconds": 60.37,
+      "qa_passed": false,
+      "lufs": -14.0
+    },
+    "20261129-kola-superdeep-borehole": {
+      "id": "20261129-kola-superdeep-borehole",
+      "created": "2026-11-29 21:39",
+      "title": "Kola Superdeep Borehole",
+      "format": "short",
+      "status": "held",
+      "pillar": "science",
+      "updated": "2026-11-29 22:18",
+      "qa_failures": [
+        "only 2 claims listed",
+        "statement without source: During the drilling, unexpected hydrogen gas levels were found in the drilling mud, hinting at the presence of water dee (The quote mentions finding microfossils at 6 kilometers, but it does not specify)",
+        "statement without source: Microfossils from 6 kilometres down hinted at ancient life, challenging our understanding of life's limits. (missing)"
+      ]
+    },
+    "20261129-coelacanth": {
+      "id": "20261129-coelacanth",
+      "created": "2026-11-29 22:18",
+      "title": "Coelacanth",
+      "format": "short",
+      "status": "researching",
+      "pillar": "science",
+      "updated": "2026-11-29 22:18"
     }
   },
   "errors": [
@@ -320,6 +356,16 @@
       "video": "Kola Superdeep Borehole",
       "msg": "Traceback (most recent call last):\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/pipeline.py\", line 251, in daily\n    pid, decision = produce(topic, fmt)\n                    ^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/pipeline.py\", line 150, in produce\n    spec = build_spec(pid, topic, art, media, script, fmt)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/pipeline.py\", line 43, in build_spec\n    sc = dict(b.get(\"scene\") or {})\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: dictionary update sequence element #0 has length 1; 2 is required\n",
       "at": "2026-11-28 00:10"
+    },
+    {
+      "video": "Denisovan",
+      "msg": "Traceback (most recent call last):\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/pipeline.py\", line 251, in daily\n    pid, decision = produce(topic, fmt)\n                    ^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/pipeline.py\", line 173, in produce\n    rep = decide(pid, art[\"text\"], fact_rep)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/autoqa.py\", line 107, in decide\n    dup = duplicate_check(pid, narration, spec[\"youtube\"][\"title\"])\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/autoqa.py\", line 37, in duplicate_check\n    worst = max(worst, (j, f.stem))\n            ^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: '>' not supported between instances of 'str' and 'NoneType'\n",
+      "at": "2026-11-29 21:39"
+    },
+    {
+      "video": "Coelacanth",
+      "msg": "Traceback (most recent call last):\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/pipeline.py\", line 251, in daily\n    pid, decision = produce(topic, fmt)\n                    ^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/pipeline.py\", line 150, in produce\n    spec = build_spec(pid, topic, art, media, script, fmt)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/pipeline.py\", line 43, in build_spec\n    sc = dict(b.get(\"scene\") or {})\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: dictionary update sequence element #0 has length 1; 2 is required\n",
+      "at": "2026-11-29 22:35"
     }
   ],
   "channel": {

@@ -1,0 +1,42 @@
+{
+ "ok": false,
+ "problems": [
+  "only 2 claims listed",
+  "statement without source: During the drilling, unexpected hydrogen gas levels were found in the drilling mud, hinting at the presence of water dee (The quote mentions finding microfossils at 6 kilometers, but it does not specify)",
+  "statement without source: Microfossils from 6 kilometres down hinted at ancient life, challenging our understanding of life's limits. (missing)"
+ ],
+ "details": [
+  {
+   "claim": "The Kola Superdeep Borehole is the deepest human-made hole on Earth.",
+   "quote_found": true
+  },
+  {
+   "claim": "An international geophysical experiment obtained a seismic crustal cross-section in 1992.",
+   "quote_found": true
+  },
+  {
+   "number": "1970",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "6",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "2008",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "1995",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "extra_statement": "During the drilling, unexpected hydrogen gas levels were found in the drilling mud, hinting at the presence of water deep underground.",
+   "verdict": "NOT_SUPPORTED"
+  },
+  {
+   "extra_statement": "Microfossils from 6 kilometres down hinted at ancient life, challenging our understanding of life's limits.",
+   "verdict": "UNCLEAR"
+  }
+ ]
+}

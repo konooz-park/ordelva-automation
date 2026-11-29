@@ -267,5 +267,30 @@
   "id": "20261128-petra",
   "decision": "hold",
   "result": "hold"
+ },
+ {
+  "date": "2026-11-29",
+  "topic": "Denisovan",
+  "format": "short",
+  "kind": "auto",
+  "result": "error",
+  "error": "'>' not supported between instances of 'str' and 'NoneType'"
+ },
+ {
+  "date": "2026-11-29",
+  "topic": "Kola Superdeep Borehole",
+  "format": "short",
+  "kind": "auto",
+  "id": "20261129-kola-superdeep-borehole",
+  "decision": "hold",
+  "result": "hold"
+ },
+ {
+  "date": "2026-11-29",
+  "topic": "Coelacanth",
+  "format": "short",
+  "kind": "auto",
+  "result": "error",
+  "error": "dictionary update sequence element #0 has length 1; 2 is required"
  }
 ]

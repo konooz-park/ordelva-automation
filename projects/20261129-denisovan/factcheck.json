@@ -1,0 +1,30 @@
+{
+ "ok": true,
+ "problems": [],
+ "details": [
+  {
+   "claim": "Denisova Cave is located in Altai Krai, Russia.",
+   "quote_found": true
+  },
+  {
+   "claim": "The first Denisovan individual was identified in 2010.",
+   "quote_found": true
+  },
+  {
+   "claim": "Denisovans are believed to have lived between 200,000 to 32,000 years ago.",
+   "quote_found": true
+  },
+  {
+   "number": "32000",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "200000",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "extra_statement": "In 2008, scientists found a juvenile finger bone, named 'X-woman', in this cave.",
+   "verdict": "SUPPORTED"
+  }
+ ]
+}

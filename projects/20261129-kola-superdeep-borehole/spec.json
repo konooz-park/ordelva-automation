@@ -1,0 +1,177 @@
+{
+ "id": "20261129-kola-superdeep-borehole",
+ "format": "short",
+ "title": "Kola Superdeep Borehole",
+ "pillar": "science",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "mystery",
+  "seed": 406
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "In the 1970s, the Kola Superdeep Borehole drilled into the Earth's crust, reaching 12,262 metres, the deepest hole on Earth until 2008.",
+   "say": "In the 1970s, the Kola Superdeep Borehole drilled into the Earth's crust, reaching 12,262 metres, the deepest hole on Earth until 2008.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261129-kola-superdeep-borehole/media/f685c4834a01.jpg",
+    "credit": "Bigest / CC BY-SA 3.0"
+   },
+   "sfx": []
+  },
+  {
+   "text": "During the drilling, unexpected hydrogen gas levels were found in the drilling mud, hinting at the presence of water deep underground.",
+   "say": "During the drilling, unexpected hydrogen gas levels were found in the drilling mud, hinting at the presence of water deep underground.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261129-kola-superdeep-borehole/media/c5b0ee3e9c64.jpg",
+    "credit": "Rakot13 / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Microfossils from 6 kilometres down hinted at ancient life, challenging our understanding of life's limits.",
+   "say": "Microfossils from 6 kilometres down hinted at ancient life, challenging our understanding of life's limits.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261129-kola-superdeep-borehole/media/8bfcabf49b33.jpg",
+    "credit": "Шелковников Евгений Анатольевич / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "An international geophysical experiment obtained a seismic crustal cross-section in 1992, revealing insights into the Earth's structure.",
+   "say": "An international geophysical experiment obtained a seismic crustal cross-section in 1992, revealing insights into the Earth's structure.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261129-kola-superdeep-borehole/media/acfdf5d918fd.jpg",
+    "credit": "Andre Belozeroff / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The project ended in 1995 due to funding issues, leaving the borehole as a testament to human ingenuity.",
+   "say": "The project ended in 1995 due to funding issues, leaving the borehole as a testament to human ingenuity.",
+   "scene": {
+    "type": "landscape",
+    "mood": "dawn",
+    "label": "Kola Superdeep Borehole",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Follow ORDELVA for more.",
+   "say": "Follow ORDELVA for more.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261129-kola-superdeep-borehole/media/8bfcabf49b33.jpg",
+    "credit": "Шелковников Евгений Анатольевич / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Kola Superdeep Borehole is the deepest human-made hole on Earth.",
+   "quote": "The Kola Superdeep Borehole SG-3 has been the deepest human-made hole on Earth since 1979, attaining a maximum true vertical depth of 12,262 metres (40,230 ft) in 1989.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole"
+   ]
+  },
+  {
+   "claim": "An international geophysical experiment obtained a seismic crustal cross-section in 1992.",
+   "quote": "In June 1990, a breakdown occurred in the third hole at 12,262 metres (40,230 ft) of depth. In 1992, an international geophysical experiment obtained a reflection seismic crustal cross-section through the well.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "Состояние Кольской сверхглубокой в 2012 году",
+   "source": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D0%B3%D0%BB%D1%83%D0%B1%D0%BE%D0%BA%D0%B0%D1%8F_%D1%81%D0%BA%D0%B2%D0%B0%D0%B6%D0%B8%D0%BD%D0%B0_(2012).jpg",
+   "author": "Bigest",
+   "licence": "CC BY-SA 3.0"
+  },
+  {
+   "what": "Direct view of hole. Currently welded shut.",
+   "source": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%BC%D0%B0_%D1%81%D0%BA%D0%B2%D0%B0%D0%B6%D0%B8%D0%BD%D0%B0(%D0%B7%D0%B0%D0%B2%D0%B0%D1%80%D0%B5%D0%BD%D0%B0),_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82_2012.JPG",
+   "author": "Rakot13",
+   "licence": "CC BY-SA 3.0"
+  },
+  {
+   "what": "Кольская сверхглубокая",
+   "source": "https://commons.wikimedia.org/wiki/File:Kola_sverhglubokaya_2020.jpg",
+   "author": "Шелковников Евгений Анатольевич",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "what": "Kola Superdeep Borehole",
+   "source": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D0%B3%D0%BB%D1%83%D0%B1%D0%BE%D0%BA%D0%B0%D1%8F_%D1%81%D0%BA%D0%B2%D0%B0%D0%B6%D0%B8%D0%BD%D0%B0.jpg",
+   "author": "Andre Belozeroff",
+   "licence": "CC BY-SA 3.0"
+  }
+ ],
+ "youtube": {
+  "title": "Kola Superdeep Borehole: The Deepest Drill on Earth #shorts",
+  "description": "The Kola Superdeep Borehole is the deepest human-made hole on Earth, reaching 12,262 metres. Discover unexpected findings and the end of a groundbreaking project. #KolaBorehole #Geology #Drilling\n\nSources:\n- https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole\n\nImage credits (Wikimedia Commons):\n- Bigest – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D0%B3%D0%BB%D1%83%D0%B1%D0%BE%D0%BA%D0%B0%D1%8F_%D1%81%D0%BA%D0%B2%D0%B0%D0%B6%D0%B8%D0%BD%D0%B0_(2012).jpg\n- Rakot13 – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%BC%D0%B0_%D1%81%D0%BA%D0%B2%D0%B0%D0%B6%D0%B8%D0%BD%D0%B0(%D0%B7%D0%B0%D0%B2%D0%B0%D1%80%D0%B5%D0%BD%D0%B0),_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82_2012.JPG\n- Шелковников Евгений Анатольевич – CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Kola_sverhglubokaya_2020.jpg\n- Andre Belozeroff – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D0%B3%D0%BB%D1%83%D0%B1%D0%BE%D0%BA%D0%B0%D1%8F_%D1%81%D0%BA%D0%B2%D0%B0%D0%B6%D0%B8%D0%BD%D0%B0.jpg\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Kola Superdeep Borehole",
+   "Geology",
+   "Drilling",
+   "Earth Science",
+   "Scientific Drilling",
+   "Borehole",
+   "Soviet Union",
+   "Kola Peninsula",
+   "Geophysical Experiment",
+   "Water",
+   "Fossils",
+   "Seismic"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "KOLA SUPERDEEP",
+   "THE DEEPEST DRILL"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole"
+}

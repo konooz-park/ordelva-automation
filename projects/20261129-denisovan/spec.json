@@ -1,0 +1,181 @@
+{
+ "id": "20261129-denisovan",
+ "format": "short",
+ "title": "Denisovan",
+ "pillar": "science",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "mystery",
+  "seed": 72
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "In Siberia, a cave revealed fragments of an ancient mystery. Denisova Cave, on the edge of the Altai Mountains, holds the secrets of Denisovans, a mysterious group of ancient humans.",
+   "say": "In Siberia, a cave revealed fragments of an ancient mystery. Denisova Cave, on the edge of the Altai Mountains, holds the secrets of Denisovans, a mysterious group of ancient humans.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261129-denisovan/media/37120b7ee68c.jpg",
+    "credit": "Uwe Dedering / CC BY-SA 3.0"
+   },
+   "sfx": []
+  },
+  {
+   "text": "In 2008, scientists found a juvenile finger bone, named 'X-woman', in this cave. This bone was a breakthrough in understanding Denisovans.",
+   "say": "In 2008, scientists found a juvenile finger bone, named 'X-woman', in this cave. This bone was a breakthrough in understanding Denisovans.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261129-denisovan/media/504311a7c51a.jpg",
+    "credit": "Thilo Parg / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Denisovans, a group of ancient humans, shared DNA with modern humans, contributing to the genetic diversity we see today, particularly in Oceania.",
+   "say": "Denisovans, a group of ancient humans, shared DNA with modern humans, contributing to the genetic diversity we see today, particularly in Oceania.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261129-denisovan/media/47cf7d1523d9.jpg",
+    "credit": "John D. Croft / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Their remains have been found across Asia, from Tibet to Laos, suggesting a wide-ranging distribution and interaction with other ancient populations.",
+   "say": "Their remains have been found across Asia, from Tibet to Laos, suggesting a wide-ranging distribution and interaction with other ancient populations.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261129-denisovan/media/79e7c8ed1e1a.jpg",
+    "credit": "Maximilian Dörrbecker (Chumwa) / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Denisovans are believed to have lived between 200,000 to 32,000 years ago, leaving behind a legacy that continues to intrigue scientists.",
+   "say": "Denisovans are believed to have lived between 200,000 to 32,000 years ago, leaving behind a legacy that continues to intrigue scientists.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261129-denisovan/media/37120b7ee68c.jpg",
+    "credit": "Uwe Dedering / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Follow ORDELVA for more on ancient mysteries.",
+   "say": "Follow ORDELVA for more on ancient mysteries.",
+   "scene": {
+    "type": "landscape",
+    "mood": "dawn",
+    "label": "",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Denisova Cave is located in Altai Krai, Russia.",
+   "quote": "Denisova Cave is located in Altai Krai, Russia, in south-central Siberia, on the western edges of the Altai Mountains.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Denisovan"
+   ]
+  },
+  {
+   "claim": "The first Denisovan individual was identified in 2010.",
+   "quote": "The first identification of a Denisovan individual occurred in 2010, based on mitochondrial DNA (mtDNA) extracted from a juvenile finger bone excavated from the Siberian Denisova Cave in the Altai Mountains in 2008.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Denisovan"
+   ]
+  },
+  {
+   "claim": "Denisovans are believed to have lived between 200,000 to 32,000 years ago.",
+   "quote": "Most of what is known about Denisovans comes from DNA evidence. While many recent fossils have been found and tentatively identified as Denisovan, the first Denisovans discovered were known from few physical remains.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Denisovan"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "Location map of China.\nEquiDistantConicProjection :\nCentral  parallel :\n\n* N: 36.0° N\n\nCentral meridian :\n\n* E: 104.0° E",
+   "source": "https://commons.wikimedia.org/wiki/File:China_edcp_relief_location_map.jpg",
+   "author": "Uwe Dedering",
+   "licence": "CC BY-SA 3.0"
+  },
+  {
+   "what": "Replica of a Denisovan molar, originally found in Denisova Cave in 2000, at the Museum of Natural Sciences in Brussels, ",
+   "source": "https://commons.wikimedia.org/wiki/File:Denisova_Molar.jpg",
+   "author": "Thilo Parg",
+   "licence": "CC BY-SA 3.0"
+  },
+  {
+   "what": "Map of Sunda and Sahul and the Wallace Line, the Lydekker Line and the Weber Line",
+   "source": "https://commons.wikimedia.org/wiki/File:Map_of_Sunda_and_Sahul.png",
+   "author": "Maximilian Dörrbecker (Chumwa)",
+   "licence": "CC BY-SA 3.0"
+  },
+  {
+   "what": "The map shows spread and evolution of Denisovans",
+   "source": "https://commons.wikimedia.org/wiki/File:Spread_and_evolution_of_Denisovans.jpg",
+   "author": "John D. Croft",
+   "licence": "CC BY-SA 3.0"
+  }
+ ],
+ "youtube": {
+  "title": "DENISOVANS: Ancient Humans of Asia #shorts",
+  "description": "Discover the Denisovans, a mysterious group of ancient humans who lived between 200,000 to 32,000 years ago. Their DNA lives on in modern populations, particularly in Oceania. Follow ORDELVA for more on ancient mysteries. https://www.ideonexus.com\n\nSources:\n- https://en.wikipedia.org/wiki/Denisovan\n\nImage credits (Wikimedia Commons):\n- Uwe Dedering – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:China_edcp_relief_location_map.jpg\n- Thilo Parg – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:Denisova_Molar.jpg\n- Maximilian Dörrbecker (Chumwa) – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:Map_of_Sunda_and_Sahul.png\n- John D. Croft – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:Spread_and_evolution_of_Denisovans.jpg\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Denisovan",
+   "ancient humans",
+   "Asia",
+   "DNA",
+   "prehistoric",
+   "mystery",
+   "prehistoric humans",
+   "archaic humans",
+   "genetics"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "DENISOVANS",
+   "MYSTERY HUMANS"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Denisovan"
+}
