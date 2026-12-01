@@ -292,5 +292,30 @@
   "kind": "auto",
   "result": "error",
   "error": "dictionary update sequence element #0 has length 1; 2 is required"
+ },
+ {
+  "date": "2026-12-01",
+  "topic": "Challenger Deep",
+  "format": "short",
+  "kind": "auto",
+  "result": "error",
+  "error": "dictionary update sequence element #0 has length 1; 2 is required"
+ },
+ {
+  "date": "2026-12-01",
+  "topic": "Zealandia",
+  "format": "short",
+  "kind": "auto",
+  "id": "20261201-zealandia",
+  "decision": "hold",
+  "result": "hold"
+ },
+ {
+  "date": "2026-12-01",
+  "topic": "Darvaza gas crater",
+  "format": "short",
+  "kind": "auto",
+  "result": "error",
+  "error": "'>' not supported between instances of 'str' and 'NoneType'"
  }
 ]

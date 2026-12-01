@@ -1,0 +1,193 @@
+{
+ "id": "20261201-zealandia",
+ "format": "short",
+ "title": "Zealandia",
+ "pillar": "geography",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "wonder",
+  "seed": 355
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "Hidden beneath the waves, Zealandia, a submerged continent twice the size of Australia, was only recently discovered.",
+   "say": "hidden beneath the waves, Zealandia, a submerged continent twice the size of Australia, was only recently discovered",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261201-zealandia/media/6c3a954bf9eb.jpg",
+    "credit": "Ulrich Lange, Bochum, Germany / CC0"
+   },
+   "sfx": []
+  },
+  {
+   "text": "Discovered in 1995, it's almost entirely underwater, with just New Zealand and New Caledonia above the surface.",
+   "say": "discovered in nineteen ninety-five, it's almost entirely underwater, with just new zealand and new caledonia above the surface",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261201-zealandia/media/692536558da2.jpg",
+    "credit": "Harrison Schmitt / Apollo 17 / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Stretching from New Zealand to New Caledonia, Zealandia supports rich marine life and valuable resources.",
+   "say": "stretching from new zealand to new caledonia, zealandia supports rich marine life and valuable resources",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261201-zealandia/media/38041e78f1fa.jpg",
+    "credit": "Ulrich Lange, Bochum, Germany / CC0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "In 2023, detailed mapping confirmed Zealandia's vast size, making it the largest microcontinent on Earth.",
+   "say": "in two thousand twenty-three, detailed mapping confirmed zealandia's vast size, making it the largest microcontinent on earth",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261201-zealandia/media/6c3a954bf9eb.jpg",
+    "credit": "Ulrich Lange, Bochum, Germany / CC0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Geologists argue it should be classified as a full-fledged continent, not just a microcontinent or fragment.",
+   "say": "geologists argue it should be classified as a full-fledged continent, not just a microcontinent or fragment",
+   "scene": {
+    "type": "map_pin",
+    "lat": -40,
+    "lon": 170,
+    "name": "Zealandia"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Zealandia’s unique geological history, including ancient volcanism and plate tectonics, is still being explored.",
+   "say": "zealandia's unique geological history, including ancient volcanism and plate tectonics, is still being explored",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261201-zealandia/media/972ec7e5864c.jpg",
+    "credit": "AnonymousUnknown author / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Follow ORDELVA for more on this fascinating submerged continent.",
+   "say": "follow ordelta for more on this fascinating submerged continent",
+   "scene": {
+    "type": "landscape",
+    "mood": "dawn",
+    "label": "Zealandia: The Hidden Continen",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Zealandia is almost entirely underwater, with just New Zealand and New Caledonia above the surface.",
+   "quote": "Discovered in 1995, it's almost entirely underwater, with just New Zealand and New Caledonia above the surface.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Zealandia"
+   ]
+  },
+  {
+   "claim": "Zealandia is the largest microcontinent on Earth, with a total area of approximately 4,900,000 km2.",
+   "quote": "With a total area of approximately 4,900,000 km2 (1,900,000 mi2), Zealandia is substantially larger than any other features termed microcontinents and continental fragments.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Zealandia"
+   ]
+  },
+  {
+   "claim": "Geologists argue Zealandia should be classified as a full-fledged continent, not just a microcontinent or fragment.",
+   "quote": "The case for Zealandia being a continent in its own right has been argued in the Nick Mortimer and Hamish Campbell book Zealandia: Our continent revealed (2014), in which the authors presented geological and ecological evidence in support of their thesis.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Zealandia"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "Topographic map of Zealandia, based on bathymetry data from Scripps Institution of Oceanography, University of Californi",
+   "source": "https://commons.wikimedia.org/wiki/File:Zealandia,_topographic_map.jpg",
+   "author": "Ulrich Lange, Bochum, Germany",
+   "licence": "CC0"
+  },
+  {
+   "what": "The Blue Marble, by Apollo 17, AS17-148-22727.",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Blue_Marble,_AS17-148-22727.jpg",
+   "author": "Harrison Schmitt / Apollo 17",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Topographic map of Zealandia, based on bathymetry data from Scripps Institution of Oceanography, University of Californi",
+   "source": "https://commons.wikimedia.org/wiki/File:Zealandia,_topographic_map.jpg",
+   "author": "Ulrich Lange, Bochum, Germany",
+   "licence": "CC0"
+  },
+  {
+   "what": "A group of school children outside Zealandia, Saskatchewan in 1910.",
+   "source": "https://commons.wikimedia.org/wiki/File:Zealandia_1910.jpg",
+   "author": "AnonymousUnknown author",
+   "licence": "Public domain"
+  }
+ ],
+ "youtube": {
+  "title": "Zealandia: The Hidden Continent #shorts",
+  "description": "Discover Zealandia, a submerged continent twice the size of Australia. Explore its unique geological history and why some argue it should be classified as a full-fledged continent. #Zealandia #SubmergedContinent #Geology\n\nSources:\n- https://en.wikipedia.org/wiki/Zealandia\n\nImage credits (Wikimedia Commons):\n- Ulrich Lange, Bochum, Germany – CC0 – https://commons.wikimedia.org/wiki/File:Zealandia,_topographic_map.jpg\n- Harrison Schmitt / Apollo 17 – Public domain – https://commons.wikimedia.org/wiki/File:The_Blue_Marble,_AS17-148-22727.jpg\n- Ulrich Lange, Bochum, Germany – CC0 – https://commons.wikimedia.org/wiki/File:Zealandia,_topographic_map.jpg\n- AnonymousUnknown author – Public domain – https://commons.wikimedia.org/wiki/File:Zealandia_1910.jpg\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Zealandia",
+   "Submerged Continent",
+   "Geology",
+   "Microcontinent",
+   "Australia",
+   "New Zealand",
+   "New Caledonia",
+   "Geological History"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "HIDDEN CONTINENT",
+   "ZEALANDIA REVEALED"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Zealandia"
+}

@@ -1,0 +1,52 @@
+{
+ "ok": false,
+ "problems": [
+  "quote not found in source: First explored by the bathyscaphe Trieste in 1960, it reached a depth of 10,920 "
+ ],
+ "details": [
+  {
+   "claim": "The Challenger Deep is the deepest known point of the seabed of Earth.",
+   "quote_found": true
+  },
+  {
+   "claim": "The depth of the Challenger Deep was first measured at 10,920 meters.",
+   "quote_found": false
+  },
+  {
+   "claim": "A 2021 study revised the depth to 10,935 meters.",
+   "quote_found": true
+  },
+  {
+   "number": "2013",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "2022",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "2021",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "10984",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "1960",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "10920",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "27",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "extra_statement": "life thrives here, with simple organisms and potential microorganisms found.",
+   "verdict": "SUPPORTED"
+  }
+ ]
+}

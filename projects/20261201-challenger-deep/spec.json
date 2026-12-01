@@ -1,0 +1,163 @@
+{
+ "id": "20261201-challenger-deep",
+ "format": "short",
+ "title": "Challenger Deep",
+ "pillar": "geography",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "wonder",
+  "seed": 948
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "The Challenger Deep, the deepest known point of the seabed of Earth, lies in the western Pacific Ocean at the southern end of the Mariana Trench, in the ocean territory of the Federated States of Micronesia.",
+   "say": "The Challenger Deep, the deepest known point of the seabed of Earth, lies in the western Pacific Ocean at the southern end of the Mariana Trench, in the ocean territory of the Federated States of Micronesia.",
+   "scene": {
+    "type": "map_pin",
+    "lat": 11.37333333,
+    "lon": 142.59166667,
+    "name": "Challenger Deep"
+   },
+   "sfx": []
+  },
+  {
+   "text": "First explored by the bathyscaphe Trieste in 1960, it reached a depth of 10,920 meters. As of July 2022, there were 27 people who have descended to the Challenger Deep.",
+   "say": "First explored by the bathyscaphe Trieste in 1960, it reached a depth of 10,920 meters. As of July 2022, there were 27 people who have descended to the Challenger Deep.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261201-challenger-deep/media/ba1bc313ff23.jpg",
+    "credit": "Unknown authorUnknown author / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "In 2021, a study using advanced sonar mapping placed the depth at 10,935 meters. This depth remains uncertain, with some studies suggesting 10,984 meters.",
+   "say": "In 2021, a study using advanced sonar mapping placed the depth at 10,935 meters. This depth remains uncertain, with some studies suggesting 10,984 meters.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261201-challenger-deep/media/61375dd2ffb5.jpg",
+    "credit": "Cassandra Bongiovanni, Heather A. Stewar / CC BY 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Despite the uncertainty, life thrives here, with simple organisms and potential microorganisms found. In 2013, researchers reported data that suggested piezophilic microorganisms thrive in the Challenger Deep.",
+   "say": "Despite the uncertainty, life thrives here, with simple organisms and potential microorganisms found. In 2013, researchers reported data that suggested piezophilic microorganisms thrive in the Challenger Deep.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261201-challenger-deep/media/dfeb1248b1f9.jpg",
+    "credit": "Z22 / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Follow ORDELVA for more.",
+   "say": "Follow ORDELVA for more.",
+   "scene": {
+    "type": "landscape",
+    "mood": "dawn",
+    "label": "DEEP",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Challenger Deep is the deepest known point of the seabed of Earth.",
+   "quote": "The Challenger Deep, the deepest known point of the seabed of Earth, lies in the Mariana Trench.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Challenger_Deep"
+   ]
+  },
+  {
+   "claim": "The depth of the Challenger Deep was first measured at 10,920 meters.",
+   "quote": "First explored by the bathyscaphe Trieste in 1960, it reached a depth of 10,920 meters.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Challenger_Deep"
+   ]
+  },
+  {
+   "claim": "A 2021 study revised the depth to 10,935 meters.",
+   "quote": "The study concludes according to their calculations the deepest observed seafloor depth was 10,935 m (35,876 ft) ±6 m (20 ft)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Challenger_Deep"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "Bathyscaphe Trieste, a Italian-built deep-diving research submersible vehicle, which with its crew of two reached a reco",
+   "source": "https://commons.wikimedia.org/wiki/File:Bathyscaphe_Trieste.jpg",
+   "author": "Unknown authorUnknown author",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Panorama view of Deepsea Challenger",
+   "source": "https://commons.wikimedia.org/wiki/File:Deepsea_Challenger_Panorama.jpg",
+   "author": "Z22",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "what": "GEBCO 2019 bathymetry of the Challenger Deep and the Sirena Deep.\n(a) Mariana Trench multibeam bathymetry data gridded a",
+   "source": "https://commons.wikimedia.org/wiki/File:GEBCO_2019_bathymetry_Challenger_Deep_and_Sirena_Deep.jpg",
+   "author": "Cassandra Bongiovanni, Heather A. Stewart and Alan J. Jamieson",
+   "licence": "CC BY 4.0"
+  }
+ ],
+ "youtube": {
+  "title": "THE DEEP: CHALLENGER DEEP #shorts",
+  "description": "Explore the deepest point on Earth, the Challenger Deep. Discover how its depth remains uncertain and learn about the life that thrives in this extreme environment. Follow ORDELVA for more.\n\nSources:\n- https://en.wikipedia.org/wiki/Challenger_Deep\n\nImage credits (Wikimedia Commons):\n- Unknown authorUnknown author – Public domain – https://commons.wikimedia.org/wiki/File:Bathyscaphe_Trieste.jpg\n- Z22 – CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Deepsea_Challenger_Panorama.jpg\n- Cassandra Bongiovanni, Heather A. Stewart and Alan J. Jamies – CC BY 4.0 – https://commons.wikimedia.org/wiki/File:GEBCO_2019_bathymetry_Challenger_Deep_and_Sirena_Deep.jpg\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Challenger Deep",
+   "Mariana Trench",
+   "Ocean Floor",
+   "Depth",
+   "Bathyscaphe Trieste",
+   "Sonar Mapping",
+   "Marine Life",
+   "Extreme Environment"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "THE DEEP",
+   "CHALLENGER DEEP"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Challenger_Deep"
+}

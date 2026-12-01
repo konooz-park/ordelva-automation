@@ -1,0 +1,32 @@
+{
+ "ok": false,
+ "problems": [
+  "quote not found in source: Discovered in 1995, it's almost entirely underwater, with just New Zealand and N"
+ ],
+ "details": [
+  {
+   "claim": "Zealandia is almost entirely underwater, with just New Zealand and New Caledonia above the surface.",
+   "quote_found": false
+  },
+  {
+   "claim": "Zealandia is the largest microcontinent on Earth, with a total area of approximately 4,900,000 km2.",
+   "quote_found": true
+  },
+  {
+   "claim": "Geologists argue Zealandia should be classified as a full-fledged continent, not just a microcontinent or fragment.",
+   "quote_found": true
+  },
+  {
+   "number": "1995",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "2023",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "extra_statement": "Stretching from New Zealand to New Caledonia, Zealandia supports rich marine life and valuable resources.",
+   "verdict": "SUPPORTED"
+  }
+ ]
+}
