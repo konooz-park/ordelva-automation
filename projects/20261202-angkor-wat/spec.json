@@ -1,0 +1,253 @@
+{
+ "id": "20261202-angkor-wat",
+ "format": "short",
+ "title": "Angkor Wat",
+ "pillar": "history",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "mystery",
+  "seed": 659
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "Situated in Siem Reap, Cambodia, Angkor Wat is the largest religious monument in the world.",
+   "say": "situated in siem reap, cambodia, angkor wat is the largest religious monument in the world",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261202-angkor-wat/media/33b56073f56e.jpg",
+    "credit": "LBM1948 / CC BY-SA 4.0"
+   },
+   "sfx": []
+  },
+  {
+   "text": "Originally built as a Hindu temple in 1113-1150 by Suryavarman II, it was dedicated to Vishnu.",
+   "say": "originally built as a hindu temple in 1113-1150 by suryavarman ii, it was dedicated to vishnu",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261202-angkor-wat/media/2713b8687256.jpg",
+    "credit": "This Photo was taken by Supanut Arunopra / CC BY 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Transformed into a Buddhist temple in the 13th century, Angkor Wat remains a significant Buddhist site.",
+   "say": "transformed into a buddhist temple in the 13th century, angkor wat remains a significant buddhist site",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261202-angkor-wat/media/649c4e41a98d.jpg",
+    "credit": "Bjørn Christian Tørrissen / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Rediscovered by French explorer Henri Mouhot in 1860, Mouhot praised its grandeur and beauty.",
+   "say": "rediscovered by french explorer henri mouhot in 1860, mouhot praised its grandeur and beauty",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261202-angkor-wat/media/deeed114c451.jpg",
+    "credit": "Jean-Pierre Dalbéra from Paris, France / CC BY 2.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Conservation efforts began in the 20th century, but faced interruptions due to the Cambodian Civil War.",
+   "say": "conservation efforts began in the 20th century, but faced interruptions due to the cambodian civil war",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261202-angkor-wat/media/c16d51dd8ac7.jpg",
+    "credit": "Satdeep Gill / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Angkor Wat attracts millions of visitors annually, a testament to its enduring beauty and significance.",
+   "say": "today, angkor wat attracts millions of visitors annually, a testament to its enduring beauty and significance",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261202-angkor-wat/media/2577fe217426.jpg",
+    "credit": "CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Commissioned by Suryavarman II, Angkor Wat was built as a Hindu temple dedicated to Vishnu in 1113-1150.",
+   "say": "commissioned by suryavarman ii, angkor wat was built as a hindu temple dedicated to vishnu in 1113-1150",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261202-angkor-wat/media/2713b8687256.jpg",
+    "credit": "This Photo was taken by Supanut Arunopra / CC BY 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "In the 13th century, Angkor Wat was gradually converted into a Buddhist temple by King Jayavarman VII.",
+   "say": "in the 13th century, angkor wat was gradually converted into a buddhist temple by king jayavarman vii",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261202-angkor-wat/media/649c4e41a98d.jpg",
+    "credit": "Bjørn Christian Tørrissen / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "French explorer Henri Mouhot rediscovered Angkor Wat in 1860, describing it as 'a rival to Solomon's temple'.",
+   "say": "rediscovered by french explorer henri mouhot in 1860, mouhot described it as a rival to solomon's temple",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261202-angkor-wat/media/deeed114c451.jpg",
+    "credit": "Jean-Pierre Dalbéra from Paris, France / CC BY 2.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Conservation efforts faced interruptions during the Cambodian Civil War, with the site being abandoned in 1975.",
+   "say": "conservation efforts faced interruptions during the cambodian civil war, with the site being abandoned in 1975",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261202-angkor-wat/media/c16d51dd8ac7.jpg",
+    "credit": "Satdeep Gill / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Angkor Wat is the largest religious monument in the world.",
+   "quote": "Angkor Wat is a Theravada Buddhist temple complex, originally built as a Vaishnava Hindu temple, in Siem Reap, Cambodia. It is the largest religious complex in the world.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Angkor_Wat"
+   ]
+  },
+  {
+   "claim": "Angkor Wat was originally built as a Hindu temple dedicated to Vishnu.",
+   "quote": "Angkor Wat was commissioned by the Khmer king Suryavarman II (ruled 1113–c. 1150) in the early 12th century in Yaśodharapura (present-day Angkor), the capital of the Khmer Empire. The construction of the temple commenced in 1122 CE and was completed in 1150 CE. The temple complex was constructed on the suggestion of Divākarapaṇḍita (ទិវាករបណ្ឌិត; 1040–c. 1120). The temple was dedicated to Hindu god Vishnu and the original religious motifs were derived from Hinduism.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Angkor_Wat"
+   ]
+  },
+  {
+   "claim": "Angkor Wat was gradually transformed into a Buddhist temple in the 13th century.",
+   "quote": "In 1178, approximately 27 years after the death of Suryavarman II, Angkor was sacked by the Chams, the traditional enemies of the Khmer. Thereafter, the Khmer empire was restored by Jayavarman VII, who established a new capital at Angkor Thom and the Bayon as the state temple, situated to the north. The temple was dedicated to Buddhism as the king's wife Indradevi was a devout Mahayana Buddhist who encouraged him to convert. Angkor Wat was therefore also gradually converted into a Buddhist site with many Hindu sculptures replaced by Buddhist art.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Angkor_Wat"
+   ]
+  },
+  {
+   "claim": "Angkor Wat was rediscovered by French explorer Henri Mouhot in 1860.",
+   "quote": "In 1860, the temple was effectively rediscovered by French naturalist and explorer Henri Mouhot with the help of French missionary Father Charles-Émile Bouillevaux. Mouhot popularised the site in the West through the publication of travel notes, in which he wrote:One of these temples, a rival to that of Solomon, and erected by some ancient Michelangelo, might take an honorable place beside our most beautiful buildings. It is grander than anything left to us by Greece or Rome, and presents a sad contrast to the state of barbarism in which the nation is now plunged.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Angkor_Wat"
+   ]
+  },
+  {
+   "claim": "Conservation efforts began in the 20th century but faced interruptions due to the Cambodian Civil War.",
+   "quote": "In the 20th century, a considerable effort was launched to clear the plant overgrowth and restore the temple complex. Conservation d'Angkor (Angkor Conservancy) was established by the École française d'Extrême-Orient (EFEO) in 1908. The Conservation d'Angkor was responsible for the research, conservation, and restoration activities carried out at Angkor until the early 1970s with major restoration works undertaken in the 1960s.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Angkor_Wat"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "The elevation view of external gallery of main temple, Angkor Wat.",
+   "source": "https://commons.wikimedia.org/wiki/File:Angkor_(IV).jpg",
+   "author": "This Photo was taken by Supanut Arunoprayote.\n\nFeel free to use any of my images, but please mention me as the author an",
+   "licence": "CC BY 4.0"
+  },
+  {
+   "what": "Angkor Vat est un temple d'Etat construit au XIIè siècle par le roi Suryavarman II. Il est dédié au Dieu Vishnu. Il cons",
+   "source": "https://commons.wikimedia.org/wiki/File:Angkor_Vat_(6931599619).jpg",
+   "author": "Jean-Pierre Dalbéra from Paris, France",
+   "licence": "CC BY 2.0"
+  },
+  {
+   "what": "Angkor Wat from west, with the moat. Siem Reap, Cambodia",
+   "source": "https://commons.wikimedia.org/wiki/File:Angkor_Wat,_foso_03.jpg",
+   "author": "LBM1948",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "what": "Angkor Wat, the front side of the main complex, photographed in the late afternoon",
+   "source": "https://commons.wikimedia.org/wiki/File:Angkor_Wat.jpg",
+   "author": "Bjørn Christian Tørrissen",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "what": "Angkor Wat with its reflection",
+   "source": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_with_its_reflection_(cropped).jpg",
+   "author": "Satdeep Gill",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "what": "Awatcornertower01.JPG",
+   "source": "https://commons.wikimedia.org/wiki/File:Awatcornertower01.JPG",
+   "author": "unknown",
+   "licence": "CC BY-SA 3.0"
+  }
+ ],
+ "youtube": {
+  "title": "Angkor Wat: The Largest Religious Monument #shorts",
+  "description": "Discover the history and significance of Angkor Wat, the largest religious monument in the world. From its origins as a Hindu temple to its transformation into a Buddhist site, learn how this monumental structure has survived centuries of change and continues to attract millions of visitors annually. #AngkorWat #Cambodia #History\n\nSources:\n- https://en.wikipedia.org/wiki/Angkor_Wat\n\nImage credits (Wikimedia Commons):\n- This Photo was taken by Supanut Arunoprayote.\n\nFeel free to  – CC BY 4.0 – https://commons.wikimedia.org/wiki/File:Angkor_(IV).jpg\n- Jean-Pierre Dalbéra from Paris, France – CC BY 2.0 – https://commons.wikimedia.org/wiki/File:Angkor_Vat_(6931599619).jpg\n- LBM1948 – CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Angkor_Wat,_foso_03.jpg\n- Bjørn Christian Tørrissen – CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Angkor_Wat.jpg\n- Satdeep Gill – CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Angkor_Wat_with_its_reflection_(cropped).jpg\n- unknown – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:Awatcornertower01.JPG\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Angkor Wat",
+   "Cambodia",
+   "History",
+   "Religious Monument",
+   "Hindu Temple",
+   "Buddhist Site",
+   "World Heritage",
+   "Travel"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "ANGKOR WAT",
+   "THE LARGEST TEMPLE"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Angkor_Wat"
+}

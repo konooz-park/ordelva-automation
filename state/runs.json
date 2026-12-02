@@ -317,5 +317,30 @@
   "kind": "auto",
   "result": "error",
   "error": "'>' not supported between instances of 'str' and 'NoneType'"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Angkor Wat",
+  "format": "short",
+  "kind": "auto",
+  "result": "error",
+  "error": "'>' not supported between instances of 'str' and 'NoneType'"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Dead Sea Scrolls",
+  "format": "short",
+  "kind": "auto",
+  "id": "20261202-dead-sea-scrolls",
+  "decision": "hold",
+  "result": "hold"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Sea Peoples",
+  "format": "short",
+  "kind": "auto",
+  "result": "error",
+  "error": "'>' not supported between instances of 'str' and 'NoneType'"
  }
 ]

@@ -1,0 +1,47 @@
+{
+ "ok": false,
+ "problems": [
+  "only 2 claims listed",
+  "quote not found in source: Excavations between 1949 and 1956 uncovered more than 900 scrolls in 11 caves, i",
+  "quote not found in source: Among the discoveries were the oldest known copies of the Book of Isaiah, the Co",
+  "number 900 in narration not found in sources"
+ ],
+ "details": [
+  {
+   "claim": "Excavations between 1949 and 1956 uncovered more than 900 scrolls in 11 caves, including the oldest surviving copies of biblical texts.",
+   "quote_found": false
+  },
+  {
+   "claim": "Among the discoveries were the oldest known copies of the Book of Isaiah, the Community Rule, and the War Scroll, providing insights into the beliefs and practices of early Jewish communities.",
+   "quote_found": false
+  },
+  {
+   "number": "1956",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "3",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "11",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "1946",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "1",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "1949",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "extra_statement": "In 1946, Bedouin shepherds stumbled upon the Dead Sea Scrolls in caves near the Dead Sea. These ancient texts, dating from the 3rd century BCE to the 1st century CE, shed light on early Jewish and Christian history.",
+   "verdict": "SUPPORTED"
+  }
+ ]
+}

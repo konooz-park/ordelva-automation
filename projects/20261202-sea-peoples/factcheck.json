@@ -1,0 +1,30 @@
+{
+ "ok": true,
+ "problems": [],
+ "details": [
+  {
+   "claim": "Pharaoh Ramesses II repelled the Sherden, incorporating them into his army.",
+   "quote_found": true
+  },
+  {
+   "claim": "Merneptah faced a confederacy led by the Libyans and possibly the Israelites.",
+   "quote_found": true
+  },
+  {
+   "claim": "Ramesses III recorded the conflict in his Medinet Habu temple, describing the Peleset and Tjekker.",
+   "quote_found": true
+  },
+  {
+   "number": "1200",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "1213",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "extra_statement": "In 1200 BC, the Sea Peoples, a confederation of tribes, attacked Egypt. Their origins remain mysterious.",
+   "verdict": "SUPPORTED"
+  }
+ ]
+}

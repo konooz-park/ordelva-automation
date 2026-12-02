@@ -1,0 +1,179 @@
+{
+ "id": "20261202-dead-sea-scrolls",
+ "format": "short",
+ "title": "Dead Sea Scrolls",
+ "pillar": "history",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "mystery",
+  "seed": 187
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "In 1946, Bedouin shepherds stumbled upon the Dead Sea Scrolls in caves near the Dead Sea.",
+   "say": "In nineteen forty-six, Bedouin shepherds stumbled upon the Dead Sea Scrolls in caves near the Dead Sea.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261202-dead-sea-scrolls/media/2562b0b26212.jpg",
+    "credit": "Osama Shukir Muhammed Amin FRCP(Glasg) / CC BY-SA 4.0"
+   },
+   "sfx": []
+  },
+  {
+   "text": "These ancient texts, dating from the 3rd century BCE to the 1st century CE, shed light on early Jewish and Christian history.",
+   "say": "These ancient texts, dating from the third century BCE to the first century CE, shed light on early Jewish and Christian history.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261202-dead-sea-scrolls/media/210318809cea.jpg",
+    "credit": "Osama Shukir Muhammed Amin FRCP(Glasg) / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Excavations between 1949 and 1956 uncovered more than 900 scrolls in 11 caves, including the oldest surviving copies of biblical texts.",
+   "say": "Excavations between nineteen forty-nine and nineteen fifty-six uncovered more than nine hundred scrolls in eleven caves, including the oldest surviving copies of biblical texts.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261202-dead-sea-scrolls/media/38b22874b5d5.jpg",
+    "credit": "Osama Shukir Muhammed Amin FRCP(Glasg) / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Among the discoveries were the oldest known copies of the Book of Isaiah, the Community Rule, and the War Scroll, providing insights into the beliefs and practices of early Jewish communities.",
+   "say": "Among the discoveries were the oldest known copies of the Book of Isaiah, the Community Rule, and the War Scroll, providing insights into the beliefs and practices of early Jewish communities.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261202-dead-sea-scrolls/media/bb2fb7e412bc.jpg",
+    "credit": "Osama Shukir Muhammed Amin FRCP(Glasg) / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The scrolls, found in the Qumran Caves, are now housed in the Israel Museum in Jerusalem, revealing the rich history of the Dead Sea Scrolls.",
+   "say": "The scrolls, found in the Qumran Caves, are now housed in the Israel Museum in Jerusalem, revealing the rich history of the Dead Sea Scrolls.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261202-dead-sea-scrolls/media/96bb50eba7f2.jpg",
+    "credit": "Osama Shukir Muhammed Amin FRCP(Glasg) / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Follow ORDELVA for more on history's greatest mysteries.",
+   "say": "Follow ORDELVA for more on history's greatest mysteries.",
+   "scene": {
+    "type": "landscape",
+    "mood": "dusk",
+    "label": "",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Excavations between 1949 and 1956 uncovered more than 900 scrolls in 11 caves, including the oldest surviving copies of biblical texts.",
+   "quote": "Excavations between 1949 and 1956 uncovered more than 900 scrolls in 11 caves, including the oldest surviving copies of biblical texts.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
+   ]
+  },
+  {
+   "claim": "Among the discoveries were the oldest known copies of the Book of Isaiah, the Community Rule, and the War Scroll, providing insights into the beliefs and practices of early Jewish communities.",
+   "quote": "Among the discoveries were the oldest known copies of the Book of Isaiah, the Community Rule, and the War Scroll, providing insights into the beliefs and practices of early Jewish communities.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "Dead Sea Scroll, Pesher Isaiah. From Qumran Cave 4. From Qumran (Khirbet Qumran or Wadi Qumran), West Bank of the Jordan",
+   "source": "https://commons.wikimedia.org/wiki/File:Dead_Sea_Scroll,_Pesher_Isaiah,_from_Qumran_Cave_4,_the_Jordan_Museum_in_Amman.jpg",
+   "author": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "what": "This is part of Dead Sea Scroll of Pesher Isaiah (4Q162), from Qumran Cave 4. From Qumran (Khirbet Qumran or Wadi Qumran",
+   "source": "https://commons.wikimedia.org/wiki/File:Dead_Sea_Scroll,_Pesher_Isaiah,_from_Qumran_Cave_4._The_Jordan_Museum,_Amman.jpg",
+   "author": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "what": "Dead Sea Scroll number 109 (4Q109), also known as Qohelet (Ecclesiastes). From Qumran Cave 4. From Qumran (Khirbet Qumra",
+   "source": "https://commons.wikimedia.org/wiki/File:Dead_Sea_Scroll_109,_Qohelet_or_Ecclesiastes,_from_Qumran_Cave_4,_at_the_Jordan_Museum_in_Amman.jpg",
+   "author": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "what": "This is part of Dead Sea Scroll number 109 (4Q109), also known as Qohelet (Ecclesiastes). From Qumran Cave 4. From Qumra",
+   "source": "https://commons.wikimedia.org/wiki/File:Dead_Sea_Scroll_109,_Qohelet_or_Ecclesiastes,_from_Qumran_Cave_4,_the_Jordan_Museum_in_Amman.jpg",
+   "author": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "what": "Dear Sea Scrolls at the Jordan Museum in Amman.  From Qumran (Khirbet Qumran or Wadi Qumran), West Bank of the Jordan Ri",
+   "source": "https://commons.wikimedia.org/wiki/File:Dear_Sea_Scrolls_at_the_Jordan_Museum_in_Amman.jpg",
+   "author": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+   "licence": "CC BY-SA 4.0"
+  }
+ ],
+ "youtube": {
+  "title": "DEAD SEA SCROLLS #shorts",
+  "description": "Discover the ancient Dead Sea Scrolls, found between 1946 and 1956, which provide insights into early Jewish and Christian history. Follow ORDELVA for more on history's greatest mysteries.\n\nSources:\n- https://en.wikipedia.org/wiki/Dead_Sea_Scrolls\n\nImage credits (Wikimedia Commons):\n- Osama Shukir Muhammed Amin FRCP(Glasg) – CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Dead_Sea_Scroll,_Pesher_Isaiah,_from_Qumran_Cave_4,_the_Jordan_Museum_in_Amman.jpg\n- Osama Shukir Muhammed Amin FRCP(Glasg) – CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Dead_Sea_Scroll,_Pesher_Isaiah,_from_Qumran_Cave_4._The_Jordan_Museum,_Amman.jpg\n- Osama Shukir Muhammed Amin FRCP(Glasg) – CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Dead_Sea_Scroll_109,_Qohelet_or_Ecclesiastes,_from_Qumran_Cave_4,_at_the_Jordan_Museum_in_Amman.jpg\n- Osama Shukir Muhammed Amin FRCP(Glasg) – CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Dead_Sea_Scroll_109,_Qohelet_or_Ecclesiastes,_from_Qumran_Cave_4,_the_Jordan_Museum_in_Amman.jpg\n- Osama Shukir Muhammed Amin FRCP(Glasg) – CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Dear_Sea_Scrolls_at_the_Jordan_Museum_in_Amman.jpg\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Dead Sea Scrolls",
+   "ancient history",
+   "biblical texts",
+   "Qumran Caves",
+   "Israel",
+   "biblical manuscripts",
+   "mysteries",
+   "history"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "DEAD SEA",
+   "SCROLLS EXPLAINED"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
+}

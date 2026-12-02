@@ -1,0 +1,222 @@
+{
+ "id": "20261202-sea-peoples",
+ "format": "short",
+ "title": "Sea Peoples",
+ "pillar": "history",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "mystery",
+  "seed": 172
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "In 1200 BC, the Sea Peoples, a confederation of tribes, attacked Egypt. Their origins remain mysterious.",
+   "say": "In 1200 BC, the Sea Peoples, a confederation of tribes, attacked Egypt. Their origins remain mysterious.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261202-sea-peoples/media/d38f0468fe59.jpg",
+    "credit": "Gaston Maspero 1883 / Public domain"
+   },
+   "sfx": []
+  },
+  {
+   "text": "Pharaoh Ramesses II repelled the Sherden, incorporating them into his army.",
+   "say": "Pharaoh Ramesses II repelled the Sherden, incorporating them into his army.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261202-sea-peoples/media/fecf44284cb9.jpg",
+    "credit": "Carl Richard Lepsius (1810–1884) / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "In 1213 BC, Merneptah faced a confederacy led by the Libyans and possibly the Israelites.",
+   "say": "In 1213 BC, Merneptah faced a confederacy led by the Libyans and possibly the Israelites.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261202-sea-peoples/media/56a19d20cfea.jpg",
+    "credit": "Olaf Tausch / CC BY 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Ramesses III recorded the conflict in his Medinet Habu temple, describing the Peleset and Tjekker.",
+   "say": "Ramesses III recorded the conflict in his Medinet Habu temple, describing the Peleset and Tjekker.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261202-sea-peoples/media/cedcbdc84bce.jpg",
+    "credit": "Olaf Tausch / CC BY 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "These events are recorded on the walls of the Temple of the Dead in Medinet Habu.",
+   "say": "These events are recorded on the walls of the Temple of the Dead in Medinet Habu.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261202-sea-peoples/media/b31d3a57fede.jpg",
+    "credit": "Unknown artistUnknown artist in pay of R / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Historians debate the exact role of the Sea Peoples in the collapse of the Bronze Age.",
+   "say": "Historians debate the exact role of the Sea Peoples in the collapse of the Bronze Age.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261202-sea-peoples/media/14b5f61e65bb.jpg",
+    "credit": "w:Jean-François Champollion / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Explore more mysteries with ORDELVA.",
+   "say": "Explore more mysteries with ORDELVA.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261202-sea-peoples/media/abb9f754e5f1.jpg",
+    "credit": "A Marriette Bey / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Follow ORDELVA for more.",
+   "say": "Follow ORDELVA for more.",
+   "scene": {
+    "type": "landscape",
+    "mood": "dawn",
+    "label": "Dawn over the Mediterranean",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Pharaoh Ramesses II repelled the Sherden, incorporating them into his army.",
+   "quote": "the unruly Sherden whom no one had ever known how to combat, they came boldly sailing in their warships from the midst of the sea, none being able to withstand them.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sea_Peoples"
+   ]
+  },
+  {
+   "claim": "Merneptah faced a confederacy led by the Libyans and possibly the Israelites.",
+   "quote": "The wretched [chief] of Libya has invaded with ——, being men and women, Shekelesh (S'-k-rw-s) ——",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sea_Peoples"
+   ]
+  },
+  {
+   "claim": "Ramesses III recorded the conflict in his Medinet Habu temple, describing the Peleset and Tjekker.",
+   "quote": "the Peleset and Tjekker warriors who fought in the land battle [against Ramesses III] are accompanied in the reliefs by women and ch",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sea_Peoples"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "Athribis stele describing Merneptah's Libyan Campaign",
+   "source": "https://commons.wikimedia.org/wiki/File:Athribis_stele_describing_Merneptah%27s_Libyan_Campaign.png",
+   "author": "Gaston Maspero 1883",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Champollion's description of the peoples named on the Second Pylon at Medinet Habu",
+   "source": "https://commons.wikimedia.org/wiki/File:Champollion%27s_description_of_the_peoples_named_on_the_Second_Pylon_at_Medinet_Habu.png",
+   "author": "w:Jean-François Champollion",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Great Karnak inscription (first part) - plate 52 from Mariette Bey",
+   "source": "https://commons.wikimedia.org/wiki/File:Great_Karnak_inscription_(first_part)_-_plate_52_from_Mariette_Bey.jpg",
+   "author": "A Marriette Bey",
+   "licence": "Public domain"
+  },
+  {
+   "what": "King Ramses III leads prisoners of the sea peoples before the gods Amun and courage, relief in the first courtyard on th",
+   "source": "https://commons.wikimedia.org/wiki/File:Medinet_Habu_Ramses_III._Tempel_Erster_Hof_(Lepsius)_01.jpg",
+   "author": "Carl Richard Lepsius (1810–1884)",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Erster Innenhof des Totentempels Ramses’ III. in Medinet Habu, Ägypten",
+   "source": "https://commons.wikimedia.org/wiki/File:Medinet_Habu_Ramses_III._Tempel_Erster_Hof_01.jpg",
+   "author": "Olaf Tausch",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "what": "Northeast wall of the Temple of the Dead Ramses III in Medinet Habu, Egypt",
+   "source": "https://commons.wikimedia.org/wiki/File:Medinet_Habu_Ramses_III._Tempel_Nordostwand_08.jpg",
+   "author": "Olaf Tausch",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "what": "Resignature of the \"war of sea peoples\" on the northeast wall of the temple of the dead Ramses III in Medinet Habu, Egyp",
+   "source": "https://commons.wikimedia.org/wiki/File:Medinet_Habu_Ramses_III._Tempel_Nordostwand_Abzeichnung_01.jpg",
+   "author": "Unknown artistUnknown artist in pay of Ramesses III",
+   "licence": "Public domain"
+  }
+ ],
+ "youtube": {
+  "title": "SEA PEOPLES: The Mysterious Tribes That Shook the Ancient World #shorts",
+  "description": "Discover the Sea Peoples, a confederation of tribes who attacked Egypt in 1200 BC. Explore their origins, conflicts with Pharaohs, and their role in the collapse of the Bronze Age. Sources: https://en.wikipedia.org/wiki/Sea_Peoples https://www.britannica.com/topic/Sea-Peoples\n\nImage credits (Wikimedia Commons):\n- Gaston Maspero 1883 – Public domain – https://commons.wikimedia.org/wiki/File:Athribis_stele_describing_Merneptah%27s_Libyan_Campaign.png\n- w:Jean-François Champollion – Public domain – https://commons.wikimedia.org/wiki/File:Champollion%27s_description_of_the_peoples_named_on_the_Second_Pylon_at_Medinet_Habu.png\n- A Marriette Bey – Public domain – https://commons.wikimedia.org/wiki/File:Great_Karnak_inscription_(first_part)_-_plate_52_from_Mariette_Bey.jpg\n- Carl Richard Lepsius (1810–1884) – Public domain – https://commons.wikimedia.org/wiki/File:Medinet_Habu_Ramses_III._Tempel_Erster_Hof_(Lepsius)_01.jpg\n- Olaf Tausch – CC BY 3.0 – https://commons.wikimedia.org/wiki/File:Medinet_Habu_Ramses_III._Tempel_Erster_Hof_01.jpg\n- Olaf Tausch – CC BY 3.0 – https://commons.wikimedia.org/wiki/File:Medinet_Habu_Ramses_III._Tempel_Nordostwand_08.jpg\n- Unknown artistUnknown artist in pay of Ramesses III – Public domain – https://commons.wikimedia.org/wiki/File:Medinet_Habu_Ramses_III._Tempel_Nordostwand_Abzeichnung_01.jpg\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Sea Peoples",
+   "Ancient Egypt",
+   "Bronze Age Collapse",
+   "History",
+   "Mediterranean",
+   "Pharaohs",
+   "Mystery",
+   "Archaeology"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "SEA PEOPLES",
+   "PHARAOHS & TRIBES"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Sea_Peoples"
+}

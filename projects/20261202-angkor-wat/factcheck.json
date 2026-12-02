@@ -1,0 +1,38 @@
+{
+ "ok": true,
+ "problems": [],
+ "details": [
+  {
+   "claim": "Angkor Wat is the largest religious monument in the world.",
+   "quote_found": true
+  },
+  {
+   "claim": "Angkor Wat was originally built as a Hindu temple dedicated to Vishnu.",
+   "quote_found": true
+  },
+  {
+   "claim": "Angkor Wat was gradually transformed into a Buddhist temple in the 13th century.",
+   "quote_found": true
+  },
+  {
+   "claim": "Angkor Wat was rediscovered by French explorer Henri Mouhot in 1860.",
+   "quote_found": true
+  },
+  {
+   "claim": "Conservation efforts began in the 20th century but faced interruptions due to the Cambodian Civil War.",
+   "quote_found": true
+  },
+  {
+   "number": "1975",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "13",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "extra_statement": "Angkor Wat attracts millions of visitors annually, a testament to its enduring beauty and significance.",
+   "verdict": "SUPPORTED"
+  }
+ ]
+}
