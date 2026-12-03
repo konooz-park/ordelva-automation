@@ -1,0 +1,203 @@
+{
+ "id": "20261203-rosetta-stone",
+ "format": "short",
+ "title": "Rosetta Stone",
+ "pillar": "history",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "mystery",
+  "seed": 937
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "In 1799, French army officer Pierre-François Bouchard discovered the Rosetta Stone in Egypt. It was later moved to London.",
+   "say": "In 1799, French army officer Pierre-François Bouchard discovered the Rosetta Stone in Egypt. It was later moved to London.",
+   "scene": {
+    "type": "title",
+    "title": "ROSETTA STONE",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": []
+  },
+  {
+   "text": "This stone, 112.3 cm high, bore three inscriptions: hieroglyphs, Demotic, and Ancient Greek.",
+   "say": "This stone, one hundred and twelve point three centimetres high, bore three inscriptions: hieroglyphs, Demotic, and Ancient Greek.",
+   "scene": {
+    "type": "title",
+    "title": "ROSETTA STONE",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Key to deciphering Egyptian scripts, it was crucial for understanding ancient Egypt.",
+   "say": "Key to deciphering Egyptian scripts, it was crucial for understanding ancient Egypt.",
+   "scene": {
+    "type": "title",
+    "title": "ROSETTA STONE",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The Rosetta Stone is a fragment of a larger stele, inscribed in 196 BC during the Ptolemaic dynasty.",
+   "say": "The Rosetta Stone is a fragment of a larger stele, inscribed in 196 BC during the Ptolemaic dynasty.",
+   "scene": {
+    "type": "title",
+    "title": "ROSETTA STONE",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "It was discovered after a turbulent period in Egyptian history, during the reign of Ptolemy V Epiphanes.",
+   "say": "It was discovered after a turbulent period in Egyptian history, during the reign of Ptolemy V Epiphanes.",
+   "scene": {
+    "type": "title",
+    "title": "ROSETTA STONE",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Jean-François Champollion announced the transliteration of the Egyptian scripts in 1822.",
+   "say": "Jean-François Champollion announced the transliteration of the Egyptian scripts in eighteen twenty-two.",
+   "scene": {
+    "type": "title",
+    "title": "ROSETTA STONE",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Now, the Rosetta Stone is on permanent display at the British Museum.",
+   "say": "Now, the Rosetta Stone is on permanent display at the British Museum.",
+   "scene": {
+    "type": "title",
+    "title": "ROSETTA STONE",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Rosetta Stone was discovered in 1799 by French army officer Pierre-François Bouchard.",
+   "quote": "In July 1799, French army officer Pierre-François Bouchard during France's invasion of Egypt.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rosetta_Stone"
+   ]
+  },
+  {
+   "claim": "The stone is 112.3 cm high and bears three inscriptions: hieroglyphs, Demotic, and Ancient Greek.",
+   "quote": "The Rosetta Stone is 112.3 cm (3 ft 8 in) high at its highest point, 75.7 cm (2 ft 5.8 in) wide, and 28.4 cm (11 in) thick. It bears three inscriptions: the top register in Ancient Egyptian hieroglyphs, the second in the Egyptian Demotic script, and the third in Ancient Greek.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rosetta_Stone"
+   ]
+  },
+  {
+   "claim": "Jean-François Champollion announced the transliteration of the Egyptian scripts in 1822.",
+   "quote": "Jean-François Champollion announced the transliteration of the Egyptian scripts in Paris in 1822.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rosetta_Stone"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  }
+ ],
+ "youtube": {
+  "title": "The Rosetta Stone: Key to Ancient Egypt #shorts",
+  "description": "The Rosetta Stone, discovered in 1799, is the key to deciphering ancient Egyptian hieroglyphs. Follow ORDELVA for more on history, science, and genuine mysteries.\n\nSources:\n- https://en.wikipedia.org/wiki/Rosetta_Stone\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Rosetta Stone",
+   "Egyptian History",
+   "Deciphering",
+   "Ancient Scripts",
+   "Hieroglyphs",
+   "Ptolemaic Dynasty",
+   "French Invasion",
+   "British Museum",
+   "Jean-François Champollion"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "UNLOCK EGYPT'S SEC",
+   "WITH THE ROSETTA S"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Rosetta_Stone"
+}

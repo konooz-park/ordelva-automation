@@ -342,5 +342,31 @@
   "kind": "auto",
   "result": "error",
   "error": "'>' not supported between instances of 'str' and 'NoneType'"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "Angkor Wat",
+  "format": "short",
+  "kind": "auto",
+  "id": "20261203-angkor-wat",
+  "decision": "hold",
+  "result": "hold"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "Sea Peoples",
+  "format": "short",
+  "kind": "auto",
+  "result": "error",
+  "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:11434/api/chat"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "Rosetta Stone",
+  "format": "short",
+  "kind": "auto",
+  "id": "20261203-rosetta-stone",
+  "decision": "hold",
+  "result": "hold"
  }
 ]

@@ -1,0 +1,32 @@
+{
+ "ok": false,
+ "problems": [
+  "quote not found in source: In eleven seventy-five BC, Ramesses III recorded the Peleset and Tjekker as amon"
+ ],
+ "details": [
+  {
+   "claim": "The term 'Sea Peoples' is a modern coinage, and is often regarded as a misnomer.",
+   "quote_found": true
+  },
+  {
+   "claim": "The Medinet Habu inscriptions remain the primary source for the Sea Peoples concept.",
+   "quote_found": true
+  },
+  {
+   "claim": "Ramesses III recorded the Peleset and Tjekker as among the invaders in 1175 BC.",
+   "quote_found": false
+  },
+  {
+   "number": "1175",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "1200",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "extra_statement": "In 1200 BC, the Sea Peoples, a group of tribes, raided Egypt and the Eastern Mediterranean.",
+   "verdict": "SUPPORTED"
+  }
+ ]
+}

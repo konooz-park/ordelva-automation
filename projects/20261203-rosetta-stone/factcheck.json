@@ -1,0 +1,28 @@
+{
+ "ok": false,
+ "problems": [
+  "statement without source: It was later moved to London. (The quote does not explicitly state that the Rosetta Stone was moved to London. )"
+ ],
+ "details": [
+  {
+   "claim": "The Rosetta Stone was discovered in 1799 by French army officer Pierre-François Bouchard.",
+   "quote_found": true
+  },
+  {
+   "claim": "The stone is 112.3 cm high and bears three inscriptions: hieroglyphs, Demotic, and Ancient Greek.",
+   "quote_found": true
+  },
+  {
+   "claim": "Jean-François Champollion announced the transliteration of the Egyptian scripts in 1822.",
+   "quote_found": true
+  },
+  {
+   "number": "196",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "extra_statement": "It was later moved to London.",
+   "verdict": "NOT_SUPPORTED"
+  }
+ ]
+}
