@@ -1,0 +1,24 @@
+{
+ "ok": false,
+ "problems": [
+  "only 2 claims listed"
+ ],
+ "details": [
+  {
+   "claim": "The first living coelacanth species to be discovered was Latimeria chalumnae, found off the coast of South Africa in 1938.",
+   "quote_found": true
+  },
+  {
+   "claim": "The second extant species, the Indonesian coelacanth, was first recognized in 1997.",
+   "quote_found": true
+  },
+  {
+   "number": "66",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "extra_statement": "Coelacanths were once globally distributed, but now are found in specific coastal areas.",
+   "verdict": "SUPPORTED"
+  }
+ ]
+}

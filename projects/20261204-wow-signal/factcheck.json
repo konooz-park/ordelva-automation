@@ -1,0 +1,45 @@
+{
+ "ok": false,
+ "problems": [
+  "quote not found in source: The signal's frequency was 1420.4556±0.005 MHz, slightly above the hydrogen line",
+  "claim UNCLEAR: The signal's intensity was measured as '6EQUJ5'. (The quote does not provide the specific alphanumeric code '6EQUJ5' for the signa)"
+ ],
+ "details": [
+  {
+   "claim": "Jerry R. Ehman discovered the Wow! signal on August 15, 1977.",
+   "quote_found": true
+  },
+  {
+   "claim": "The signal was detected by the Big Ear radio telescope in Ohio.",
+   "quote_found": true
+  },
+  {
+   "claim": "The signal lasted 72 seconds.",
+   "quote_found": true
+  },
+  {
+   "claim": "The signal's intensity was measured as '6EQUJ5'.",
+   "quote_found": true
+  },
+  {
+   "claim": "Its frequency was 1420.4556±0.005 MHz.",
+   "quote_found": false
+  },
+  {
+   "number": "0.005",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "6",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "1420.4556",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "5",
+   "note": "in source text but not in a cited quote"
+  }
+ ]
+}

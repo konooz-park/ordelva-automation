@@ -1,0 +1,200 @@
+{
+ "id": "20261204-wow-signal",
+ "format": "short",
+ "title": "Wow! signal",
+ "pillar": "science",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "mystery",
+  "seed": 250
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "On August 15, 1977, Jerry R. Ehman, working at Ohio State University, discovered the Wow! signal.",
+   "say": "On August 15, nineteen seventy-seven, Jerry R. Ehman, working at Ohio State University, discovered the Wow! signal.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261204-wow-signal/media/518891abf200.jpg",
+    "credit": "Credit: Big Ear Radio Observatory and No / Public domain"
+   },
+   "sfx": []
+  },
+  {
+   "text": "The signal appeared as a series of values, '6EQUJ5', on a computer printout.",
+   "say": "The signal appeared as a series of values, '6EQUJ5', on a computer printout.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261204-wow-signal/media/b185875968e9.jpg",
+    "credit": "Credit: Big Ear Radio Observatory and No / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "It lasted 72 seconds and was detected by the Big Ear radio telescope in Ohio.",
+   "say": "It lasted 72 seconds and was detected by the Big Ear radio telescope in Ohio.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261204-wow-signal/media/caac3cb7b202.jpg",
+    "credit": "Apollo 8 crewmember Bill Anders / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Despite numerous searches, the signal has never been repeated, sparking both scientific curiosity and speculation.",
+   "say": "Despite numerous searches, the signal has never been repeated, sparking both scientific curiosity and speculation.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261204-wow-signal/media/518891abf200.jpg",
+    "credit": "Credit: Big Ear Radio Observatory and No / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The signal's intensity was measured as '6EQUJ5', representing its variation over time in the experiment's measuring system.",
+   "say": "The signal's intensity was measured as '6EQUJ5', representing its variation over time in the experiment's measuring system.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261204-wow-signal/media/b185875968e9.jpg",
+    "credit": "Credit: Big Ear Radio Observatory and No / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Its frequency was 1420.4556±0.005 MHz, slightly above the hydrogen line, indicating a potential extraterrestrial origin.",
+   "say": "Its frequency was 1420.4556±0.005 MHz, slightly above the hydrogen line, indicating a potential extraterrestrial origin.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261204-wow-signal/media/caac3cb7b202.jpg",
+    "credit": "Apollo 8 crewmember Bill Anders / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Follow ORDELVA for more.",
+   "say": "Follow ORDELVA for more.",
+   "scene": {
+    "type": "landscape",
+    "mood": "dawn",
+    "label": "STARS",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Jerry R. Ehman discovered the Wow! signal on August 15, 1977.",
+   "quote": "Astronomer Jerry R. Ehman discovered the anomaly a few days later while reviewing the recorded data.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Wow!_signal"
+   ]
+  },
+  {
+   "claim": "The signal was detected by the Big Ear radio telescope in Ohio.",
+   "quote": "The Wow! signal was a strong narrowband radio signal detected on August 15, 1977, by Ohio State University's Big Ear radio telescope in the United States.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Wow!_signal"
+   ]
+  },
+  {
+   "claim": "The signal lasted 72 seconds.",
+   "quote": "The entire signal sequence lasted for the full 72-second window during which Big Ear was able to observe it.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Wow!_signal"
+   ]
+  },
+  {
+   "claim": "The signal's intensity was measured as '6EQUJ5'.",
+   "quote": "The signal was sampled for 10 seconds and then processed by the computer, which took 2 seconds. The result for each frequency channel was printed as a single alphanumeric character, representing the 10-second average intensity minus the baseline, expressed as a dimensionless multiple of the signal's standard deviation.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Wow!_signal"
+   ]
+  },
+  {
+   "claim": "Its frequency was 1420.4556±0.005 MHz.",
+   "quote": "The signal's frequency was 1420.4556±0.005 MHz, slightly above the hydrogen line, indicating a potential extraterrestrial origin.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Wow!_signal"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "This view of the rising Earth greeted the Apollo 8 astronauts as they came from behind the Moon after the fourth nearsid",
+   "source": "https://commons.wikimedia.org/wiki/File:Earth-moon.jpg",
+   "author": "Apollo 8 crewmember Bill Anders",
+   "licence": "Public domain"
+  },
+  {
+   "what": "A scan of a color copy of the original computer printout, taken several years after the 1977 arrival of the Wow! signal.",
+   "source": "https://commons.wikimedia.org/wiki/File:Wow_signal.jpg",
+   "author": "Credit: Big Ear Radio Observatory and North American AstroPhysical Observatory (NAAPO).",
+   "licence": "Public domain"
+  },
+  {
+   "what": "A scan of a copy of the original computer printout, taken several years after the 1977 arrival of the Wow! signal.",
+   "source": "https://commons.wikimedia.org/wiki/File:Wow_signal_(large).jpg",
+   "author": "Credit: Big Ear Radio Observatory and North American AstroPhysical Observatory (NAAPO).",
+   "licence": "Public domain"
+  }
+ ],
+ "youtube": {
+  "title": "The Mysterious Wow! Signal #shorts",
+  "description": "The Wow! signal was a strong narrowband radio signal detected on August 15, 1977. Despite numerous searches, its origin remains a mystery. Follow ORDELVA for more. Sources: https://en.wikipedia.org/wiki/Wow!_signal https://www.seti.org/wow-signal\n\nImage credits (Wikimedia Commons):\n- Apollo 8 crewmember Bill Anders – Public domain – https://commons.wikimedia.org/wiki/File:Earth-moon.jpg\n- Credit: Big Ear Radio Observatory and North American AstroPh – Public domain – https://commons.wikimedia.org/wiki/File:Wow_signal.jpg\n- Credit: Big Ear Radio Observatory and North American AstroPh – Public domain – https://commons.wikimedia.org/wiki/File:Wow_signal_(large).jpg\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Wow! signal",
+   "extraterrestrial",
+   "radio telescope",
+   "Big Ear",
+   "SETI",
+   "astronomy",
+   "mystery",
+   "space"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "THE WOAH SIGNAL",
+   "MYSTERY IN SPACE"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Wow!_signal"
+}

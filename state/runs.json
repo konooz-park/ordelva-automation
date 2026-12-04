@@ -368,5 +368,31 @@
   "id": "20261203-rosetta-stone",
   "decision": "hold",
   "result": "hold"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Denisovan",
+  "format": "short",
+  "kind": "auto",
+  "result": "error",
+  "error": "'>' not supported between instances of 'str' and 'NoneType'"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Coelacanth",
+  "format": "short",
+  "kind": "auto",
+  "id": "20261204-coelacanth",
+  "decision": "hold",
+  "result": "hold"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "Wow! signal",
+  "format": "short",
+  "kind": "auto",
+  "id": "20261204-wow-signal",
+  "decision": "hold",
+  "result": "hold"
  }
 ]
