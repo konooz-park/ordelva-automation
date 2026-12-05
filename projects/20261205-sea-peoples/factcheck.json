@@ -1,0 +1,43 @@
+{
+ "ok": false,
+ "problems": [
+  "quote not found in source: The Sea Peoples were a group of tribes raiding the Mediterranean around 1200 BC.",
+  "quote not found in source: Peleset, Tjekker, Shardana, and Dardan",
+  "statement without source: Their names include the Lukka, Sherden, and Peleset, though their origins remain unclear. (missing)",
+  "statement without source: These inscriptions show Ramesses III facing a coalition of 'Peleset, Tjekker, Shardana, and Dardan', among others. (missing)"
+ ],
+ "details": [
+  {
+   "claim": "The Sea Peoples were a group of tribes raiding the Mediterranean around 1200 BC.",
+   "quote_found": false
+  },
+  {
+   "claim": "Ramesses II fought the Sea Peoples at the Battle of Kadesh.",
+   "quote_found": true
+  },
+  {
+   "claim": "Merneptah faced a confederacy known as the 'Nine Bows' in the western delta.",
+   "quote_found": true
+  },
+  {
+   "claim": "Ramesses III faced a coalition of 'Peleset, Tjekker, Shardana, and Dardan'.",
+   "quote_found": false
+  },
+  {
+   "number": "1200",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "extra_statement": "The Sea Peoples, a group of tribes raiding the Mediterranean around 1200 BC. (partially covered, as the timeframe is correct but the specific event at Kadesh is not verified for Sea Peoples)",
+   "verdict": "SUPPORTED"
+  },
+  {
+   "extra_statement": "Their names include the Lukka, Sherden, and Peleset, though their origins remain unclear.",
+   "verdict": "UNCLEAR"
+  },
+  {
+   "extra_statement": "These inscriptions show Ramesses III facing a coalition of 'Peleset, Tjekker, Shardana, and Dardan', among others.",
+   "verdict": "UNCLEAR"
+  }
+ ]
+}

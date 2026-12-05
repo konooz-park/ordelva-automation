@@ -1,0 +1,49 @@
+{
+ "ok": false,
+ "problems": [
+  "claim NOT_SUPPORTED: First explored by the bathyscaphe Trieste in 1960, it reached a depth of 10,903 meters. (The quote does not support the claim. The quote mentions the presence of simple )",
+  "claim UNCLEAR: Life exists in these extreme depths, with simple organisms thriving. (The quote does not provide explicit evidence that life exists in these depths or)"
+ ],
+ "details": [
+  {
+   "claim": "First explored by the bathyscaphe Trieste in 1960, it reached a depth of 10,903 meters.",
+   "quote_found": true
+  },
+  {
+   "claim": "In 2021, researchers measured a new depth of 10,935 meters ±6 meters.",
+   "quote_found": true
+  },
+  {
+   "claim": "Life exists in these extreme depths, with simple organisms thriving.",
+   "quote_found": true
+  },
+  {
+   "number": "142",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "11",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "5930",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "10903",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "22.4",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "35.5",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "extra_statement": "The Challenger Deep is a relatively small slot-shaped depression in the bottom of a considerably larger crescent-shaped oceanic trench, with three basins, each six to ten kilometers long and over 5,930 fathoms deep, separated by mounds.",
+   "verdict": "SUPPORTED"
+  }
+ ]
+}

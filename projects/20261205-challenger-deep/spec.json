@@ -1,0 +1,164 @@
+{
+ "id": "20261205-challenger-deep",
+ "format": "short",
+ "title": "Challenger Deep",
+ "pillar": "geography",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "wonder",
+  "seed": 867
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "The Challenger Deep, the deepest point on Earth, lies in the western Pacific Ocean, southwest of Yap Island, at 11°22.4′N 142°35.5′E, and was first explored by the bathyscaphe Trieste in 1960, reaching a depth of 10,903 meters.",
+   "say": "The Challenger Deep, the deepest point on Earth, lies in the western Pacific Ocean, southwest of Yap Island, at 11°22.4′N 142°35.5′E, and was first explored by the bathyscaphe Trieste in 1960, reaching a depth of 10,903 meters",
+   "scene": {
+    "type": "map_pin",
+    "lat": 11.37333333,
+    "lon": 142.59166667,
+    "name": "Challenger Deep"
+   },
+   "sfx": []
+  },
+  {
+   "text": "In 2021, researchers measured a new depth of 10,935 meters ±6 meters, based on a study by Greenaway et al., which also found the Challenger Deep to be 10,935 ±6 meters deep.",
+   "say": "In 2021, researchers measured a new depth of 10,935 meters ±6 meters, based on a study by Greenaway et al., which also found the Challenger Deep to be 10,935 ±6 meters deep",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261205-challenger-deep/media/51ace4973ee3.jpg",
+    "credit": "Kestrel / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Life exists in these extreme depths, with simple organisms thriving, such as foraminifera and a sea cucumber, as reported by Kaiko's probe.",
+   "say": "Life exists in these extreme depths, with simple organisms thriving, such as foraminifera and a sea cucumber, as reported by Kaiko's probe",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261205-challenger-deep/media/821583ef03b8.jpg",
+    "credit": "Vlvescovo / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The Challenger Deep is a relatively small slot-shaped depression in the bottom of a considerably larger crescent-shaped oceanic trench, with three basins, each six to ten kilometers long and over 5,930 fathoms deep, separated by mounds.",
+   "say": "The Challenger Deep is a relatively small slot-shaped depression in the bottom of a considerably larger crescent-shaped oceanic trench, with three basins, each six to ten kilometers long and over 5,930 fathoms deep, separated by mounds",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261205-challenger-deep/media/ba1bc313ff23.jpg",
+    "credit": "Unknown authorUnknown author / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Follow ORDELVA for more.",
+   "say": "Follow ORDELVA for more",
+   "scene": {
+    "type": "landscape",
+    "mood": "dawn",
+    "label": "DEEP SEAS",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "First explored by the bathyscaphe Trieste in 1960, it reached a depth of 10,903 meters.",
+   "quote": "In 1960, the crew of the Trieste noted that the floor consisted of diatomaceous ooze and reported observing 'some type of flatfish' lying on the seabed.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Challenger_Deep"
+   ]
+  },
+  {
+   "claim": "In 2021, researchers measured a new depth of 10,935 meters ±6 meters.",
+   "quote": "In 2021, a study by Greenaway et al. concluded the deepest observed seafloor depth was 10,935 m ±6 m",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Challenger_Deep"
+   ]
+  },
+  {
+   "claim": "Life exists in these extreme depths, with simple organisms thriving.",
+   "quote": "An analysis of the sediment samples collected by Kaiko found large numbers of simple organisms at 10,900 m (35,800 ft).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Challenger_Deep"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "Bathyscaphe Trieste, a Italian-built deep-diving research submersible vehicle, which with its crew of two reached a reco",
+   "source": "https://commons.wikimedia.org/wiki/File:Bathyscaphe_Trieste.jpg",
+   "author": "Unknown authorUnknown author",
+   "licence": "Public domain"
+  },
+  {
+   "what": "This is an image of the southern subduction slope and wall as photographed by a Samsung phone on July 12, 2022 in the We",
+   "source": "https://commons.wikimedia.org/wiki/File:Challenger_Deep_Dive_071222_by_V_Vescovo_in_DSV_Limiting_Factor_-_Southern_Wall_of_Western_Pool.jpg",
+   "author": "Vlvescovo",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "what": "Research Support Vessel Yokosuka, on the open house day of the JAMSTEC Headquarters in the city of Yokosuka, Kanagawa Pr",
+   "source": "https://commons.wikimedia.org/wiki/File:JAMSTEC_Yokosuka_P5123676.jpg",
+   "author": "Kestrel",
+   "licence": "CC BY-SA 4.0"
+  }
+ ],
+ "youtube": {
+  "title": "Challenger Deep: Depths of Discovery #shorts",
+  "description": "The Challenger Deep, the deepest point on Earth, was first explored by the Trieste in 1960. In 2021, a new depth of 10,935 meters was measured. Life thrives in these extreme depths, with simple organisms found at 10,900 meters. #ChallengerDeep #OceanExploration\n\nSources:\n- https://en.wikipedia.org/wiki/Challenger_Deep\n\nImage credits (Wikimedia Commons):\n- Unknown authorUnknown author – Public domain – https://commons.wikimedia.org/wiki/File:Bathyscaphe_Trieste.jpg\n- Vlvescovo – CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Challenger_Deep_Dive_071222_by_V_Vescovo_in_DSV_Limiting_Factor_-_Southern_Wall_of_Western_Pool.jpg\n- Kestrel – CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:JAMSTEC_Yokosuka_P5123676.jpg\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Challenger Deep",
+   "Ocean Exploration",
+   "Deep Sea",
+   "Submarine",
+   "Bathyscaphe",
+   "Depth Measurement",
+   "Life in the Deep",
+   "Mariana Trench",
+   "Oceanography"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "DEEP SEAS",
+   "CHALLENGER DEEP"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Challenger_Deep"
+}

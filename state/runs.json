@@ -394,5 +394,30 @@
   "id": "20261204-wow-signal",
   "decision": "hold",
   "result": "hold"
+ },
+ {
+  "date": "2026-12-05",
+  "topic": "Challenger Deep",
+  "format": "short",
+  "kind": "auto",
+  "id": "20261205-challenger-deep",
+  "decision": "hold",
+  "result": "hold"
+ },
+ {
+  "date": "2026-12-05",
+  "topic": "Sea Peoples",
+  "format": "short",
+  "kind": "auto",
+  "result": "error",
+  "error": "'str' object has no attribute 'get'"
+ },
+ {
+  "date": "2026-12-05",
+  "topic": "Antikythera mechanism",
+  "format": "short",
+  "kind": "auto",
+  "result": "error",
+  "error": "'>' not supported between instances of 'str' and 'NoneType'"
  }
 ]

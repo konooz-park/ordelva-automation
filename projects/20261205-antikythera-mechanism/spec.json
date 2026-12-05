@@ -1,0 +1,238 @@
+{
+ "id": "20261205-antikythera-mechanism",
+ "format": "short",
+ "title": "Antikythera mechanism",
+ "pillar": "history",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "mystery",
+  "seed": 210
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "In 1901, sponge divers off Greece’s Antikythera island discovered a shipwreck.",
+   "say": "nineteen zero one",
+   "scene": {
+    "type": "title",
+    "title": "ANTIKYTHERA MECHANISM",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": []
+  },
+  {
+   "text": "Among the artefacts was a mysterious lump of corroded bronze and wood.",
+   "say": "a mysterious lump of corroded bronze and wood",
+   "scene": {
+    "type": "title",
+    "title": "ANTIKYTHERA MECHANISM",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "This was the Antikythera mechanism, the world's oldest known analogue computer.",
+   "say": "the world's oldest known analogue computer",
+   "scene": {
+    "type": "title",
+    "title": "ANTIKYTHERA MECHANISM",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Constructed in the 2nd century BC, it predicted astronomical positions and eclipses.",
+   "say": "constructed in the 2nd century BC",
+   "scene": {
+    "type": "title",
+    "title": "ANTIKYTHERA MECHANISM",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "In 2005, a team from Cardiff University used advanced imaging to uncover 35 gears.",
+   "say": "a team from Cardiff University used advanced imaging to uncover 35 gears",
+   "scene": {
+    "type": "title",
+    "title": "ANTIKYTHERA MECHANISM",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "These gears enabled it to model the Sun, Moon, and stars, and predict eclipses.",
+   "say": "these gears enabled it to model the Sun, Moon, and stars, and predict eclipses",
+   "scene": {
+    "type": "title",
+    "title": "ANTIKYTHERA MECHANISM",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Experts debate its exact origin, with theories ranging from Corinth to Rhodes.",
+   "say": "experts debate its exact origin, with theories ranging from Corinth to Rhodes",
+   "scene": {
+    "type": "title",
+    "title": "ANTIKYTHERA MECHANISM",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Regardless, the Antikythera mechanism is a testament to ancient Greek technological prowess.",
+   "say": "the Antikythera mechanism is a testament to ancient Greek technological prowess",
+   "scene": {
+    "type": "title",
+    "title": "ANTIKYTHERA MECHANISM",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Follow ORDELVA for more.",
+   "say": "follow ORDELVA for more",
+   "scene": {
+    "type": "title",
+    "title": "ANTIKYTHERA MECHANISM",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Constructed in the 2nd century BC",
+   "quote": "The Antikythera mechanism (AN-tik-ih-THEER-ə) is an ancient Greek hand-powered orrery (model of the Solar System) built in the 2nd century BC and discovered in 1901.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Antikythera_mechanism"
+   ]
+  },
+  {
+   "claim": "35 gears",
+   "quote": "These scans suggest that the mechanism had 35 meshing bronze gears, 30 of which are still visible, enabling it to follow the movements of the Moon and the Sun through the zodiac, to predict eclipses and to model the irregular orbit of the Moon, where the Moon's speed is higher in its perigee than in its apogee.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Antikythera_mechanism"
+   ]
+  },
+  {
+   "claim": "Origin theories",
+   "quote": "In 2008, research by the Antikythera Mechanism Research Project suggested the concept for the mechanism may have originated in the colonies of Corinth, since they identified the calendar on the Metonic Spiral as coming from Corinth, or one of its colonies in northwest Greece or Sicily.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Antikythera_mechanism"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  }
+ ],
+ "youtube": {
+  "title": "ANTIKYTHERA MECHANISM #shorts",
+  "description": "The Antikythera mechanism is the world's oldest known analogue computer, built in the 2nd century BC. It could predict astronomical positions and eclipses. Experts still debate its exact origin. Follow ORDELVA for more. Sources: https://en.wikipedia.org/wiki/Antikythera_mechanism\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "ancient",
+   "technology",
+   "astronomy",
+   "history",
+   "computer",
+   "greece",
+   "orrery",
+   "mechanics",
+   "sponge divers",
+   "shipwreck"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "ANCIENT GREEK TECH",
+   "UNLOCK THE PAST"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Antikythera_mechanism"
+}
