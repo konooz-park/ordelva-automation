@@ -1,0 +1,188 @@
+{
+ "id": "20261206-late-bronze-age-collapse",
+ "format": "short",
+ "title": "Late Bronze Age collapse",
+ "pillar": "history",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "mystery",
+  "seed": 811
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "In the 13th century BC, the Late Bronze Age crumbled, marked by the sudden collapse of many civilizations.",
+   "say": "in the thirteenth century BC the late bronze age crumbled marked by the sudden collapse of many civilizations",
+   "scene": {
+    "type": "landscape",
+    "mood": "dawn",
+    "label": "",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": []
+  },
+  {
+   "text": "Cities like Ugarit and Mycenae were razed, and the Hittite Empire collapsed, leading to the shattering of trade networks.",
+   "say": "cities like ugarit and mycenae were razed and the hittite empire collapsed leading to the shattering of trade networks",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261206-late-bronze-age-collapse/media/fd5949eb0926.jpg",
+    "credit": "Sosias (potter, signed). Painting attrib / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Historians debate the causes, from climate change to invasions by the Sea Peoples, economic disruptions, and changes in military technology.",
+   "say": "historians debate the causes from climate change to invasions by the sea peoples economic disruptions and changes in military technology",
+   "scene": {
+    "type": "landscape",
+    "mood": "dawn",
+    "label": "",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Despite the chaos, some regions, like Cyprus, saw prosperity during this period.",
+   "say": "despite the chaos some regions like cyprus saw prosperity during this period",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261206-late-bronze-age-collapse/media/599c3b13f9ef.jpg",
+    "credit": "Thomas Lessman (Contact!) / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The Iron Age rose, marking a new era in history, with gradual changes in metallurgic technology leading to the subsequent Iron Age.",
+   "say": "the iron age rose marking a new era in history with gradual changes in metallurgic technology leading to the subsequent iron age",
+   "scene": {
+    "type": "landscape",
+    "mood": "dusk",
+    "label": "",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Follow ORDELVA for more.",
+   "say": "follow ordelva for more",
+   "scene": {
+    "type": "title",
+    "title": "MORE",
+    "subtitle": "HISTORY",
+    "bg": {
+     "type": "image",
+     "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261206-late-bronze-age-collapse/media/599c3b13f9ef.jpg",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Cities like Ugarit and Mycenae were razed.",
+   "quote": "Many Anatolian sites were destroyed at the Late Bronze Age, and the area appears to have undergone extreme political decentralization.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Late_Bronze_Age_collapse"
+   ]
+  },
+  {
+   "claim": "The Hittite Empire collapsed.",
+   "quote": "For much of the Late Bronze Age, Anatolia had been dominated by the Hittite Empire, but by 1200 BC, the state was already fragmenting under the strain of famine, plague, and civil war.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Late_Bronze_Age_collapse"
+   ]
+  },
+  {
+   "claim": "Trade networks shattered.",
+   "quote": "This period appears to have also been a time of migration.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Late_Bronze_Age_collapse"
+   ]
+  },
+  {
+   "claim": "Historians debate the causes, from climate change to invasions by the Sea Peoples, economic disruptions, and changes in military technology.",
+   "quote": "Competing theories of the cause of the Late Bronze Age collapse have been proposed since the 19th century, with most involving the violent destruction of cities and towns.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Late_Bronze_Age_collapse"
+   ]
+  },
+  {
+   "claim": "Despite the chaos, some regions, like Cyprus, saw prosperity during this period.",
+   "quote": "There is little evidence of destruction on the island of Cyprus in the years surrounding 1200 BC which marks the separation between the Late Cypriot II (LCII) from the LCIII period. The city of Kition is commonly cited as destroyed at the end of the LC IIC, but the excavator, Vassos Karageorghis, made it expressly clear that it was not destroyed.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Late_Bronze_Age_collapse"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "Achilles tending Patroclus wounded by an arrow, identified by inscriptions on the upper part of the vase. Tondo of an At",
+   "source": "https://commons.wikimedia.org/wiki/File:Akhilleus_Patroklos_Antikensammlung_Berlin_F2278.jpg",
+   "author": "Sosias (potter, signed). Painting attributed to the Sosias Painter (name piece for Beazley, overriding attribution) or t",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Eastern Hemisphere in 1000 BC.",
+   "source": "https://commons.wikimedia.org/wiki/File:East-Hem_1000bc.jpg",
+   "author": "Thomas Lessman (Contact!)",
+   "licence": "CC BY-SA 3.0"
+  }
+ ],
+ "youtube": {
+  "title": "Late Bronze Age Collapse #shorts",
+  "description": "Explore the sudden collapse of the Late Bronze Age in the Mediterranean. Discover how cities like Ugarit and Mycenae were razed, and learn about the debates over its causes. Sources: https://en.wikipedia.org/wiki/Late_Bronze_Age_collapse\n\nImage credits (Wikimedia Commons):\n- Sosias (potter, signed). Painting attributed to the Sosias P – Public domain – https://commons.wikimedia.org/wiki/File:Akhilleus_Patroklos_Antikensammlung_Berlin_F2278.jpg\n- Thomas Lessman (Contact!) – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:East-Hem_1000bc.jpg\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Late Bronze Age",
+   "Mycenae",
+   "Ugarit",
+   "Hittite Empire",
+   "Trade Networks",
+   "Collapse",
+   "History"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "LATE BRONZE AGE",
+   "MYCENAE RAZED"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Late_Bronze_Age_collapse"
+}

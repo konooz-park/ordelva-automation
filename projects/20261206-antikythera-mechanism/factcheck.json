@@ -1,0 +1,30 @@
+{
+ "ok": true,
+ "problems": [],
+ "details": [
+  {
+   "claim": "The Antikythera mechanism is the oldest known analogue computer.",
+   "quote_found": true
+  },
+  {
+   "claim": "It could predict celestial events, including eclipses.",
+   "quote_found": true
+  },
+  {
+   "claim": "The mechanism was built around 100 BC.",
+   "quote_found": true
+  },
+  {
+   "claim": "The Antikythera wreck was discovered in 1900 by sponge divers off the Greek island of Antikythera.",
+   "quote_found": true
+  },
+  {
+   "claim": "Advanced imaging techniques revealed 35 gears in the mechanism in 2005.",
+   "quote_found": true
+  },
+  {
+   "number": "100",
+   "note": "in source text but not in a cited quote"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "ok": false,
+ "problems": [
+  "claim None: Despite the chaos, some regions, like Cyprus, saw prosperity during this period. ()"
+ ],
+ "details": [
+  {
+   "claim": "Cities like Ugarit and Mycenae were razed.",
+   "quote_found": true
+  },
+  {
+   "claim": "The Hittite Empire collapsed.",
+   "quote_found": true
+  },
+  {
+   "claim": "Trade networks shattered.",
+   "quote_found": true
+  },
+  {
+   "claim": "Historians debate the causes, from climate change to invasions by the Sea Peoples, economic disruptions, and changes in military technology.",
+   "quote_found": true
+  },
+  {
+   "claim": "Despite the chaos, some regions, like Cyprus, saw prosperity during this period.",
+   "quote_found": true
+  },
+  {
+   "number": "13",
+   "note": "in source text but not in a cited quote"
+  }
+ ]
+}

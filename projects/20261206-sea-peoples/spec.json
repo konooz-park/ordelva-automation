@@ -1,0 +1,191 @@
+{
+ "id": "20261206-sea-peoples",
+ "format": "short",
+ "title": "Sea Peoples",
+ "pillar": "history",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "mystery",
+  "seed": 763
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "In 1200 BC, the Sea Peoples, a group including the Sherden and Peleset, raided Egypt and the Mediterranean.",
+   "say": "in twelve hundred BC the sea peoples a group including the sherden and peleset raided egypt and the mediterranean",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261206-sea-peoples/media/d38f0468fe59.jpg",
+    "credit": "Gaston Maspero 1883 / Public domain"
+   },
+   "sfx": []
+  },
+  {
+   "text": "The concept of the Sea Peoples was first described in the Medinet Habu inscriptions, which remain the primary source.",
+   "say": "the medinet habu inscriptions from which the sea peoples concept was first described remain the primary source",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261206-sea-peoples/media/14b5f61e65bb.jpg",
+    "credit": "w:Jean-François Champollion / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Pharaoh Ramesses III recorded their arrival in the Medinet Habu temple, detailing a great movement of peoples.",
+   "say": "egyptian pharaoh ramesses iii recorded their arrival in the medinet habu temple",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261206-sea-peoples/media/abb9f754e5f1.jpg",
+    "credit": "A Marriette Bey / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The Sherden, captured as prisoners, fought as Egyptian soldiers in the Battle of Kadesh, as noted by Ramesses III.",
+   "say": "the sherden captured as prisoners fought as egyptian soldiers in the battle of kadesh",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261206-sea-peoples/media/fecf44284cb9.jpg",
+    "credit": "Carl Richard Lepsius (1810–1884) / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Pharaoh Merneptah faced a confederacy of the Nine Bows, including Libyans, Shekelesh, and Sherden, as described in the Karnak Inscription.",
+   "say": "pharaoh merneptah faced a confederacy of the nine bows including libyans shekelesh and sherden",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261206-sea-peoples/media/56a19d20cfea.jpg",
+    "credit": "Olaf Tausch / CC BY 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Historians still debate the extent of the Sea Peoples' role in the Bronze Age collapse, with evidence pointing to both refugees and raiders.",
+   "say": "historians still debate the extent of the sea peoples' role in the bronze age collapse",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261206-sea-peoples/media/cedcbdc84bce.jpg",
+    "credit": "Olaf Tausch / CC BY 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Sherden, captured as prisoners, fought as Egyptian soldiers in the Battle of Kadesh.",
+   "quote": "the Sherden prisoners were subsequently incorporated into the Egyptian army for service on the Hittite frontier by Ramesses and fought as Egyptian soldiers in the Battle of Kadesh.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sea_Peoples"
+   ]
+  },
+  {
+   "claim": "Pharaoh Merneptah faced a confederacy of the Nine Bows, including Libyans, Shekelesh, and Sherden.",
+   "quote": "The Nine Bows were acting under the leadership of the king of Libya and an associated near-concurrent revolt in Canaan involving Gaza, Ascalon, Yenoam and the Israelites. Exactly which peoples were consistently in the Nine Bows is not clear, but present at the battle were the Libyans, some neighboring Meshwesh, and possibly a separate revolt in the following year involving peoples from the eastern Mediterranean, including the Kheta (or Hittites), or Syrians, and (in the Israel Stele) for the first time in history, the Israelites.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sea_Peoples"
+   ]
+  },
+  {
+   "claim": "The Medinet Habu inscriptions, from which the Sea Peoples concept was first described, remain the primary source.",
+   "quote": "The Medinet Habu inscriptions, from which the Sea Peoples concept was first described, remain the primary source and 'the basis of virtually all significant discussions of them'.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sea_Peoples"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "Athribis stele describing Merneptah's Libyan Campaign",
+   "source": "https://commons.wikimedia.org/wiki/File:Athribis_stele_describing_Merneptah%27s_Libyan_Campaign.png",
+   "author": "Gaston Maspero 1883",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Champollion's description of the peoples named on the Second Pylon at Medinet Habu",
+   "source": "https://commons.wikimedia.org/wiki/File:Champollion%27s_description_of_the_peoples_named_on_the_Second_Pylon_at_Medinet_Habu.png",
+   "author": "w:Jean-François Champollion",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Great Karnak inscription (first part) - plate 52 from Mariette Bey",
+   "source": "https://commons.wikimedia.org/wiki/File:Great_Karnak_inscription_(first_part)_-_plate_52_from_Mariette_Bey.jpg",
+   "author": "A Marriette Bey",
+   "licence": "Public domain"
+  },
+  {
+   "what": "King Ramses III leads prisoners of the sea peoples before the gods Amun and courage, relief in the first courtyard on th",
+   "source": "https://commons.wikimedia.org/wiki/File:Medinet_Habu_Ramses_III._Tempel_Erster_Hof_(Lepsius)_01.jpg",
+   "author": "Carl Richard Lepsius (1810–1884)",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Erster Innenhof des Totentempels Ramses’ III. in Medinet Habu, Ägypten",
+   "source": "https://commons.wikimedia.org/wiki/File:Medinet_Habu_Ramses_III._Tempel_Erster_Hof_01.jpg",
+   "author": "Olaf Tausch",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "what": "Northeast wall of the Temple of the Dead Ramses III in Medinet Habu, Egypt",
+   "source": "https://commons.wikimedia.org/wiki/File:Medinet_Habu_Ramses_III._Tempel_Nordostwand_08.jpg",
+   "author": "Olaf Tausch",
+   "licence": "CC BY 3.0"
+  }
+ ],
+ "youtube": {
+  "title": "SEA PEOPLES: Raiders of the Mediterranean #shorts",
+  "description": "Explore the Sea Peoples, a group of tribes who raided Egypt and the Mediterranean around 1200 BC. Follow ORDELVA for more.\n\nSources:\n- https://en.wikipedia.org/wiki/Sea_Peoples\n\nImage credits (Wikimedia Commons):\n- Gaston Maspero 1883 – Public domain – https://commons.wikimedia.org/wiki/File:Athribis_stele_describing_Merneptah%27s_Libyan_Campaign.png\n- w:Jean-François Champollion – Public domain – https://commons.wikimedia.org/wiki/File:Champollion%27s_description_of_the_peoples_named_on_the_Second_Pylon_at_Medinet_Habu.png\n- A Marriette Bey – Public domain – https://commons.wikimedia.org/wiki/File:Great_Karnak_inscription_(first_part)_-_plate_52_from_Mariette_Bey.jpg\n- Carl Richard Lepsius (1810–1884) – Public domain – https://commons.wikimedia.org/wiki/File:Medinet_Habu_Ramses_III._Tempel_Erster_Hof_(Lepsius)_01.jpg\n- Olaf Tausch – CC BY 3.0 – https://commons.wikimedia.org/wiki/File:Medinet_Habu_Ramses_III._Tempel_Erster_Hof_01.jpg\n- Olaf Tausch – CC BY 3.0 – https://commons.wikimedia.org/wiki/File:Medinet_Habu_Ramses_III._Tempel_Nordostwand_08.jpg\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Sea Peoples",
+   "Ancient History",
+   "Egypt",
+   "Mediterranean",
+   "Bronze Age Collapse",
+   "Pharaohs",
+   "Medinet Habu",
+   "History"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "SEA PEOPLES",
+   "RAIDERS OF THE MED"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Sea_Peoples"
+}

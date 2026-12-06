@@ -1,0 +1,206 @@
+{
+ "id": "20261206-antikythera-mechanism",
+ "format": "short",
+ "title": "Antikythera mechanism",
+ "pillar": "history",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "mystery",
+  "seed": 59
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "In 1901, sponge divers off Greece discovered a shipwreck. Amidst statues and treasures, a corroded lump of bronze and wood emerged. This was the Antikythera mechanism, the oldest known analogue computer.",
+   "say": "nineteen zero one",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261206-antikythera-mechanism/media/61c75e84adb0.jpg",
+    "credit": "Anagoria / CC BY 3.0"
+   },
+   "sfx": []
+  },
+  {
+   "text": "X-rays revealed 35 gears, the oldest known analogue computer, predicting celestial events. This complex mechanism hints at lost knowledge of ancient Hellenistic scientists.",
+   "say": "thirty five gears",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261206-antikythera-mechanism/media/735dfd4a6f96.jpg",
+    "credit": "SkoreKeep / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Designed around 100 BC, it tracked the Sun, Moon, and stars, even predicting eclipses. Its intricate gears and dials, now housed in Athens, challenge our understanding of ancient technology.",
+   "say": "one hundred BC",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261206-antikythera-mechanism/media/bae95345bf88.jpg",
+    "credit": "Marek Mazurkiewicz (talk) 22:00, 19 Sept / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Captain Dimitrios Kontos and his crew from Symi island discovered the Antikythera wreck in 1900. The mechanism was among the artefacts retrieved in 1901, likely in July, from the Roman cargo ship.",
+   "say": "Captain Dimitrios Kontos",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261206-antikythera-mechanism/media/38c6278856e3.jpg",
+    "credit": "Su Song / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "In 2005, a team from Cardiff University used advanced imaging techniques to uncover 35 gears, enabling it to predict the Sun, Moon, and eclipses with remarkable accuracy.",
+   "say": "35 gears",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261206-antikythera-mechanism/media/caac3cb7b202.jpg",
+    "credit": "Apollo 8 crewmember Bill Anders / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Follow ORDELVA for more.",
+   "say": "more",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261206-antikythera-mechanism/media/16d542f19afe.jpg",
+    "credit": "Xmoussas / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Antikythera mechanism is the oldest known analogue computer.",
+   "quote": "The Antikythera mechanism ( AN-tik-ih-THEER-ə, US also  AN-ty-kih-) is an ancient Greek hand-powered orrery (model of the Solar System) built in the 2nd century BC and discovered in 1901.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Antikythera_mechanism"
+   ]
+  },
+  {
+   "claim": "It could predict celestial events, including eclipses.",
+   "quote": "It could be used to predict astronomical positions and eclipses decades in advance.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Antikythera_mechanism"
+   ]
+  },
+  {
+   "claim": "The mechanism was built around 100 BC.",
+   "quote": "It is estimated to have been built in the late second century BC or the early first century BC.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Antikythera_mechanism"
+   ]
+  },
+  {
+   "claim": "The Antikythera wreck was discovered in 1900 by sponge divers off the Greek island of Antikythera.",
+   "quote": "Captain Dimitrios Kontos and a crew of sponge divers from Symi island discovered the Antikythera wreck in early 1900, and recovered artefacts during the first expedition with the Hellenic Royal Navy, in 1900–1901.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Antikythera_mechanism"
+   ]
+  },
+  {
+   "claim": "Advanced imaging techniques revealed 35 gears in the mechanism in 2005.",
+   "quote": "In 2005, a team from Cardiff University led by Mike Edmunds used computer X-ray tomography and high resolution scanning to image inside fragments of the crust-encased mechanism and read faint inscriptions that once covered the outer casing. These scans suggest that the mechanism had 35 meshing bronze gears, 30 of which are still visible, enabling it to follow the movements of the Moon and the Sun through the zodiac, to predict eclipses and to model the irregular orbit of the Moon, where the Moon's speed is higher in its perigee than in its apogee.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Antikythera_mechanism"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "Replica of a Roman distance measuring car (odometer). Special exhibition \"Beyond the Horizon - Space and Knowledge in th",
+   "source": "https://commons.wikimedia.org/wiki/File:2012-08-17_Hodometer_anagoria.JPG",
+   "author": "Anagoria",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "what": "A schematic representation of the gearing of the Antikythera Mechanism, including the latest published interpretation of",
+   "source": "https://commons.wikimedia.org/wiki/File:AntikytheraMechanismSchematic-Freeth12.png",
+   "author": "SkoreKeep",
+   "licence": "CC BY-SA 3.0"
+  },
+  {
+   "what": "Lego Antikythera Mechanism at an open day at Nicolaus Copernicus Astronomical Center, for the 15th Warsaw Science Festiv",
+   "source": "https://commons.wikimedia.org/wiki/File:CAMK_Mechanizm_z_Antykithiry_LEGO.jpg",
+   "author": "Marek Mazurkiewicz (talk) 22:00, 19 September 2011 (UTC)",
+   "licence": "CC BY-SA 3.0"
+  },
+  {
+   "what": "File:Clock_Tower_from_Su_Song's_Book.JPG with smear removed by mixing channels:\nRed: 0.2 green + blue\nGreen: 0.4 green +",
+   "source": "https://commons.wikimedia.org/wiki/File:Clock_Tower_from_Su_Song%27s_Book_desmear.JPG",
+   "author": "Su Song",
+   "licence": "Public domain"
+  },
+  {
+   "what": "This view of the rising Earth greeted the Apollo 8 astronauts as they came from behind the Moon after the fourth nearsid",
+   "source": "https://commons.wikimedia.org/wiki/File:Earth-moon.jpg",
+   "author": "Apollo 8 crewmember Bill Anders",
+   "licence": "Public domain"
+  },
+  {
+   "what": "created using the PTM method developed by Dr Tom Malzbender and colleagues for the Antikythera Mechanism Team at the nat",
+   "source": "https://commons.wikimedia.org/wiki/File:Manual2021-X_MOUSSAS_SAROS.jpg",
+   "author": "Xmoussas",
+   "licence": "CC BY-SA 4.0"
+  }
+ ],
+ "youtube": {
+  "title": "ANCIENT GREEK COMPUTER #shorts",
+  "description": "The Antikythera mechanism is the oldest known analogue computer, built around 100 BC. It could predict celestial events, including eclipses. Follow ORDELVA for more: https://www.youtube.com/c/Ordenva\n\nSources:\n- https://en.wikipedia.org/wiki/Antikythera_mechanism\n\nImage credits (Wikimedia Commons):\n- Anagoria – CC BY 3.0 – https://commons.wikimedia.org/wiki/File:2012-08-17_Hodometer_anagoria.JPG\n- SkoreKeep – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:AntikytheraMechanismSchematic-Freeth12.png\n- Marek Mazurkiewicz (talk) 22:00, 19 September 2011 (UTC) – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:CAMK_Mechanizm_z_Antykithiry_LEGO.jpg\n- Su Song – Public domain – https://commons.wikimedia.org/wiki/File:Clock_Tower_from_Su_Song%27s_Book_desmear.JPG\n- Apollo 8 crewmember Bill Anders – Public domain – https://commons.wikimedia.org/wiki/File:Earth-moon.jpg\n- Xmoussas – CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Manual2021-X_MOUSSAS_SAROS.jpg\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "ancient",
+   "technology",
+   "history",
+   "science",
+   "astronomy",
+   "computer",
+   "orrery",
+   "eclipse",
+   "ancient greeks"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "ANCIENT GREEK COMP",
+   "UNLOCK HISTORY"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Antikythera_mechanism"
+}

@@ -1,0 +1,26 @@
+{
+ "ok": true,
+ "problems": [],
+ "details": [
+  {
+   "claim": "The Sherden, captured as prisoners, fought as Egyptian soldiers in the Battle of Kadesh.",
+   "quote_found": true
+  },
+  {
+   "claim": "Pharaoh Merneptah faced a confederacy of the Nine Bows, including Libyans, Shekelesh, and Sherden.",
+   "quote_found": true
+  },
+  {
+   "claim": "The Medinet Habu inscriptions, from which the Sea Peoples concept was first described, remain the primary source.",
+   "quote_found": true
+  },
+  {
+   "number": "1200",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "extra_statement": "The Sea Peoples, a group including the Sherden and Peleset, raided Egypt and the Mediterranean.",
+   "verdict": "SUPPORTED"
+  }
+ ]
+}
