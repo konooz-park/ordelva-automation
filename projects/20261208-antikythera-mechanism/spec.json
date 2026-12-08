@@ -1,0 +1,227 @@
+{
+ "id": "20261208-antikythera-mechanism",
+ "format": "short",
+ "title": "Antikythera mechanism",
+ "pillar": "history",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "mystery",
+  "seed": 868
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "In 1901, sponge divers found a shipwreck off Antikythera. Among the artefacts was a mysterious device.",
+   "say": "in nineteen hundred and one, sponge divers found a shipwreck off antikythera. among the artefacts was a mysterious device",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261208-antikythera-mechanism/media/61c75e84adb0.jpg",
+    "credit": "Anagoria / CC BY 3.0"
+   },
+   "sfx": []
+  },
+  {
+   "text": "This was the Antikythera mechanism, the world's oldest analogue computer.",
+   "say": "this was the antikythera mechanism, the worlds oldest analogue computer",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261208-antikythera-mechanism/media/735dfd4a6f96.jpg",
+    "credit": "SkoreKeep / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Built in the 2nd century BC, it could predict astronomical positions and eclipses.",
+   "say": "built in the second century bc, it could predict astronomical positions and eclipses",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261208-antikythera-mechanism/media/bae95345bf88.jpg",
+    "credit": "Marek Mazurkiewicz (talk) 22:00, 19 Sept / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The mechanism had 35 gears, enabling complex astronomical calculations.",
+   "say": "the mechanism had thirty five gears, enabling complex astronomical calculations",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261208-antikythera-mechanism/media/16d542f19afe.jpg",
+    "credit": "Xmoussas / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Experts suggest it was designed by Hellenistic scientists, possibly in Corinth or Rhodes.",
+   "say": "experts suggest it was designed by hellenistic scientists, possibly in corinth or rhodes",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261208-antikythera-mechanism/media/38c6278856e3.jpg",
+    "credit": "Su Song / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Constructed before 70-60 BC, it remained a mystery until 1951 when Derek J. de Solla Price studied it.",
+   "say": "constructed before seventy to sixty bc, it remained a mystery until nineteen fifty one when derek j de solla price studied it",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261208-antikythera-mechanism/media/67a853375908.jpg",
+    "credit": "Denexeitelos / CC BY 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "In 2005, a team from Cardiff University used advanced imaging to reveal its full complexity.",
+   "say": "in two thousand and five, a team from cardiff university used advanced imaging to reveal its full complexity",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261208-antikythera-mechanism/media/735dfd4a6f96.jpg",
+    "credit": "SkoreKeep / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "This ancient marvel, a testament to Hellenistic ingenuity, continues to fascinate scholars.",
+   "say": "this ancient marvel, a testament to hellenistic ingenuity, continues to fascinate scholars",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261208-antikythera-mechanism/media/bae95345bf88.jpg",
+    "credit": "Marek Mazurkiewicz (talk) 22:00, 19 Sept / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Follow ORDELVA for more.",
+   "say": "follow orderva for more",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261208-antikythera-mechanism/media/3052bcd8687e.jpg",
+    "credit": "NASA, ESA, J. Hester and A. Loll (Arizon / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Antikythera mechanism had 35 gears, enabling complex astronomical calculations.",
+   "quote": "The mechanism had 35 meshing bronze gears, 30 of which are still visible, enabling it to follow the movements of the Moon and the Sun through the zodiac, to predict eclipses and to model the irregular orbit of the Moon, where the Moon's speed is higher in its perigee than in its apogee.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Antikythera_mechanism"
+   ]
+  },
+  {
+   "claim": "Experts suggest it was designed by Hellenistic scientists, possibly in Corinth or Rhodes.",
+   "quote": "The ship carrying the device contained vases in the Rhodian style, leading to a hypothesis that it was constructed at an academy founded by Stoic philosopher Posidonius on that Greek island. Rhodes was a busy trading port and centre of astronomy and mechanical engineering, home to astronomer Hipparchus, who was active from about 140–120 BC. The mechanism uses Hipparchus' theory for the motion of the Moon, which suggests he may have designed or at least worked on it.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Antikythera_mechanism"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "Replica of a Roman distance measuring car (odometer). Special exhibition \"Beyond the Horizon - Space and Knowledge in th",
+   "source": "https://commons.wikimedia.org/wiki/File:2012-08-17_Hodometer_anagoria.JPG",
+   "author": "Anagoria",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "what": "A schematic representation of the gearing of the Antikythera Mechanism, including the latest published interpretation of",
+   "source": "https://commons.wikimedia.org/wiki/File:AntikytheraMechanismSchematic-Freeth12.png",
+   "author": "SkoreKeep",
+   "licence": "CC BY-SA 3.0"
+  },
+  {
+   "what": "Lego Antikythera Mechanism at an open day at Nicolaus Copernicus Astronomical Center, for the 15th Warsaw Science Festiv",
+   "source": "https://commons.wikimedia.org/wiki/File:CAMK_Mechanizm_z_Antykithiry_LEGO.jpg",
+   "author": "Marek Mazurkiewicz (talk) 22:00, 19 September 2011 (UTC)",
+   "licence": "CC BY-SA 3.0"
+  },
+  {
+   "what": "File:Clock_Tower_from_Su_Song's_Book.JPG with smear removed by mixing channels:\nRed: 0.2 green + blue\nGreen: 0.4 green +",
+   "source": "https://commons.wikimedia.org/wiki/File:Clock_Tower_from_Su_Song%27s_Book_desmear.JPG",
+   "author": "Su Song",
+   "licence": "Public domain"
+  },
+  {
+   "what": "created using the PTM method developed by Dr Tom Malzbender and colleagues for the Antikythera Mechanism Team at the nat",
+   "source": "https://commons.wikimedia.org/wiki/File:Manual2021-X_MOUSSAS_SAROS.jpg",
+   "author": "Xmoussas",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "what": "Mechanism of Antikythera (front side) by Kostas Kotsanas, at the Kotsanas Museum of Ancient Greek Technology, in Athens,",
+   "source": "https://commons.wikimedia.org/wiki/File:Mechanism_of_Antikythera_-_Kotsanas_version_-_front_side.jpg",
+   "author": "Denexeitelos",
+   "licence": "CC BY 4.0"
+  },
+  {
+   "what": "This is a mosaic image, one of the largest ever taken by NASA's Hubble Space Telescope, of the Crab Nebula, a six-light-",
+   "source": "https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg",
+   "author": "NASA, ESA, J. Hester and A. Loll (Arizona State University)",
+   "licence": "Public domain"
+  }
+ ],
+ "youtube": {
+  "title": "ANCIENT COMPUTER #shorts",
+  "description": "The Antikythera mechanism, the world’s oldest analogue computer, was built in the 2nd century BC. It could predict astronomical positions and eclipses. Follow ORDELVA for more. Sources: https://en.wikipedia.org/wiki/Antikythera_mechanism\n\nImage credits (Wikimedia Commons):\n- Anagoria – CC BY 3.0 – https://commons.wikimedia.org/wiki/File:2012-08-17_Hodometer_anagoria.JPG\n- SkoreKeep – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:AntikytheraMechanismSchematic-Freeth12.png\n- Marek Mazurkiewicz (talk) 22:00, 19 September 2011 (UTC) – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:CAMK_Mechanizm_z_Antykithiry_LEGO.jpg\n- Su Song – Public domain – https://commons.wikimedia.org/wiki/File:Clock_Tower_from_Su_Song%27s_Book_desmear.JPG\n- Xmoussas – CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Manual2021-X_MOUSSAS_SAROS.jpg\n- Denexeitelos – CC BY 4.0 – https://commons.wikimedia.org/wiki/File:Mechanism_of_Antikythera_-_Kotsanas_version_-_front_side.jpg\n- NASA, ESA, J. Hester and A. Loll (Arizona State University) – Public domain – https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Antikythera mechanism",
+   "ancient technology",
+   "analogue computer",
+   "ancient Greece",
+   "astronomy",
+   "history",
+   "science",
+   "technology",
+   "mystery"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "ANCIENT COMPUTER",
+   "UNLOCKING HISTORY"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Antikythera_mechanism"
+}

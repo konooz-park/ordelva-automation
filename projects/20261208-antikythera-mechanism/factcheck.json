@@ -1,0 +1,53 @@
+{
+ "ok": false,
+ "problems": [
+  "only 2 claims listed",
+  "statement without source: This ancient marvel, a testament to Hellenistic ingenuity, continues to fascinate scholars. (The quote does not directly address the claim about the mechanism being a testam)"
+ ],
+ "details": [
+  {
+   "claim": "The Antikythera mechanism had 35 gears, enabling complex astronomical calculations.",
+   "quote_found": true
+  },
+  {
+   "claim": "Experts suggest it was designed by Hellenistic scientists, possibly in Corinth or Rhodes.",
+   "quote_found": true
+  },
+  {
+   "number": "60",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "2",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "1951",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "2005",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "1901",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "70",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "extra_statement": "In 1901, sponge divers found a shipwreck off Antikythera. Among the artefacts was a mysterious device. This was the Antikythera mechanism, the world's oldest analogue computer. Built in the 2nd century BC, it could predict astronomical positions and eclipses.",
+   "verdict": "SUPPORTED"
+  },
+  {
+   "extra_statement": "In 2005, a team from Cardiff University used advanced imaging to reveal its full complexity.",
+   "verdict": "SUPPORTED"
+  },
+  {
+   "extra_statement": "This ancient marvel, a testament to Hellenistic ingenuity, continues to fascinate scholars.",
+   "verdict": "UNCLEAR"
+  }
+ ]
+}

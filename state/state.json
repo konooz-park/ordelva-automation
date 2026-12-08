@@ -531,6 +531,43 @@
       "qa_failures": [
         "claim None: Despite the chaos, some regions, like Cyprus, saw prosperity during this period. ()"
       ]
+    },
+    "20261208-sea-peoples": {
+      "id": "20261208-sea-peoples",
+      "created": "2026-12-08 03:02",
+      "title": "Sea Peoples",
+      "format": "short",
+      "status": "held",
+      "pillar": "history",
+      "updated": "2026-12-08 03:36",
+      "qa_failures": [
+        "claim NOT_SUPPORTED: In 1213 BC, Merneptah defeated a coalition including the Sherden, Shekelesh, and Ekwesh at (The quote does not mention the year 1213 BC or the specific coalition of the She)",
+        "claim UNCLEAR: Ramesses III recorded the Sea Peoples' invasion in the Medinet Habu temple, showing their  (missing)"
+      ]
+    },
+    "20261208-antikythera-mechanism": {
+      "id": "20261208-antikythera-mechanism",
+      "created": "2026-12-08 03:36",
+      "title": "Antikythera mechanism",
+      "format": "short",
+      "status": "held",
+      "pillar": "history",
+      "updated": "2026-12-08 04:05",
+      "qa_failures": [
+        "narration has 185 words; required 95-160"
+      ]
+    },
+    "20261208-mary-celeste": {
+      "id": "20261208-mary-celeste",
+      "created": "2026-12-08 04:05",
+      "title": "Mary Celeste",
+      "format": "short",
+      "status": "held",
+      "pillar": "history",
+      "updated": "2026-12-08 04:41",
+      "qa_failures": [
+        "narration has 90 words; required 95-160"
+      ]
     }
   },
   "errors": [

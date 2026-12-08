@@ -444,5 +444,32 @@
   "id": "20261206-late-bronze-age-collapse",
   "decision": "hold",
   "result": "hold"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Sea Peoples",
+  "format": "short",
+  "kind": "auto",
+  "id": "20261208-sea-peoples",
+  "decision": "hold",
+  "result": "hold"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Antikythera mechanism",
+  "format": "short",
+  "kind": "auto",
+  "id": "20261208-antikythera-mechanism",
+  "decision": "hold",
+  "result": "hold"
+ },
+ {
+  "date": "2026-12-08",
+  "topic": "Mary Celeste",
+  "format": "short",
+  "kind": "auto",
+  "id": "20261208-mary-celeste",
+  "decision": "hold",
+  "result": "hold"
  }
 ]

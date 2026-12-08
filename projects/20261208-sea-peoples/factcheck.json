@@ -1,0 +1,37 @@
+{
+ "ok": false,
+ "problems": [
+  "claim NOT_SUPPORTED: In 1213 BC, Merneptah defeated a coalition including the Sherden, Shekelesh, and Ekwesh at (The quote does not mention the year 1213 BC or the specific coalition of the She)",
+  "claim UNCLEAR: Ramesses III recorded the Sea Peoples' invasion in the Medinet Habu temple, showing their  (missing)"
+ ],
+ "details": [
+  {
+   "claim": "The Sherden, one of the Sea Peoples, fought in the Battle of Kadesh with Ramesses II.",
+   "quote_found": true
+  },
+  {
+   "claim": "In 1213 BC, Merneptah defeated a coalition including the Sherden, Shekelesh, and Ekwesh at Perire.",
+   "quote_found": true
+  },
+  {
+   "claim": "Ramesses III recorded the Sea Peoples' invasion in the Medinet Habu temple, showing their defeat.",
+   "quote_found": true
+  },
+  {
+   "number": "1213",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "1200",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "1855",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "extra_statement": "The Sherden, one of the Sea Peoples, fought in the Battle of Kadesh with Ramesses II.",
+   "verdict": "SUPPORTED"
+  }
+ ]
+}

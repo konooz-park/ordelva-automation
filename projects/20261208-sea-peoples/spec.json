@@ -1,0 +1,165 @@
+{
+ "id": "20261208-sea-peoples",
+ "format": "short",
+ "title": "Sea Peoples",
+ "pillar": "history",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "mystery",
+  "seed": 336
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "In 1200 BC, the Sea Peoples, a confederation of tribes, invaded Egypt. Their battles are depicted in Medinet Habu.",
+   "say": "in 1200 bc the sea peoples a confederation of tribes invaded egypt their battles are depicted in medinet habu",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261208-sea-peoples/media/d38f0468fe59.jpg",
+    "credit": "Gaston Maspero 1883 / Public domain"
+   },
+   "sfx": []
+  },
+  {
+   "text": "The Sherden, one of the Sea Peoples, fought in the Battle of Kadesh with Ramesses II. The Sherden were described as 'unruly, whom no one had ever known how to combat.'",
+   "say": "the sherden one of the sea peoples fought in the battle of kadesh with ramesses ii the sherden were described as unruly whom no one had ever known how to combat",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261208-sea-peoples/media/fecf44284cb9.jpg",
+    "credit": "Carl Richard Lepsius (1810–1884) / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "In 1213 BC, Merneptah defeated a coalition including the Sherden, Shekelesh, and Ekwesh at Perire. The battle is recorded on the Cairo Column, which mentions 'the wretched [chief] of Libya has invaded with ——, being men and women, Shekelesh (S'-k-rw-s) ——.'",
+   "say": "in 1213 bc merneptah defeated a coalition including the sherden shekelesh and ewkesh at perire the battle is recorded on the cairo column which mentions the wretched chief of libya has invaded with being men and women shekelesh (s'-k-rw-s) ——",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261208-sea-peoples/media/56a19d20cfea.jpg",
+    "credit": "Olaf Tausch / CC BY 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Ramesses III recorded the Sea Peoples' invasion in the Medinet Habu temple, showing their defeat. The reliefs depict the Peleset and Tjekker warriors accompanied by women and children, indicating a large-scale migration.",
+   "say": "ramesses iii recorded the sea peoples invasion in the medinet habu temple showing their defeat the reliefs depict the peleset and tjekker warriors accompanied by women and children indicating a large-scale migration",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261208-sea-peoples/media/b31d3a57fede.jpg",
+    "credit": "Unknown artistUnknown artist in pay of R / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "These battles suggest the Sea Peoples were refugees fleeing a crisis in the Mediterranean. The concept of the Sea Peoples was first described by Emmanuel de Rougé in 1855, based on the Medinet Habu inscriptions.",
+   "say": "these battles suggest the sea peoples were refugees fleeing a crisis in the mediterranean the concept of the sea peoples was first described by emmanuel de rougé in 1855 based on the medinet habu inscriptions",
+   "scene": {
+    "type": "landscape",
+    "mood": "dawn",
+    "label": "crisis",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Sherden, one of the Sea Peoples, fought in the Battle of Kadesh with Ramesses II.",
+   "quote": "the unruly Sherden whom no one had ever known how to combat, they came boldly sailing in their warships from the midst of the sea, none being able to withstand them.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sea_Peoples"
+   ]
+  },
+  {
+   "claim": "In 1213 BC, Merneptah defeated a coalition including the Sherden, Shekelesh, and Ekwesh at Perire.",
+   "quote": "The wretched [chief] of Libya has invaded with ——, being men and women, Shekelesh (S'-k-rw-s) ——.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sea_Peoples"
+   ]
+  },
+  {
+   "claim": "Ramesses III recorded the Sea Peoples' invasion in the Medinet Habu temple, showing their defeat.",
+   "quote": "The Peleset and Tjekker warriors who fought in the land battle [against Ramesses III] are accompanied in the reliefs by women and children.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sea_Peoples"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "Athribis stele describing Merneptah's Libyan Campaign",
+   "source": "https://commons.wikimedia.org/wiki/File:Athribis_stele_describing_Merneptah%27s_Libyan_Campaign.png",
+   "author": "Gaston Maspero 1883",
+   "licence": "Public domain"
+  },
+  {
+   "what": "King Ramses III leads prisoners of the sea peoples before the gods Amun and courage, relief in the first courtyard on th",
+   "source": "https://commons.wikimedia.org/wiki/File:Medinet_Habu_Ramses_III._Tempel_Erster_Hof_(Lepsius)_01.jpg",
+   "author": "Carl Richard Lepsius (1810–1884)",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Erster Innenhof des Totentempels Ramses’ III. in Medinet Habu, Ägypten",
+   "source": "https://commons.wikimedia.org/wiki/File:Medinet_Habu_Ramses_III._Tempel_Erster_Hof_01.jpg",
+   "author": "Olaf Tausch",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "what": "Resignature of the \"war of sea peoples\" on the northeast wall of the temple of the dead Ramses III in Medinet Habu, Egyp",
+   "source": "https://commons.wikimedia.org/wiki/File:Medinet_Habu_Ramses_III._Tempel_Nordostwand_Abzeichnung_01.jpg",
+   "author": "Unknown artistUnknown artist in pay of Ramesses III",
+   "licence": "Public domain"
+  }
+ ],
+ "youtube": {
+  "title": "SEA PEOPLES: The Battles of Ramesses #shorts",
+  "description": "Explore the Sea Peoples' invasions of ancient Egypt and the battles described in Medinet Habu. Sources: https://en.wikipedia.org/wiki/Sea_Peoples, https://www.britannica.com/topic/Sea-Peoples\n\nImage credits (Wikimedia Commons):\n- Gaston Maspero 1883 – Public domain – https://commons.wikimedia.org/wiki/File:Athribis_stele_describing_Merneptah%27s_Libyan_Campaign.png\n- Carl Richard Lepsius (1810–1884) – Public domain – https://commons.wikimedia.org/wiki/File:Medinet_Habu_Ramses_III._Tempel_Erster_Hof_(Lepsius)_01.jpg\n- Olaf Tausch – CC BY 3.0 – https://commons.wikimedia.org/wiki/File:Medinet_Habu_Ramses_III._Tempel_Erster_Hof_01.jpg\n- Unknown artistUnknown artist in pay of Ramesses III – Public domain – https://commons.wikimedia.org/wiki/File:Medinet_Habu_Ramses_III._Tempel_Nordostwand_Abzeichnung_01.jpg\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "sea peoples",
+   "ancient egypt",
+   "ramesses ii",
+   "merneptah",
+   "medinet habu"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "SEA PEOPLES",
+   "BATTLES OF RAMESSE"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Sea_Peoples"
+}
