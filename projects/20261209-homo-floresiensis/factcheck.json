@@ -1,0 +1,26 @@
+{
+ "ok": true,
+ "problems": [],
+ "details": [
+  {
+   "claim": "The remains of a small humanoid, nicknamed 'Little Lady of Flores', were found in the Liang Bua cave.",
+   "quote_found": true
+  },
+  {
+   "claim": "Measuring just 3 feet 7 inches, this species, Homo floresiensis, lived until around 50,000 years ago.",
+   "quote_found": true
+  },
+  {
+   "claim": "Despite controversy, the remains of 15 individuals have been found, challenging our understanding of human evolution.",
+   "quote_found": true
+  },
+  {
+   "number": "50000",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "extra_statement": "Its small size is believed to be the result of insular dwarfism, a common phenomenon on isolated islands.",
+   "verdict": "SUPPORTED"
+  }
+ ]
+}

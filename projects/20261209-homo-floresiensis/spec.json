@@ -1,0 +1,204 @@
+{
+ "id": "20261209-homo-floresiensis",
+ "format": "short",
+ "title": "Homo floresiensis",
+ "pillar": "science",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "mystery",
+  "seed": 486
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "In 2003, on the Indonesian island of Flores, a remarkable discovery was made.",
+   "say": "In two thousand and three, on the Indonesian island of Flores, a remarkable discovery was made.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261209-homo-floresiensis/media/afb382457994.jpg",
+    "credit": "Colin Groves / CC BY 3.0"
+   },
+   "sfx": []
+  },
+  {
+   "text": "The remains of a small humanoid, nicknamed 'Little Lady of Flores', were found in the Liang Bua cave.",
+   "say": "The remains of a small humanoid, nicknamed 'Little Lady of Flores', were found in the Liang Bua cave.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261209-homo-floresiensis/media/e43f17110955.jpg",
+    "credit": "Emőke Dénes / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Measuring just 3 feet 7 inches, this species, Homo floresiensis, lived until around 50,000 years ago.",
+   "say": "Measuring just 3 feet 7 inches, this species, Homo floresiensis, lived until around fifty thousand years ago.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261209-homo-floresiensis/media/5fcc78c0094a.jpg",
+    "credit": "Avandergeer (talk) / CC BY 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Its small size is believed to be the result of insular dwarfism, a common phenomenon on isolated islands.",
+   "say": "Its small size is believed to be the result of insular dwarfism, a common phenomenon on isolated islands.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261209-homo-floresiensis/media/b376410fe853.jpg",
+    "credit": "Rama / CC BY-SA 3.0 fr"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The discovery sparked debate over whether H. floresiensis was a new species or a dwarfed version of H. sapiens.",
+   "say": "The discovery sparked debate over whether H. floresiensis was a new species or a dwarfed version of H. sapiens.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261209-homo-floresiensis/media/a1f127483fd9.jpg",
+    "credit": "Rosino / CC BY-SA 2.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Despite controversy, the remains of 15 individuals have been found, challenging our understanding of human evolution.",
+   "say": "Despite controversy, the remains of 15 individuals have been found, challenging our understanding of human evolution.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261209-homo-floresiensis/media/9350bb80ae41.jpg",
+    "credit": "Daderot / CC0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Follow ORDELVA for more.",
+   "say": "Follow ORDELVA for more.",
+   "scene": {
+    "type": "landscape",
+    "mood": "dawn",
+    "label": "",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The remains of a small humanoid, nicknamed 'Little Lady of Flores', were found in the Liang Bua cave.",
+   "quote": "The first specimens were discovered on the Indonesian island of Flores on 2 September 2003 by a joint Australian-Indonesian team of archaeologists, led by Thomas Sutikna and Mike Morwood, looking for evidence of the original human migration of modern humans from Asia to Australia.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Homo_floresiensis"
+   ]
+  },
+  {
+   "claim": "Measuring just 3 feet 7 inches, this species, Homo floresiensis, lived until around 50,000 years ago.",
+   "quote": "The remains of an individual who would have stood about 1.1 m (3 ft 7 in) in height were discovered in 2003 at Liang Bua cave.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Homo_floresiensis"
+   ]
+  },
+  {
+   "claim": "Despite controversy, the remains of 15 individuals have been found, challenging our understanding of human evolution.",
+   "quote": "As of 2015, partial skeletons of 15 individuals have been recovered; this includes one complete skull, referred to as 'LB1'.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Homo_floresiensis"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "Dr. Colin Groves sitting with Dr. Debbie Argue (his former student and colleague) examining the type specimen of Homo fl",
+   "source": "https://commons.wikimedia.org/wiki/File:Colin_Groves_and_Debbie_Argue.jpg",
+   "author": "Colin Groves",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "what": "The skeleton of a Homo floresiensis woman at the Natural History Museum in London, England.",
+   "source": "https://commons.wikimedia.org/wiki/File:Em_-_Homo_floresiensis_woman_-_3.jpg",
+   "author": "Emőke Dénes",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "what": "cast of Homo floresiensis compared to a microcephalic skull",
+   "source": "https://commons.wikimedia.org/wiki/File:H-floresiensis-Cretan-microcephalic.jpg",
+   "author": "Avandergeer (talk)",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "what": "A Homo floresiensis' skull",
+   "source": "https://commons.wikimedia.org/wiki/File:Homo_Florensiensis-MGL_95216-P5030051-white.jpg",
+   "author": "Rama",
+   "licence": "CC BY-SA 3.0 fr"
+  },
+  {
+   "what": "Cave where the remains of Homo floresiensis were discovered in 2003, Lian Bua, Flores, Indonesia [2007].",
+   "source": "https://commons.wikimedia.org/wiki/File:Homo_floresiensis_cave.jpg",
+   "author": "Rosino",
+   "licence": "CC BY-SA 2.0"
+  },
+  {
+   "what": "Exhibit in Naturmuseum Senckenberg, Frankfurt am Main, Germany. Photography was permitted in the museum without restrict",
+   "source": "https://commons.wikimedia.org/wiki/File:Homo_floresiensis_skull_-_Naturmuseum_Senckenberg_-_DSC02091.JPG",
+   "author": "Daderot",
+   "licence": "CC0"
+  }
+ ],
+ "youtube": {
+  "title": "Homo Floresiensis: The Mystery of the Hobbit #shorts",
+  "description": "Discover the enigmatic Homo floresiensis, a species of small archaic humans who lived on the Indonesian island of Flores until around 50,000 years ago. Follow ORDELVA for more fascinating history, science, and genuine mysteries. Sources: https://en.wikipedia.org/wiki/Homo_floresiensis\n\nImage credits (Wikimedia Commons):\n- Colin Groves – CC BY 3.0 – https://commons.wikimedia.org/wiki/File:Colin_Groves_and_Debbie_Argue.jpg\n- Emőke Dénes – CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Em_-_Homo_floresiensis_woman_-_3.jpg\n- Avandergeer (talk) – CC BY 3.0 – https://commons.wikimedia.org/wiki/File:H-floresiensis-Cretan-microcephalic.jpg\n- Rama – CC BY-SA 3.0 fr – https://commons.wikimedia.org/wiki/File:Homo_Florensiensis-MGL_95216-P5030051-white.jpg\n- Rosino – CC BY-SA 2.0 – https://commons.wikimedia.org/wiki/File:Homo_floresiensis_cave.jpg\n- Daderot – CC0 – https://commons.wikimedia.org/wiki/File:Homo_floresiensis_skull_-_Naturmuseum_Senckenberg_-_DSC02091.JPG\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Homo floresiensis",
+   "Hobbit",
+   "Indonesia",
+   "Human evolution",
+   "Archaeology",
+   "History",
+   "Science",
+   "Mystery"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "HOMO FLORESIENSIS:",
+   "MYSTERY ON FLORES "
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Homo_floresiensis"
+}
