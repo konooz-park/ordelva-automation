@@ -1,0 +1,188 @@
+{
+ "id": "20261210-homo-floresiensis",
+ "format": "short",
+ "title": "Homo floresiensis",
+ "pillar": "science",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "mystery",
+  "seed": 369
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "In 2003, a remarkable discovery was made on the Indonesian island of Flores. A nearly complete skeleton, nicknamed 'Little Lady of Flores', was found in a cave.",
+   "say": "In 2003, a remarkable discovery was made on the Indonesian island of Flores. A nearly complete skeleton, nicknamed 'Little Lady of Flores', was found in a cave.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261210-homo-floresiensis/media/afb382457994.jpg",
+    "credit": "Colin Groves / CC BY 3.0"
+   },
+   "sfx": []
+  },
+  {
+   "text": "Standing at just 1.1 meters, this 'Hobbit' challenged our understanding of human evolution.",
+   "say": "Standing at just 1.1 meters, this 'Hobbit' challenged our understanding of human evolution.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261210-homo-floresiensis/media/e43f17110955.jpg",
+    "credit": "Emőke Dénes / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The discovery sparked debate: was this a new species, or a dwarfed version of Homo erectus?",
+   "say": "The discovery sparked debate: was this a new species, or a dwarfed version of Homo erectus?",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261210-homo-floresiensis/media/5fcc78c0094a.jpg",
+    "credit": "Avandergeer (talk) / CC BY 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "In 2016, further evidence from Mata Menge suggested it was an isolated population that evolved into a smaller size.",
+   "say": "In 2016, further evidence from Mata Menge suggested it was an isolated population that evolved into a smaller size.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261210-homo-floresiensis/media/b376410fe853.jpg",
+    "credit": "Rama / CC BY-SA 3.0 fr"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Despite initial skepticism, the 'Little Lady of Flores' remains a fascinating chapter in our evolutionary history.",
+   "say": "Despite initial skepticism, the 'Little Lady of Flores' remains a fascinating chapter in our evolutionary history.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261210-homo-floresiensis/media/a1f127483fd9.jpg",
+    "credit": "Rosino / CC BY-SA 2.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Follow ORDELVA for more.",
+   "say": "Follow ORDELVA for more.",
+   "scene": {
+    "type": "landscape",
+    "mood": "dawn",
+    "label": "",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The remains of an individual who would have stood about 1.1 m (3 ft 7 in) in height were discovered in 2003 at Liang Bua cave.",
+   "quote": "The remains of an individual who would have stood about 1.1 m (3 ft 7 in) in height were discovered in 2003 at Liang Bua cave.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Homo_floresiensis"
+   ]
+  },
+  {
+   "claim": "It is now generally accepted that the small body size of H. floresiensis is the result of insular dwarfism.",
+   "quote": "It is now generally accepted that the small body size of H. floresiensis is the result of insular dwarfism.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Homo_floresiensis"
+   ]
+  },
+  {
+   "claim": "The first specimens were discovered on the Indonesian island of Flores on 2 September 2003 by a joint Australian-Indonesian team.",
+   "quote": "The first specimens were discovered on the Indonesian island of Flores on 2 September 2003 by a joint Australian-Indonesian team.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Homo_floresiensis"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "Dr. Colin Groves sitting with Dr. Debbie Argue (his former student and colleague) examining the type specimen of Homo fl",
+   "source": "https://commons.wikimedia.org/wiki/File:Colin_Groves_and_Debbie_Argue.jpg",
+   "author": "Colin Groves",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "what": "The skeleton of a Homo floresiensis woman at the Natural History Museum in London, England.",
+   "source": "https://commons.wikimedia.org/wiki/File:Em_-_Homo_floresiensis_woman_-_3.jpg",
+   "author": "Emőke Dénes",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "what": "cast of Homo floresiensis compared to a microcephalic skull",
+   "source": "https://commons.wikimedia.org/wiki/File:H-floresiensis-Cretan-microcephalic.jpg",
+   "author": "Avandergeer (talk)",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "what": "A Homo floresiensis' skull",
+   "source": "https://commons.wikimedia.org/wiki/File:Homo_Florensiensis-MGL_95216-P5030051-white.jpg",
+   "author": "Rama",
+   "licence": "CC BY-SA 3.0 fr"
+  },
+  {
+   "what": "Cave where the remains of Homo floresiensis were discovered in 2003, Lian Bua, Flores, Indonesia [2007].",
+   "source": "https://commons.wikimedia.org/wiki/File:Homo_floresiensis_cave.jpg",
+   "author": "Rosino",
+   "licence": "CC BY-SA 2.0"
+  }
+ ],
+ "youtube": {
+  "title": "Hobbit of Flores #shorts",
+  "description": "In 2003, a remarkable discovery was made on the Indonesian island of Flores. A nearly complete skeleton, nicknamed 'Little Lady of Flores', was found in a cave. Despite initial skepticism, the 'Little Lady of Flores' remains a fascinating chapter in our evolutionary history. Follow ORDELVA for more.\n\nSources:\n- https://en.wikipedia.org/wiki/Homo_floresiensis\n\nImage credits (Wikimedia Commons):\n- Colin Groves – CC BY 3.0 – https://commons.wikimedia.org/wiki/File:Colin_Groves_and_Debbie_Argue.jpg\n- Emőke Dénes – CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Em_-_Homo_floresiensis_woman_-_3.jpg\n- Avandergeer (talk) – CC BY 3.0 – https://commons.wikimedia.org/wiki/File:H-floresiensis-Cretan-microcephalic.jpg\n- Rama – CC BY-SA 3.0 fr – https://commons.wikimedia.org/wiki/File:Homo_Florensiensis-MGL_95216-P5030051-white.jpg\n- Rosino – CC BY-SA 2.0 – https://commons.wikimedia.org/wiki/File:Homo_floresiensis_cave.jpg\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Homo floresiensis",
+   "Flores Man",
+   "Hobbit",
+   "Human Evolution",
+   "Indonesia",
+   "Liang Bua Cave",
+   "Microcephaly",
+   "Insular Dwarfism",
+   "Archaeology",
+   "Prehistory"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "HOMO FLORESIENSIS",
+   "MYSTERY OF THE HOB"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Homo_floresiensis"
+}

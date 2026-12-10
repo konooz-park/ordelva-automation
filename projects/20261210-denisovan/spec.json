@@ -1,0 +1,211 @@
+{
+ "id": "20261210-denisovan",
+ "format": "short",
+ "title": "Denisovan",
+ "pillar": "science",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "mystery",
+  "seed": 957
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "Denisovans, an ancient human species, roamed across Asia during the Middle to Late Pleistocene, approximately 200,000–32,000 years ago.",
+   "say": "Denisovans, an ancient human species, roamed across Asia during the Middle to Late Pleistocene, approximately 200,000–32,000 years ago.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261210-denisovan/media/37120b7ee68c.jpg",
+    "credit": "Uwe Dedering / CC BY-SA 3.0"
+   },
+   "sfx": []
+  },
+  {
+   "text": "First identified in 2008 from a finger bone in Denisova Cave, Siberia, where they were found to have dark skin, eyes, and hair, with a Neanderthal-like build.",
+   "say": "First identified in 2008 from a finger bone in Denisova Cave, Siberia, where they were found to have dark skin, eyes, and hair, with a Neanderthal-like build.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261210-denisovan/media/78eaae2f04fb.jpg",
+    "credit": "Thilo Parg / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Mitochondrial DNA analysis revealed a new human species, distinct from both modern humans and Neanderthals.",
+   "say": "Mitochondrial DNA analysis revealed a new human species, distinct from both modern humans and Neanderthals.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261210-denisovan/media/ef281c523fa1.jpg",
+    "credit": "Thilo Parg / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Denisovans interbred with modern humans, leaving traces in Asia, with a high percentage (roughly 5%) of Denisovan DNA occurring in Melanesians, Aboriginal Australians, and Filipino Negritos.",
+   "say": "Denisovans interbred with modern humans, leaving traces in Asia, with a high percentage (roughly 5%) of Denisovan DNA occurring in Melanesians, Aboriginal Australians, and Filipino Negritos.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261210-denisovan/media/504311a7c51a.jpg",
+    "credit": "Thilo Parg / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Denisova Cave, located in Altai Krai, Russia, on the western edges of the Altai Mountains, where the first Denisovan remains were discovered.",
+   "say": "Denisova Cave, located in Altai Krai, Russia, on the western edges of the Altai Mountains, where the first Denisovan remains were discovered.",
+   "scene": {
+    "type": "title",
+    "title": "DENISOVAN",
+    "bg": {
+     "type": "image",
+     "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261210-denisovan/media/504311a7c51a.jpg",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Follow ORDELVA for more.",
+   "say": "Follow ORDELVA for more.",
+   "scene": {
+    "type": "title",
+    "title": "DENISOVAN",
+    "subtitle": "",
+    "bg": {
+     "type": "image",
+     "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261210-denisovan/media/504311a7c51a.jpg",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Denisovans, an ancient human species, roamed across Asia during the Middle to Late Pleistocene, approximately 200,000–32,000 years ago.",
+   "quote": "The Denisovans or Denisova hominins (də-NIS-ə-və(nz)) are an extinct species or subspecies of archaic human that ranged across Asia during the Middle to Late Pleistocene, approximately 200,000–32,000 years ago.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Denisovan"
+   ]
+  },
+  {
+   "claim": "First identified in 2008 from a finger bone in Denisova Cave, Siberia.",
+   "quote": "In 2008, Michael Shunkov from the Russian Academy of Sciences and other Russian archaeologists from the Institute of Archaeology and Ethnography of the Siberian Branch of the Russian Academy of Sciences in Novosibirsk Akademgorodok investigated the cave and found the finger bone of a juvenile female hominin originally dated to 50,000–30,000 years ago.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Denisovan"
+   ]
+  },
+  {
+   "claim": "Mitochondrial DNA analysis revealed a new human species.",
+   "quote": "The specimen was originally named X-woman because matrilineal mitochondrial DNA (mtDNA) extracted from the bone demonstrated it to belong to a novel ancient hominin, genetically distinct both from contemporary modern humans and from Neanderthals.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Denisovan"
+   ]
+  },
+  {
+   "claim": "Denisovans had dark skin, eyes and hair, with a Neanderthal-like build.",
+   "quote": "Denisovans interbred with modern humans, with a high percentage (roughly 5%) of Denisovan DNA occurring in Melanesians, Aboriginal Australians, and Filipino Negritos. In contrast, 0.2% derives from Denisovan ancestry in mainland Asians and Native Americans.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Denisovan"
+   ]
+  },
+  {
+   "claim": "They interbred with modern humans, leaving traces in Asia.",
+   "quote": "Denisovans interbred with modern humans, with a high percentage (roughly 5%) of Denisovan DNA occurring in Melanesians, Aboriginal Australians, and Filipino Negritos. In contrast, 0.2% derives from Denisovan ancestry in mainland Asians and Native Americans.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Denisovan"
+   ]
+  },
+  {
+   "claim": "Denisova Cave, Russia, on the western edges of the Altai Mountains.",
+   "quote": "The Denisova Cave is located in Altai Krai, Russia, in south-central Siberia, on the western edges of the Altai Mountains.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Denisovan"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "Location map of China.\nEquiDistantConicProjection :\nCentral  parallel :\n\n* N: 36.0° N\n\nCentral meridian :\n\n* E: 104.0° E",
+   "source": "https://commons.wikimedia.org/wiki/File:China_edcp_relief_location_map.jpg",
+   "author": "Uwe Dedering",
+   "licence": "CC BY-SA 3.0"
+  },
+  {
+   "what": "Artifacts and faunal remains from Denisova Cave. Originals exhibited in the special exhibition \"Le troisième Homme\" at t",
+   "source": "https://commons.wikimedia.org/wiki/File:Denisova_Cave_lithic_and_osseous_artifacts_grey.jpg",
+   "author": "Thilo Parg",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "what": "Replica of a Denisovan molar, originally found in Denisova Cave in 2000, at the Museum of Natural Sciences in Brussels, ",
+   "source": "https://commons.wikimedia.org/wiki/File:Denisova_Molar.jpg",
+   "author": "Thilo Parg",
+   "licence": "CC BY-SA 3.0"
+  },
+  {
+   "what": "Replica of a Denisovan finger bone fragment, originally found in Denisova Cave in 2008, at the Museum of Natural Science",
+   "source": "https://commons.wikimedia.org/wiki/File:Denisova_Phalanx_distalis.jpg",
+   "author": "Thilo Parg",
+   "licence": "CC BY-SA 3.0"
+  }
+ ],
+ "youtube": {
+  "title": "DENISOVANS #shorts",
+  "description": "Discover the Denisovans, an ancient human species that roamed across Asia. First identified in 2008 from a finger bone in Siberia, their genetic legacy lives on in modern humans. Follow ORDELVA for more fascinating mysteries of the past. Sources: https://en.wikipedia.org/wiki/Denisovan\n\nImage credits (Wikimedia Commons):\n- Uwe Dedering – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:China_edcp_relief_location_map.jpg\n- Thilo Parg – CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Denisova_Cave_lithic_and_osseous_artifacts_grey.jpg\n- Thilo Parg – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:Denisova_Molar.jpg\n- Thilo Parg – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:Denisova_Phalanx_distalis.jpg\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Denisovans",
+   "ancient humans",
+   "archaeology",
+   "genetics",
+   "prehistoric",
+   "Siberia",
+   "Asia",
+   "fossils",
+   "mitochondrial DNA",
+   "evolution"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "DENISOVANS UNVEILE",
+   "ANCIENT HUMAN MYST"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Denisovan"
+}

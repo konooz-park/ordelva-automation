@@ -495,5 +495,30 @@
   "kind": "auto",
   "result": "error",
   "error": "'>' not supported between instances of 'str' and 'NoneType'"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Denisovan",
+  "format": "short",
+  "kind": "auto",
+  "id": "20261210-denisovan",
+  "decision": "hold",
+  "result": "hold"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "1883 eruption of Krakatoa",
+  "format": "short",
+  "kind": "auto",
+  "result": "error",
+  "error": "dictionary update sequence element #0 has length 1; 2 is required"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Homo floresiensis",
+  "format": "short",
+  "kind": "auto",
+  "result": "error",
+  "error": "'>' not supported between instances of 'str' and 'NoneType'"
  }
 ]

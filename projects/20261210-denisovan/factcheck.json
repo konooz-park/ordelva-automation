@@ -1,0 +1,33 @@
+{
+ "ok": false,
+ "problems": [
+  "claim None: First identified in 2008 from a finger bone in Denisova Cave, Siberia. (The quote mentions the discovery of the finger bone in 2008, which supports the )",
+  "claim None: Mitochondrial DNA analysis revealed a new human species. (The quote directly states that the specimen was named X-woman because it belonge)"
+ ],
+ "details": [
+  {
+   "claim": "Denisovans, an ancient human species, roamed across Asia during the Middle to Late Pleistocene, approximately 200,000–32,000 years ago.",
+   "quote_found": true
+  },
+  {
+   "claim": "First identified in 2008 from a finger bone in Denisova Cave, Siberia.",
+   "quote_found": true
+  },
+  {
+   "claim": "Mitochondrial DNA analysis revealed a new human species.",
+   "quote_found": true
+  },
+  {
+   "claim": "Denisovans had dark skin, eyes and hair, with a Neanderthal-like build.",
+   "quote_found": true
+  },
+  {
+   "claim": "They interbred with modern humans, leaving traces in Asia.",
+   "quote_found": true
+  },
+  {
+   "claim": "Denisova Cave, Russia, on the western edges of the Altai Mountains.",
+   "quote_found": true
+  }
+ ]
+}
