@@ -520,5 +520,31 @@
   "kind": "auto",
   "result": "error",
   "error": "'>' not supported between instances of 'str' and 'NoneType'"
+ },
+ {
+  "date": "2026-12-11",
+  "topic": "Richat Structure",
+  "format": "short",
+  "kind": "auto",
+  "id": "20261211-richat-structure",
+  "decision": "hold",
+  "result": "hold"
+ },
+ {
+  "date": "2026-12-11",
+  "topic": "Darvaza gas crater",
+  "format": "short",
+  "kind": "auto",
+  "id": "20261211-darvaza-gas-crater",
+  "decision": "hold",
+  "result": "hold"
+ },
+ {
+  "date": "2026-12-11",
+  "topic": "Lake Nyos disaster",
+  "format": "short",
+  "kind": "auto",
+  "result": "error",
+  "error": "'>' not supported between instances of 'str' and 'NoneType'"
  }
 ]

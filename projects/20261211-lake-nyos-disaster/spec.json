@@ -1,0 +1,168 @@
+{
+ "id": "20261211-lake-nyos-disaster",
+ "format": "short",
+ "title": "Lake Nyos disaster",
+ "pillar": "geography",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "wonder",
+  "seed": 214
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "In 1986, a limnic eruption at Lake Nyos in northwestern Cameroon killed 1,746 people and 3,500 livestock.",
+   "say": "In nineteen eighty-six, a limnic eruption at Lake Nyos in northwestern Cameroon killed one thousand seven hundred and forty-six people and three thousand five hundred livestock.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261211-lake-nyos-disaster/media/a1149627e001.jpg",
+    "credit": "Photographer: Bill Evans, USGS / Public domain"
+   },
+   "sfx": []
+  },
+  {
+   "text": "The gas cloud, initially rising at nearly 100 km/h (62 mph; 28 m/s), descended onto nearby villages, suffocating people and livestock within 25 km (16 miles) of the lake.",
+   "say": "The gas cloud, initially rising at nearly 100 km/h (62 mph; 28 m/s), descended onto nearby villages, suffocating people and livestock within 25 km (16 miles) of the lake.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261211-lake-nyos-disaster/media/a1149627e001.jpg",
+    "credit": "Photographer: Bill Evans, USGS / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Survivor Joseph Nkwain described his daughter as already dead when he awoke after the gases had struck.",
+   "say": "Survivor Joseph Nkwain described his daughter as already dead when he awoke after the gases had struck.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261211-lake-nyos-disaster/media/a1149627e001.jpg",
+    "credit": "Photographer: Bill Evans, USGS / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Following the disaster, a degassing system was installed to prevent future eruptions, with the first permanent pipe installed in 2001.",
+   "say": "Following the disaster, a degassing system was installed to prevent future eruptions, with the first permanent pipe installed in 2001.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261211-lake-nyos-disaster/media/a1149627e001.jpg",
+    "credit": "Photographer: Bill Evans, USGS / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Lake Nyos remains a cautionary tale of the hidden dangers of volcanic lakes, with similar risks suspected at Lake Kivu.",
+   "say": "Lake Nyos remains a cautionary tale of the hidden dangers of volcanic lakes, with similar risks suspected at Lake Kivu.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261211-lake-nyos-disaster/media/a1149627e001.jpg",
+    "credit": "Photographer: Bill Evans, USGS / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Follow ORDELVA for more.",
+   "say": "Follow ORDELVA for more.",
+   "scene": {
+    "type": "title",
+    "title": "LIVE",
+    "subtitle": "MORE #SHORTS",
+    "bg": {
+     "type": "image",
+     "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261211-lake-nyos-disaster/media/a1149627e001.jpg",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "On 21 August 1986, a limnic eruption at Lake Nyos in northwestern Cameroon killed 1,746 people and 3,500 livestock.",
+   "quote": "On 21 August 1986, a limnic eruption at Lake Nyos in northwestern Cameroon killed 1,746 people and 3,500 livestock.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Nyos_disaster"
+   ]
+  },
+  {
+   "claim": "The gas cloud initially rose at nearly 100 km/h and then, being heavier than air, descended onto nearby villages, suffocating people and livestock within 25 km (16 miles) of the lake.",
+   "quote": "The gas cloud initially rose at nearly 100 km/h (62 mph; 28 m/s) and then, being heavier than air, descended onto nearby villages, suffocating people and livestock within 25 km (16 miles) of the lake.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Nyos_disaster"
+   ]
+  },
+  {
+   "claim": "Scientists concluded from evidence that a 100 metres column of water and foam formed at the surface of the lake, spawning a wave of at least 25 metres that swept the shore on one side.",
+   "quote": "Scientists concluded from evidence that a 100 metres (330 ft) column of water and foam formed at the surface of the lake, spawning a wave of at least 25 metres (82 ft) that swept the shore on one side.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Nyos_disaster"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "Artificial carbon dioxide vent in Lake Nyos, Cameroon. 2006.\nIn 1986, Lake Nyos, in the volcanic region of Cameroon, rel",
+   "source": "https://commons.wikimedia.org/wiki/File:Lake_nyos_co2_vent.jpg",
+   "author": "Photographer: Bill Evans, USGS",
+   "licence": "Public domain"
+  }
+ ],
+ "youtube": {
+  "title": "Lake Nyos: The Deadly CO2 Eruption #shorts",
+  "description": "Discover the tragic 1986 Lake Nyos disaster in Cameroon, where a sudden release of CO2 killed 1,746 people and 3,500 animals. Learn about the ongoing efforts to prevent future eruptions. Sources: https://en.wikipedia.org/wiki/Lake_Nyos_disaster\n\nImage credits (Wikimedia Commons):\n- Photographer: Bill Evans, USGS – Public domain – https://commons.wikimedia.org/wiki/File:Lake_nyos_co2_vent.jpg\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Lake Nyos",
+   "CO2 eruption",
+   "Cameroon",
+   "volcanic lake",
+   "limnic eruption",
+   "disaster",
+   "science",
+   "history",
+   "geography",
+   "mystery"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "CO2 ERUPTION: LAKE",
+   "CAMEROON 1986"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Lake_Nyos_disaster"
+}

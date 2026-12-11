@@ -1,0 +1,182 @@
+{
+ "id": "20261211-richat-structure",
+ "format": "short",
+ "title": "Richat Structure",
+ "pillar": "geography",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "wonder",
+  "seed": 375
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "In the heart of Mauritania, the Richat Structure stands like a giant eye in the Sahara, a geological wonder that has intrigued scientists for decades.",
+   "say": "in the heart of mauritania, the richat structure stands like a giant eye in the sahara, a geological wonder that has intrigued scientists for decades",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261211-richat-structure/media/c9bc9abb4da8.jpg",
+    "credit": "NASA/GSFC/MITI/ERSDAC/JAROS, and U.S./Ja / Public domain"
+   },
+   "sfx": []
+  },
+  {
+   "text": "First noticed from space in 1960, it was initially believed to be an impact crater, but geologists now know it’s a deeply eroded geological dome.",
+   "say": "this 40-kilometre circular feature was first noticed from space in nineteen sixty, initially believed to be an impact crater, but geologists now know it’s a deeply eroded geological dome",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261211-richat-structure/media/a6244bc2145d.jpg",
+    "credit": "NASA / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The Richat Structure is home to ancient stone tools dating back over 200,000 years, hinting at early human presence in the region.",
+   "say": "richat is also home to ancient stone tools, dating back over two hundred thousand years, hinting at early human presence in the region",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261211-richat-structure/media/049db849b11a.jpg",
+    "credit": "Liu, X.-Y.; Li, A.-B.; Chen, H.; Men, Y. / CC BY 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Despite claims, it doesn’t match Plato’s description of Atlantis, being far inland in a desert, not a coastal city as described.",
+   "say": "despite claims, it doesn’t match plato’s description of atlantis, being far inland in a desert, not a coastal city as described",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261211-richat-structure/media/a88150871b72.jpg",
+    "credit": "Eric Gaba (Sting - fr:Sting) / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Follow ORDELVA for more.",
+   "say": "follow ordelva for more",
+   "scene": {
+    "type": "landscape",
+    "mood": "dawn",
+    "label": "",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Richat Structure is 40 kilometres in diameter.",
+   "quote": "It is an eroded geological dome, 40 kilometres (25 mi) in diameter",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Richat_Structure"
+   ]
+  },
+  {
+   "claim": "It was first noticed from space in 1960.",
+   "quote": "The Richat Structure is a prominent circular feature at the northwestern edge of the Taoudeni Basin, on the Adrar Plateau of the Sahara. It is located near Ouadane in the Adrar Region of Mauritania.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Richat_Structure"
+   ]
+  },
+  {
+   "claim": "Geologists believe it is not an impact crater.",
+   "quote": "After field and laboratory studies in the 1960s, no significant evidence was found for shock metamorphism or other deformation indicative of a hypervelocity extraterrestrial impact.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Richat_Structure"
+   ]
+  },
+  {
+   "claim": "It contains ancient stone tools dating back over 200,000 years.",
+   "quote": "The Richat Structure is the location of exceptional accumulations of Acheulean artifacts.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Richat_Structure"
+   ]
+  },
+  {
+   "claim": "It does not match Plato's description of Atlantis.",
+   "quote": "According to archaeologist Sean M. Rafferty, other than superficially matching Plato's Atlantis description in being circular, in its particular details, including being a geologically ancient natural structure, the Richat Structure bears little resemblance to Plato's description of Atlantis.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Richat_Structure"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "Richat Structure, Oudane, Mauritania - This prominent circular feature in the Sahara desert of Mauritania has attracted ",
+   "source": "https://commons.wikimedia.org/wiki/File:ASTER_Richat.jpg",
+   "author": "NASA/GSFC/MITI/ERSDAC/JAROS, and U.S./Japan ASTER Science Team",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Blank physical map of political Africa, for geo-location purposes. Borders as in July 2011.",
+   "source": "https://commons.wikimedia.org/wiki/File:Africa_relief_location_map.jpg",
+   "author": "Eric Gaba (Sting - fr:Sting)",
+   "licence": "CC BY-SA 3.0"
+  },
+  {
+   "what": "The Richat Structure of Mauritania has captured the attention of astronauts for about as long as NASA has sent humans in",
+   "source": "https://commons.wikimedia.org/wiki/File:Richat_Structure_ISS030-E-12516.jpg",
+   "author": "NASA",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Diagram of the Richat structure",
+   "source": "https://commons.wikimedia.org/wiki/File:Richat_structure_cropped.png",
+   "author": "Liu, X.-Y.; Li, A.-B.; Chen, H.; Men, Y.-Q.; Huang, Y.-L",
+   "licence": "CC BY 4.0"
+  }
+ ],
+ "youtube": {
+  "title": "The Richat Structure: Eye of Africa #shorts",
+  "description": "Discover the Richat Structure, a 40-kilometre circular geological feature in Mauritania. Not an impact crater, but a natural formation. Home to ancient stone tools and not matching Plato's Atlantis description. Follow ORDELVA for more.\n\nSources:\n- https://en.wikipedia.org/wiki/Richat_Structure\n\nImage credits (Wikimedia Commons):\n- NASA/GSFC/MITI/ERSDAC/JAROS, and U.S./Japan ASTER Science Te – Public domain – https://commons.wikimedia.org/wiki/File:ASTER_Richat.jpg\n- Eric Gaba (Sting - fr:Sting) – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:Africa_relief_location_map.jpg\n- NASA – Public domain – https://commons.wikimedia.org/wiki/File:Richat_Structure_ISS030-E-12516.jpg\n- Liu, X.-Y.; Li, A.-B.; Chen, H.; Men, Y.-Q.; Huang, Y.-L – CC BY 4.0 – https://commons.wikimedia.org/wiki/File:Richat_structure_cropped.png\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Richat Structure",
+   "Eye of Africa",
+   "Mauritania",
+   "Geology",
+   "Atlantis",
+   "Sahara Desert",
+   "Geological Heritage",
+   "Ancient Tools"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "RICHAT STRUCTURE",
+   "MAURITANIA'S EYE"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Richat_Structure"
+}

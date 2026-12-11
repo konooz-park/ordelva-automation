@@ -1,0 +1,216 @@
+{
+ "id": "20261211-darvaza-gas-crater",
+ "format": "short",
+ "title": "Darvaza gas crater",
+ "pillar": "geography",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "wonder",
+  "seed": 338
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "In 1971, drilling in the Karakum Desert, Turkmenistan, ignited a natural gas crater.",
+   "say": "nineteen seventy-one",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261211-darvaza-gas-crater/media/a442eb3358b9.jpg",
+    "credit": "Tormod Sandtorv / CC BY-SA 2.0"
+   },
+   "sfx": []
+  },
+  {
+   "text": "The crater, known as the 'Door to Hell', has burned ever since.",
+   "say": "the crater",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261211-darvaza-gas-crater/media/a442eb3358b9.jpg",
+    "credit": "Tormod Sandtorv / CC BY-SA 2.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Measuring 60 to 70 meters across, it's a sight to behold, but a health hazard.",
+   "say": "sixty to seventy meters",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261211-darvaza-gas-crater/media/a442eb3358b9.jpg",
+    "credit": "Tormod Sandtorv / CC BY-SA 2.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "In 2022, President Berdimuhamedow aimed to extinguish the fire, but the crater remains.",
+   "say": "two thousand twenty-two",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261211-darvaza-gas-crater/media/a442eb3358b9.jpg",
+    "credit": "Tormod Sandtorv / CC BY-SA 2.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Recent data shows methane emissions are declining, but the crater still burns.",
+   "say": "methane emissions",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261211-darvaza-gas-crater/media/a442eb3358b9.jpg",
+    "credit": "Tormod Sandtorv / CC BY-SA 2.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Tourists can visit, but the journey is challenging.",
+   "say": "tourists",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261211-darvaza-gas-crater/media/a442eb3358b9.jpg",
+    "credit": "Tormod Sandtorv / CC BY-SA 2.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "In 2013, explorer George Kourounis descended into the crater for scientific research.",
+   "say": "two thousand thirteen",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261211-darvaza-gas-crater/media/dfd1493d2f6c.jpg",
+    "credit": "Bjørn Christian Tørrissen / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "His mission: collect samples for the Extreme Microbiome Project.",
+   "say": "Extreme Microbiome Project",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261211-darvaza-gas-crater/media/dfd1493d2f6c.jpg",
+    "credit": "Bjørn Christian Tørrissen / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Follow ORDELVA for more.",
+   "say": "Follow ORDELVA for more.",
+   "scene": {
+    "type": "title",
+    "title": "DARVAZA GAS CRATER",
+    "subtitle": "",
+    "bg": {
+     "type": "image",
+     "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261211-darvaza-gas-crater/media/dfd1493d2f6c.jpg",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The crater has been burning since 1971.",
+   "quote": "The crater is a burning natural gas field collapsed into a cavern near Darvaza, Turkmenistan, and has been burning since 1971.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Darvaza_gas_crater"
+   ]
+  },
+  {
+   "claim": "The crater measures 60 to 70 meters in diameter.",
+   "quote": "The crater is 60–70 metres (200–230 ft) in diameter.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Darvaza_gas_crater"
+   ]
+  },
+  {
+   "claim": "President Berdimuhamedow announced plans to extinguish the crater in 2022.",
+   "quote": "In January 2022, Berdimuhamedow announced plans to extinguish the crater, citing deleterious effects on local health, the environment, and the natural gas industry.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Darvaza_gas_crater"
+   ]
+  },
+  {
+   "claim": "Recent data shows a decline in methane emissions.",
+   "quote": "Data from Carbon Mapper shows that the crater emitted an average of about 1,300 kilograms of methane per hour from 2022 to 2025.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Darvaza_gas_crater"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "The \"Door to Hell\" and the surrounding areas, including where the tents usually are pitched, a couple of hundred meters ",
+   "source": "https://commons.wikimedia.org/wiki/File:Derweze-Surroundings.JPG",
+   "author": "Bjørn Christian Tørrissen",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "what": "The Door to Hell, a burning natural gas field in Derweze, Turkmenistan. This image is made from three 17mm shots stitche",
+   "source": "https://commons.wikimedia.org/wiki/File:Darvasa_gas_crater_panorama.jpg",
+   "author": "Tormod Sandtorv",
+   "licence": "CC BY-SA 2.0"
+  }
+ ],
+ "youtube": {
+  "title": "DARVAZA GAS CRATER: THE 'DOOR TO HELL' #shorts",
+  "description": "The Darvaza gas crater, also known as the 'Door to Hell', has been burning since 1971. Follow ORDELVA for more. #Darvaza #GasCrater #DoorToHell\n\nSources:\n- https://en.wikipedia.org/wiki/Darvaza_gas_crater\n\nImage credits (Wikimedia Commons):\n- Bjørn Christian Tørrissen – CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Derweze-Surroundings.JPG\n- Tormod Sandtorv – CC BY-SA 2.0 – https://commons.wikimedia.org/wiki/File:Darvasa_gas_crater_panorama.jpg\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Darvaza",
+   "Gas Crater",
+   "Door to Hell",
+   "Karakum Desert",
+   "Turkmenistan",
+   "Methane",
+   "Tourism",
+   "Exploration",
+   "History"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "DARVAZA GAS CRATER",
+   "THE DOOR TO HELL"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Darvaza_gas_crater"
+}

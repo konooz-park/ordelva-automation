@@ -1,0 +1,33 @@
+{
+ "ok": false,
+ "problems": [
+  "claim UNCLEAR: Recent data shows a decline in methane emissions. (The quote only provides data on methane emissions from 2022 to 2025, but does no)",
+  "statement without source: Tourists can visit, but the journey is challenging. (The quote does not provide information about tourists visiting the crater or the)"
+ ],
+ "details": [
+  {
+   "claim": "The crater has been burning since 1971.",
+   "quote_found": true
+  },
+  {
+   "claim": "The crater measures 60 to 70 meters in diameter.",
+   "quote_found": true
+  },
+  {
+   "claim": "President Berdimuhamedow announced plans to extinguish the crater in 2022.",
+   "quote_found": true
+  },
+  {
+   "claim": "Recent data shows a decline in methane emissions.",
+   "quote_found": true
+  },
+  {
+   "number": "2013",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "extra_statement": "Tourists can visit, but the journey is challenging.",
+   "verdict": "NOT_SUPPORTED"
+  }
+ ]
+}

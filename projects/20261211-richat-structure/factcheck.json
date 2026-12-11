@@ -1,0 +1,29 @@
+{
+ "ok": false,
+ "problems": [
+  "number 200000 in narration not found in sources",
+  "claim None: It was first noticed from space in 1960. ()"
+ ],
+ "details": [
+  {
+   "claim": "The Richat Structure is 40 kilometres in diameter.",
+   "quote_found": true
+  },
+  {
+   "claim": "It was first noticed from space in 1960.",
+   "quote_found": true
+  },
+  {
+   "claim": "Geologists believe it is not an impact crater.",
+   "quote_found": true
+  },
+  {
+   "claim": "It contains ancient stone tools dating back over 200,000 years.",
+   "quote_found": true
+  },
+  {
+   "claim": "It does not match Plato's description of Atlantis.",
+   "quote_found": true
+  }
+ ]
+}
