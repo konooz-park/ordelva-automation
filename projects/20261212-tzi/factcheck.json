@@ -1,0 +1,34 @@
+{
+ "ok": false,
+ "problems": [
+  "quote not found in source: Ötzi, Europe's oldest natural mummy, lived around 3275 BC.",
+  "claim None: His shoes were waterproof and wide, designed for snow, possibly part of snowshoes. (The quote does not provide enough information to fully support the claim. While )",
+  "claim None: Examinations revealed Ötzi suffered from arthritis and other health issues, likely causing (The quote directly supports the claim by detailing the specific health issues fo)"
+ ],
+ "details": [
+  {
+   "claim": "Ötzi, Europe's oldest natural mummy, lived around 3275 BC.",
+   "quote_found": false
+  },
+  {
+   "claim": "His shoes were waterproof and wide, designed for snow, possibly part of snowshoes.",
+   "quote_found": true
+  },
+  {
+   "claim": "Examinations revealed Ötzi suffered from arthritis and other health issues, likely causing him chronic pain.",
+   "quote_found": true
+  },
+  {
+   "number": "19",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "1991",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "3275",
+   "note": "in source text but not in a cited quote"
+  }
+ ]
+}

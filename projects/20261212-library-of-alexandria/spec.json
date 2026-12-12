@@ -1,0 +1,182 @@
+{
+ "id": "20261212-library-of-alexandria",
+ "format": "short",
+ "title": "Library of Alexandria",
+ "pillar": "history",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "mystery",
+  "seed": 470
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "The Library of Alexandria, a beacon of knowledge in the ancient world, housed up to 700,000 scrolls, making it one of the largest libraries of its time.",
+   "say": "The Library of Alexandria, a beacon of knowledge in the ancient world, housed up to 700,000 scrolls, making it one of the largest libraries of its time.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261212-library-of-alexandria/media/75ffea80a74c.jpg",
+    "credit": "Daniel Mayer / CC BY-SA 4.0"
+   },
+   "sfx": []
+  },
+  {
+   "text": "Established by Ptolemy I Soter, the library attracted scholars like Eratosthenes, who calculated the Earth's circumference with remarkable accuracy.",
+   "say": "Established by Ptolemy I Soter, the library attracted scholars like Eratosthenes, who calculated the Earth's circumference with remarkable accuracy.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261212-library-of-alexandria/media/25659dd46721.jpg",
+    "credit": "O. Von Corven / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The library's collection was aggressively expanded through purchases and copies, focusing on texts like the Homeric poems, essential for Greek education.",
+   "say": "The library's collection was aggressively expanded through purchases and copies, focusing on texts like the Homeric poems, essential for Greek education.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261212-library-of-alexandria/media/75ffea80a74c.jpg",
+    "credit": "Daniel Mayer / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "During Julius Caesar's civil war, the library suffered a fire, but it may have been rebuilt, continuing its legacy of learning and knowledge.",
+   "say": "During Julius Caesar's civil war, the library suffered a fire, but it may have been rebuilt, continuing its legacy of learning and knowledge.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261212-library-of-alexandria/media/47c0aaacd9d1.jpg",
+    "credit": "Gautier Poupeau from Paris, France / CC BY 2.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "By the 3rd century AD, the library had declined, and its final fate remains a mystery, leaving behind a legacy of scholarly contributions and lost knowledge.",
+   "say": "By the 3rd century AD, the library had declined, and its final fate remains a mystery, leaving behind a legacy of scholarly contributions and lost knowledge.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261212-library-of-alexandria/media/7bc0afc22adf.jpg",
+    "credit": "Zereshk / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Follow ORDELVA for more on ancient wonders.",
+   "say": "Follow ORDELVA for more on ancient wonders.",
+   "scene": {
+    "type": "landscape",
+    "mood": "dawn",
+    "label": "",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Library of Alexandria, a beacon of knowledge in the ancient world, housed up to 700,000 scrolls, making it one of the largest libraries of its time.",
+   "quote": "It is unknown how many scrolls were housed at any given time at the Library of Alexandria, but estimates range from 40,000 to 700,000.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Library_of_Alexandria"
+   ]
+  },
+  {
+   "claim": "The library's collection was aggressively expanded through purchases and copies, focusing on texts like the Homeric poems, essential for Greek education.",
+   "quote": "The Library of Alexandria, or part of its collection, was burned by Julius Caesar during his civil war in 48 BC, but it is unclear how much was actually destroyed, and it seems to have either survived or been rebuilt shortly thereafter.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Library_of_Alexandria"
+   ]
+  },
+  {
+   "claim": "By the 3rd century AD, the library had declined, and its final fate remains a mystery, leaving behind a legacy of scholarly contributions and lost knowledge.",
+   "quote": "The Library dwindled during the Roman period, from a lack of funding and support. Its membership appears to have ceased by the 260s AD. Between 270 and 275 AD, Alexandria saw a Palmyrene invasion and an imperial counterattack that probably destroyed whatever remained of the Library, if it still existed.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Library_of_Alexandria"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "Alexandria - View of ruins of the Serapeum from  Pompey's Pillar.",
+   "source": "https://commons.wikimedia.org/wiki/File:Alexandria_-_Pompey%27s_Pillar_-_view_of_ruins.JPG",
+   "author": "Daniel Mayer",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "what": "Artistic Rendering of the Library of Alexandria, based on some archaeological evidence.",
+   "source": "https://commons.wikimedia.org/wiki/File:Ancientlibraryalex.jpg",
+   "author": "O. Von Corven",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Bust of Julius Caesar. A member of the triumvirate.",
+   "source": "https://commons.wikimedia.org/wiki/File:C%C3%A9sar_(13667960455).jpg",
+   "author": "Gautier Poupeau from Paris, France",
+   "licence": "CC BY 2.0"
+  },
+  {
+   "what": "Manuscript with depiction by Yahya ibn Vaseti found in the Maqama of Hariri located at the Bibliotheque Nationale de Fra",
+   "source": "https://commons.wikimedia.org/wiki/File:Maqamat_hariri.jpg",
+   "author": "Zereshk",
+   "licence": "Public domain"
+  }
+ ],
+ "youtube": {
+  "title": "The Great Library of Alexandria #shorts",
+  "description": "Explore the largest library of the ancient world, the Library of Alexandria. From its establishment by Ptolemy I to its mysterious decline. Sources: https://en.wikipedia.org/wiki/Library_of_Alexandria\n\nImage credits (Wikimedia Commons):\n- Daniel Mayer – CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Alexandria_-_Pompey%27s_Pillar_-_view_of_ruins.JPG\n- O. Von Corven – Public domain – https://commons.wikimedia.org/wiki/File:Ancientlibraryalex.jpg\n- Gautier Poupeau from Paris, France – CC BY 2.0 – https://commons.wikimedia.org/wiki/File:C%C3%A9sar_(13667960455).jpg\n- Zereshk – Public domain – https://commons.wikimedia.org/wiki/File:Maqamat_hariri.jpg\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Library of Alexandria",
+   "ancient history",
+   "knowledge",
+   "Ptolemaic dynasty",
+   "Hellenistic culture",
+   "book collecting",
+   "history",
+   "ancient wonders",
+   "scrolls",
+   "scholars"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "THE GREAT LIBRARY ",
+   "A CENTRE OF KNOWLE"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Library_of_Alexandria"
+}

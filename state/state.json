@@ -675,6 +675,42 @@
       "seconds": 57.13,
       "qa_passed": false,
       "lufs": -14.0
+    },
+    "20261212-franklin-s-lost-expedition": {
+      "id": "20261212-franklin-s-lost-expedition",
+      "created": "2026-12-12 06:38",
+      "title": "Franklin's lost expedition",
+      "format": "short",
+      "status": "held",
+      "pillar": "history",
+      "updated": "2026-12-12 07:04",
+      "qa_failures": [
+        "narration has 91 words; required 95-160"
+      ]
+    },
+    "20261212-library-of-alexandria": {
+      "id": "20261212-library-of-alexandria",
+      "created": "2026-12-12 07:04",
+      "title": "Library of Alexandria",
+      "format": "short",
+      "status": "held",
+      "pillar": "history",
+      "updated": "2026-12-12 07:50",
+      "qa_failures": [
+        "narration has 171 words; required 95-160"
+      ]
+    },
+    "20261212-tzi": {
+      "id": "20261212-tzi",
+      "created": "2026-12-12 07:50",
+      "title": "Ötzi",
+      "format": "short",
+      "status": "held",
+      "pillar": "history",
+      "updated": "2026-12-12 08:16",
+      "qa_failures": [
+        "narration has 77 words; required 95-160"
+      ]
     }
   },
   "errors": [

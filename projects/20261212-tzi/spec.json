@@ -1,0 +1,180 @@
+{
+ "id": "20261212-tzi",
+ "format": "short",
+ "title": "Ötzi",
+ "pillar": "history",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "mystery",
+  "seed": 955
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "On 19 September 1991, mountaineers Helmut and Erika Simon found Ötzi, the Iceman, near the Tisenjoch pass in the Ötztal Alps. #shorts",
+   "say": "On 19 September 1991, mountaineers Helmut and Erika Simon found Ötzi, the Iceman, near the Tisenjoch pass in the Ötztal Alps.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261212-tzi/media/5ba39d74ae93.jpg",
+    "credit": "Wolfgang Sauber / CC BY-SA 3.0"
+   },
+   "sfx": []
+  },
+  {
+   "text": "Ötzi, Europe's oldest natural mummy, lived around 3275 BC. His remains revealed insights into the Copper Age.",
+   "say": "Ötzi, Europe's oldest natural mummy, lived around 3275 BC. His remains revealed insights into the Copper Age.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261212-tzi/media/14e05e9688c2.jpg",
+    "credit": "Alex Lozupone / CC BY 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "His shoes were waterproof and wide, designed for snow, possibly part of snowshoes. #shorts",
+   "say": "His shoes were waterproof and wide, designed for snow, possibly part of snowshoes.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261212-tzi/media/418d0bcf1937.jpg",
+    "credit": "Bullenwächter / CC BY 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Ötzi's clothing and tools included a copper axe from southern Tuscany, a status symbol in his time.",
+   "say": "Ötzi's clothing and tools included a copper axe from southern Tuscany, a status symbol in his time.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261212-tzi/media/446dc498da30.jpg",
+    "credit": "Wierer, U., Arrighi, S., Bertola, S., Ka / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Examinations revealed Ötzi suffered from arthritis and other health issues, likely causing him chronic pain.",
+   "say": "Examinations revealed Ötzi suffered from arthritis and other health issues, likely causing him chronic pain.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261212-tzi/media/5ba39d74ae93.jpg",
+    "credit": "Wolfgang Sauber / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Follow ORDELVA for more on history, science, and genuine mysteries.",
+   "say": "Follow ORDELVA for more on history, science, and genuine mysteries.",
+   "scene": {
+    "type": "landscape",
+    "mood": "dawn",
+    "label": "",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Ötzi, Europe's oldest natural mummy, lived around 3275 BC.",
+   "quote": "Ötzi, Europe's oldest natural mummy, lived around 3275 BC.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/%C3%96tzi"
+   ]
+  },
+  {
+   "claim": "His shoes were waterproof and wide, designed for snow, possibly part of snowshoes.",
+   "quote": "The shoes were waterproof and wide, seemingly designed for walking across the snow. They were constructed using bearskin for the soles, deer hide for the top panels, and a netting made of tree bark.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/%C3%96tzi"
+   ]
+  },
+  {
+   "claim": "Examinations revealed Ötzi suffered from arthritis and other health issues, likely causing him chronic pain.",
+   "quote": "Examination of Ötzi's bones, joints and muscles found evidence of long-term damage sustained before his death. Medical imaging showed damage to his spine and arthritis and other abnormalities affecting his right knee and ankle.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/%C3%96tzi"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "Archeoparc (Schnals valley / South Tyrol). Museum: Reconstruction of the neolithic clothes  worn by Ötzi.",
+   "source": "https://commons.wikimedia.org/wiki/File:Archeoparc_-_Museum_%C3%96tzi_Kleidung.jpg",
+   "author": "Wolfgang Sauber",
+   "licence": "CC BY-SA 3.0"
+  },
+  {
+   "what": "This photo was taken or the shoes, a replica created by Czech researcher Dr. Petr Hlavácek, which were on display at the",
+   "source": "https://commons.wikimedia.org/wiki/File:OtzishoesS1340065.jpg",
+   "author": "Alex Lozupone",
+   "licence": "CC BY 4.0"
+  },
+  {
+   "what": "Reconstruction of the copper axe of Ötzi the Iceman. Reconstruction made by ArchäoTechnik Wulf Hein, Dorn-Assenheim, Ger",
+   "source": "https://commons.wikimedia.org/wiki/File:ReconstructedOetziAxe.jpg",
+   "author": "Bullenwächter",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "what": "Results of the present study integrated to past reconstructions of Ötzi‘s last days, based on the Iceman last itinerary ",
+   "source": "https://commons.wikimedia.org/wiki/File:%C3%96tzi%E2%80%98s_last_days.png",
+   "author": "Wierer, U., Arrighi, S., Bertola, S., Kaufmann, G., Baumgarten, B., Pedrotti, A., Pernter, P. and Pelegrin, J.",
+   "licence": "CC BY-SA 4.0"
+  }
+ ],
+ "youtube": {
+  "title": "Ötzi the Iceman: Europe's Oldest Mummy #shorts",
+  "description": "Discover the secrets of Ötzi, the Iceman, Europe's oldest natural mummy, who lived around 3275 BC. His shoes, made for snow, and health issues revealed by his remains. Follow ORDELVA for more on history, science, and genuine mysteries. #shorts Sources: https://en.wikipedia.org/wiki/%C3%96tzi\n\nImage credits (Wikimedia Commons):\n- Wolfgang Sauber – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:Archeoparc_-_Museum_%C3%96tzi_Kleidung.jpg\n- Alex Lozupone – CC BY 4.0 – https://commons.wikimedia.org/wiki/File:OtzishoesS1340065.jpg\n- Bullenwächter – CC BY 3.0 – https://commons.wikimedia.org/wiki/File:ReconstructedOetziAxe.jpg\n- Wierer, U., Arrighi, S., Bertola, S., Kaufmann, G., Baumgart – CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:%C3%96tzi%E2%80%98s_last_days.png\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Ötzi",
+   "Iceman",
+   "Copper Age",
+   "mummy",
+   "history",
+   "science",
+   "genuine mysteries",
+   "Ötztal Alps"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "ÖTZI THE ICEMAN",
+   "EUROPE'S OLDEST MU"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/%C3%96tzi"
+}

@@ -1,0 +1,25 @@
+{
+ "ok": false,
+ "problems": [
+  "number 3 in narration not found in sources",
+  "claim NOT_SUPPORTED: The library's collection was aggressively expanded through purchases and copies, focusing  (The quote does not support the claim about the library's aggressive expansion or)"
+ ],
+ "details": [
+  {
+   "claim": "The Library of Alexandria, a beacon of knowledge in the ancient world, housed up to 700,000 scrolls, making it one of the largest libraries of its time.",
+   "quote_found": true
+  },
+  {
+   "claim": "The library's collection was aggressively expanded through purchases and copies, focusing on texts like the Homeric poems, essential for Greek education.",
+   "quote_found": true
+  },
+  {
+   "claim": "By the 3rd century AD, the library had declined, and its final fate remains a mystery, leaving behind a legacy of scholarly contributions and lost knowledge.",
+   "quote_found": true
+  },
+  {
+   "extra_statement": "During Julius Caesar's civil war, the library suffered a fire, but it may have been rebuilt, continuing its legacy of learning and knowledge.",
+   "verdict": "SUPPORTED"
+  }
+ ]
+}

@@ -1,0 +1,218 @@
+{
+ "id": "20261212-franklin-s-lost-expedition",
+ "format": "short",
+ "title": "Franklin's lost expedition",
+ "pillar": "history",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "mystery",
+  "seed": 665
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "In 1845, Captain Sir John Franklin set sail with two ships, HMS Erebus and HMS Terror, on a fateful journey through the Canadian Arctic.",
+   "say": "In eighteen forty-five, Captain Sir John Franklin set sail with two ships, HMS Erebus and HMS Terror, on a fateful journey through the Canadian Arctic.",
+   "scene": {
+    "type": "landscape",
+    "mood": "dawn",
+    "label": "dawn",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": []
+  },
+  {
+   "text": "Franklin's expedition, 129 men strong, aimed to navigate the Northwest Passage.",
+   "say": "Franklin's expedition, one hundred twenty-nine men strong, aimed to navigate the Northwest Passage.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261212-franklin-s-lost-expedition/media/fb001d2dc1cf.jpg",
+    "credit": "Gordon Leggett / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Trapped in ice near King William Island, the ships were abandoned in April 1848.",
+   "say": "Trapped in ice near King William Island, the ships were abandoned in April eighteen forty-eight.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261212-franklin-s-lost-expedition/media/1d8c044007d2.jpg",
+    "credit": "Gordon Leggett / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Survivors, led by Francis Crozier, set out towards the Canadian mainland.",
+   "say": "Survivors, led by Francis Crozier, set out towards the Canadian mainland.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261212-franklin-s-lost-expedition/media/adfe22713e4e.jpg",
+    "credit": "George P. Welsh / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Despite their efforts, the fate of all 129 men remains unknown, only confirmed in recent decades.",
+   "say": "Despite their efforts, the fate of all one hundred twenty-nine men remains unknown, only confirmed in recent decades.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261212-franklin-s-lost-expedition/media/6a037874da64.jpg",
+    "credit": "Hans van der Maarel / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "In 2014, the wreck of Erebus was discovered, followed by Terror two years later.",
+   "say": "In two thousand fourteen, the wreck of Erebus was discovered, followed by Terror two years later.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261212-franklin-s-lost-expedition/media/95dba5fc2efa.jpg",
+    "credit": "Illustrated London News - Getty / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Today, the wrecks lie protected as a National Historic Site.",
+   "say": "Today, the wrecks lie protected as a National Historic Site.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261212-franklin-s-lost-expedition/media/c64d2fbe8f94.jpg",
+    "credit": "Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Follow ORDELVA for more.",
+   "say": "Follow ORDELVA for more.",
+   "scene": {
+    "type": "landscape",
+    "mood": "dawn",
+    "label": "dawn",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Trapped in ice near King William Island, the ships were abandoned in April 1848.",
+   "quote": "After being icebound for more than a year, Erebus and Terror were abandoned in April 1848, by which point two dozen men, including Franklin, had died.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Franklin%27s_lost_expedition"
+   ]
+  },
+  {
+   "claim": "Survivors, led by Francis Crozier, set out towards the Canadian mainland.",
+   "quote": "The survivors, now led by Franklin's second-in-command, Francis Crozier, and Erebus's captain, James Fitzjames, set out for the Canadian mainland and disappeared.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Franklin%27s_lost_expedition"
+   ]
+  },
+  {
+   "claim": "Despite their efforts, the fate of all 129 men remains unknown, only confirmed in recent decades.",
+   "quote": "Cut marks on some of the bones recovered during these studies also supported allegations of cannibalism reported by Franklin searcher John Rae in 1854.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Franklin%27s_lost_expedition"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "This image was taken at Franklin Camp on Beechey Island, Nunavut, Canada on September 11, 2015. Three graves (L-R) comme",
+   "source": "https://commons.wikimedia.org/wiki/File:2018-09-30_01_Franklin_Camp_grave_images,_Nunavut_Canada_2015-09-11.jpg",
+   "author": "Gordon Leggett",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "what": "This composite image was taken at Franklin Camp on Beechey Island, Nunavut, Canada on September 11, 2015. Three headston",
+   "source": "https://commons.wikimedia.org/wiki/File:2018-09-30_02_Franklin_Camp_grave_images,_Nunavut_Canada_2015-09-11.jpg",
+   "author": "Gordon Leggett",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "what": "A chart illustrative of the cruise of the American Arctic expedition in search of sir John Franklin in the years 1850 &a",
+   "source": "https://commons.wikimedia.org/wiki/File:A_chart_illustrative_of_the_cruise_of_the_American_Arctic_expedition_in_search_of_sir_John_Franklin_in_the_years_1850_%26_51_fitted_out_by_Henry_Gunnell_-_UvA-BC_OTM_HB-KZL_101.14.13.jpg",
+   "author": "George P. Welsh",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Data sources: Natural Earth\nProjection: Stereographic projection, central meridian 100W, latitude of origin 90N",
+   "source": "https://commons.wikimedia.org/wiki/File:Franklin%27s-Lost-Expedition.png",
+   "author": "Hans van der Maarel",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "what": "Departure of the \"Erebus\" and \"Terror\" on the Arctic Expedition.",
+   "source": "https://commons.wikimedia.org/wiki/File:Franklin_Expedition_1845_-_HMS_Terror_-_Erebus.jpg",
+   "author": "Illustrated London News - Getty",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fundstücke der Erebus und Terror der Franklin Expedition, 1857 gefunden von Leopold McClintock",
+   "source": "https://commons.wikimedia.org/wiki/File:Franklin_exp.jpg",
+   "author": "unknown",
+   "licence": "Public domain"
+  }
+ ],
+ "youtube": {
+  "title": "Franklin's Lost Expedition #shorts",
+  "description": "Follow the ill-fated journey of Captain Sir John Franklin and his 129 men as they disappeared in the Canadian Arctic. Discover how their fate was only confirmed in recent decades. Sources: Wikipedia\n\nImage credits (Wikimedia Commons):\n- Gordon Leggett – CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:2018-09-30_01_Franklin_Camp_grave_images,_Nunavut_Canada_2015-09-11.jpg\n- Gordon Leggett – CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:2018-09-30_02_Franklin_Camp_grave_images,_Nunavut_Canada_2015-09-11.jpg\n- George P. Welsh – Public domain – https://commons.wikimedia.org/wiki/File:A_chart_illustrative_of_the_cruise_of_the_American_Arctic_expedition_in_search_of_sir_John_Franklin_in_the_years_1850_%26_51_fitted_out_by_Henry_Gunnell_-_UvA-BC_OTM_HB-KZL_101.14.13.jpg\n- Hans van der Maarel – CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Franklin%27s-Lost-Expedition.png\n- Illustrated London News - Getty – Public domain – https://commons.wikimedia.org/wiki/File:Franklin_Expedition_1845_-_HMS_Terror_-_Erebus.jpg\n- unknown – Public domain – https://commons.wikimedia.org/wiki/File:Franklin_exp.jpg\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Franklin",
+   "Lost Expedition",
+   "Canadian Arctic",
+   "Nunavut",
+   "HMS Erebus",
+   "HMS Terror",
+   "Parks Canada",
+   "Inuit",
+   "Cannibalism"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "FRANKLIN'S LOST EX",
+   "FATE UNREVEALED"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Franklin%27s_lost_expedition"
+}

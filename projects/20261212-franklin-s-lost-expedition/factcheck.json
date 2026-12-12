@@ -1,0 +1,32 @@
+{
+ "ok": false,
+ "problems": [
+  "claim UNCLEAR: Despite their efforts, the fate of all 129 men remains unknown, only confirmed in recent d (The quote does not provide information about the fate of all 129 men or confirm )"
+ ],
+ "details": [
+  {
+   "claim": "Trapped in ice near King William Island, the ships were abandoned in April 1848.",
+   "quote_found": true
+  },
+  {
+   "claim": "Survivors, led by Francis Crozier, set out towards the Canadian mainland.",
+   "quote_found": true
+  },
+  {
+   "claim": "Despite their efforts, the fate of all 129 men remains unknown, only confirmed in recent decades.",
+   "quote_found": true
+  },
+  {
+   "number": "1845",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "129",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "2014",
+   "note": "in source text but not in a cited quote"
+  }
+ ]
+}

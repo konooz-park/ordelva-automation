@@ -546,5 +546,32 @@
   "kind": "auto",
   "result": "error",
   "error": "'>' not supported between instances of 'str' and 'NoneType'"
+ },
+ {
+  "date": "2026-12-12",
+  "topic": "Franklin's lost expedition",
+  "format": "short",
+  "kind": "auto",
+  "id": "20261212-franklin-s-lost-expedition",
+  "decision": "hold",
+  "result": "hold"
+ },
+ {
+  "date": "2026-12-12",
+  "topic": "Library of Alexandria",
+  "format": "short",
+  "kind": "auto",
+  "id": "20261212-library-of-alexandria",
+  "decision": "hold",
+  "result": "hold"
+ },
+ {
+  "date": "2026-12-12",
+  "topic": "Ötzi",
+  "format": "short",
+  "kind": "auto",
+  "id": "20261212-tzi",
+  "decision": "hold",
+  "result": "hold"
  }
 ]
