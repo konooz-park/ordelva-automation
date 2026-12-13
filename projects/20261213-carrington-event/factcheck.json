@@ -1,0 +1,30 @@
+{
+ "ok": true,
+ "problems": [],
+ "details": [
+  {
+   "claim": "On 1 September 1859, the English astronomers Richard Carrington and Richard Hodgson independently recorded the earliest observations of a solar flare.",
+   "quote_found": true
+  },
+  {
+   "claim": "A geomagnetic storm of this magnitude, occurring today, has the potential to cause widespread electrical disruptions and blackouts as well as damage to the electrical power grid and satellites.",
+   "quote_found": true
+  },
+  {
+   "claim": "In 1909, an Australian gold miner named C. F. Herbert retold his observations of the 1859 aurora in a letter to the Daily News in Perth, describing it as a 'sight never to be forgotten'.",
+   "quote_found": true
+  },
+  {
+   "number": "2.6",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "600",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "extra_statement": "On 1 September 1859, Richard Carrington and Richard Hodgson independently recorded the earliest observations of a solar flare",
+   "verdict": "SUPPORTED"
+  }
+ ]
+}

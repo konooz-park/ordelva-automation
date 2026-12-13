@@ -573,5 +573,29 @@
   "id": "20261212-tzi",
   "decision": "hold",
   "result": "hold"
+ },
+ {
+  "date": "2026-12-13",
+  "topic": "1883 eruption of Krakatoa",
+  "format": "short",
+  "kind": "auto",
+  "result": "error",
+  "error": "dictionary update sequence element #0 has length 1; 2 is required"
+ },
+ {
+  "date": "2026-12-13",
+  "topic": "Homo floresiensis",
+  "format": "short",
+  "kind": "auto",
+  "result": "error",
+  "error": "'str' object has no attribute 'get'"
+ },
+ {
+  "date": "2026-12-13",
+  "topic": "Carrington Event",
+  "format": "short",
+  "kind": "auto",
+  "result": "error",
+  "error": "'>' not supported between instances of 'str' and 'NoneType'"
  }
 ]

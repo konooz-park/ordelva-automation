@@ -1,0 +1,163 @@
+{
+ "id": "20261213-carrington-event",
+ "format": "short",
+ "title": "Carrington Event",
+ "pillar": "science",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "mystery",
+  "seed": 820
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "On 1 September 1859, Richard Carrington and Richard Hodgson independently recorded the earliest observations of a solar flare, marking the first time a solar event was documented.",
+   "say": "On 1 September 1859",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261213-carrington-event/media/4914fdbad427.jpg",
+    "credit": "Richard Christopher Carrington / Public domain"
+   },
+   "sfx": []
+  },
+  {
+   "text": "This event, known as the Carrington Event, triggered a geomagnetic storm that disrupted telegraph systems worldwide, with auroras visible as far south as Cuba and Colombia.",
+   "say": "This event, known as the Carrington Event, triggered a geomagnetic storm, disrupting telegraph systems worldwide, with auroras visible as far south as Cuba and Colombia.",
+   "scene": {
+    "type": "landscape",
+    "mood": "dawn",
+    "label": "",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The storm caused auroras visible as far south as Cuba and Colombia, and sparked telegraph stations, leading to widespread disruptions.",
+   "say": "The storm caused auroras visible as far south as Cuba and Colombia, and sparked telegraph stations, leading to widespread disruptions.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261213-carrington-event/media/8c73a7a6795d.jpg",
+    "credit": "ISS Expedition 23 crew / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "If a similar event happened today, it could cause widespread power outages and damage to satellites, potentially costing the U.S. economy $600 billion to $2.6 trillion.",
+   "say": "If a similar event happened today, it could cause widespread power outages and damage to satellites, potentially costing the U.S. economy $600 billion to $2.6 trillion.",
+   "scene": {
+    "type": "landscape",
+    "mood": "dusk",
+    "label": "",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Follow ORDELVA for more.",
+   "say": "Follow ORDELVA for more.",
+   "scene": {
+    "type": "title",
+    "title": "MORE",
+    "subtitle": "MYSTERIES",
+    "bg": {
+     "type": "image",
+     "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261213-carrington-event/media/8c73a7a6795d.jpg",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "On 1 September 1859, the English astronomers Richard Carrington and Richard Hodgson independently recorded the earliest observations of a solar flare.",
+   "quote": "On 1 September 1859, the English astronomers Richard Carrington and Richard Hodgson independently recorded the earliest observations of a solar flare.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Carrington_Event"
+   ]
+  },
+  {
+   "claim": "A geomagnetic storm of this magnitude, occurring today, has the potential to cause widespread electrical disruptions and blackouts as well as damage to the electrical power grid and satellites.",
+   "quote": "The geomagnetic storm of this magnitude occurring today has the potential to cause widespread electrical disruptions and blackouts as well as damage to the electrical power grid and satellites.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Carrington_Event"
+   ]
+  },
+  {
+   "claim": "In 1909, an Australian gold miner named C. F. Herbert retold his observations of the 1859 aurora in a letter to the Daily News in Perth, describing it as a 'sight never to be forgotten'.",
+   "quote": "I was gold-digging at Rokewood, about four miles [6 km] from Rokewood township (Victoria). Myself and two mates looking out of the tent saw a great reflection in the southern heavens at about 7 o'clock p.m., and in about half an hour, a scene of almost unspeakable beauty presented itself: Lights of every imaginable color were issuing from the southern heavens, one color fading away only to give place to another if possible more beautiful than the last, the streams mounting to the zenith, but always becoming a rich purple when reaching there, and always curling round, leaving a clear strip of sky, which may be described as four fingers held at arm's length. The northern side from the zenith was also illuminated with beautiful colors, always curling round at the zenith, but were considered to be merely a reproduction of the southern display, as all colors south and north always corresponded. It was a sight never to be forgotten, and was considered at the time to be the greatest aurora recorded [...]. The rationalist and pantheist saw nature in her most exquisite robes, recognising, the divine immanence, immutable law, cause, and effect. The superstitious and the fanatical had dire forebodings, and thought it a foreshadowing of Armageddon and final dissolution.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Carrington_Event"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "Drawing of sunspots by Richard Carrington (1826-1875), the English astronomer",
+   "source": "https://commons.wikimedia.org/wiki/File:Carrington_Richard_drawing_of_1859_sunspots.jpeg",
+   "author": "Richard Christopher Carrington",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Aurora Australis Observed From the International Space Station\nAmong the views of Earth afforded astronauts aboard the I",
+   "source": "https://commons.wikimedia.org/wiki/File:Aurora_Australis_From_ISS.JPG",
+   "author": "ISS Expedition 23 crew",
+   "licence": "Public domain"
+  }
+ ],
+ "youtube": {
+  "title": "Carrington Event: The Most Intense Solar Storm in History #shorts",
+  "description": "Discover the Carrington Event, the most intense geomagnetic storm in history. Learn how it disrupted telegraph systems and the potential impact on our modern world. Sources: https://en.wikipedia.org/wiki/Carrington_Event\n\nImage credits (Wikimedia Commons):\n- Richard Christopher Carrington – Public domain – https://commons.wikimedia.org/wiki/File:Carrington_Richard_drawing_of_1859_sunspots.jpeg\n- ISS Expedition 23 crew – Public domain – https://commons.wikimedia.org/wiki/File:Aurora_Australis_From_ISS.JPG\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Carrington Event",
+   "Solar Flare",
+   "Geomagnetic Storm",
+   "Aurora Borealis",
+   "Telegraph Systems",
+   "Solar Storms",
+   "1859",
+   "Richard Carrington",
+   "Richard Hodgson"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "CARRINGTON EVENT",
+   "1859 SOLAR STORM"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Carrington_Event"
+}
