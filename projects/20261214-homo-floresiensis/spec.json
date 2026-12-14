@@ -1,0 +1,230 @@
+{
+ "id": "20261214-homo-floresiensis",
+ "format": "short",
+ "title": "Homo floresiensis",
+ "pillar": "science",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "mystery",
+  "seed": 539
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "In 2003, archaeologists discovered a remarkable species on the Indonesian island of Flores, known as Homo floresiensis, or 'Hobbit'.",
+   "say": "In two thousand and three, archaeologists discovered a remarkable species on the Indonesian island of Flores, known as Homo floresiensis, or 'Hobbit'.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261214-homo-floresiensis/media/a1f127483fd9.jpg",
+    "credit": "Rosino / CC BY-SA 2.0"
+   },
+   "sfx": []
+  },
+  {
+   "text": "These small humans lived until around 50,000 years ago, challenging our understanding of human evolution.",
+   "say": "These small humans lived until around fifty thousand years ago, challenging our understanding of human evolution.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261214-homo-floresiensis/media/e43f17110955.jpg",
+    "credit": "Emőke Dénes / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Excavations at Liang Bua cave revealed more skeletons, pushing the timeline back to 60,000 years ago.",
+   "say": "Excavations at Liang Bua cave revealed more skeletons, pushing the timeline back to sixty thousand years ago.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261214-homo-floresiensis/media/a1f127483fd9.jpg",
+    "credit": "Rosino / CC BY-SA 2.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The remains show both primitive and derived features, complicating the debate over its origin.",
+   "say": "The remains show both primitive and derived features, complicating the debate over its origin.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261214-homo-floresiensis/media/b376410fe853.jpg",
+    "credit": "Rama / CC BY-SA 3.0 fr"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Some scholars argue that H. floresiensis was a new species, while others suggest it was a dwarfed descendant of Homo erectus.",
+   "say": "Some scholars argue that H. floresiensis was a new species, while others suggest it was a dwarfed descendant of Homo erectus.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261214-homo-floresiensis/media/5fcc78c0094a.jpg",
+    "credit": "Avandergeer (talk) / CC BY 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "In 2009, additional finds were reported, increasing the minimum number of individuals represented by bones to fourteen.",
+   "say": "In 2009, additional finds were reported, increasing the minimum number of individuals represented by bones to fourteen.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261214-homo-floresiensis/media/a1f127483fd9.jpg",
+    "credit": "Rosino / CC BY-SA 2.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Stone implements of a size considered appropriate to these small humans are also widely present in the cave.",
+   "say": "Stone implements of a size considered appropriate to these small humans are also widely present in the cave.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261214-homo-floresiensis/media/afb382457994.jpg",
+    "credit": "Colin Groves / CC BY 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Follow ORDELVA for more.",
+   "say": "Follow ORDELVA for more.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261214-homo-floresiensis/media/9350bb80ae41.jpg",
+    "credit": "Daderot / CC0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Liang Bua, Flores, Indonesia",
+   "say": "Liang Bua, Flores, Indonesia",
+   "scene": {
+    "type": "title",
+    "title": "HOMO FLORESIENSIS",
+    "bg": {
+     "type": "image",
+     "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261214-homo-floresiensis/media/9350bb80ae41.jpg",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Excavations at Liang Bua cave revealed more skeletons, pushing the timeline back to 60,000 years ago.",
+   "quote": "The Homo floresiensis skeletal material at Liang Bua is now dated from 60,000 to 100,000 years ago.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Homo_floresiensis"
+   ]
+  },
+  {
+   "claim": "Scholars debate whether H. floresiensis was a new species or a dwarfed descendant of Homo erectus.",
+   "quote": "Two hypotheses have been proposed as to the origin of H. floresiensis.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Homo_floresiensis"
+   ]
+  },
+  {
+   "claim": "In 2009, additional finds were reported, increasing the minimum number of individuals represented by bones to fourteen.",
+   "quote": "In 2009, additional finds were reported, increasing the minimum number of individuals represented by bones to fourteen.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Homo_floresiensis"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "Dr. Colin Groves sitting with Dr. Debbie Argue (his former student and colleague) examining the type specimen of Homo fl",
+   "source": "https://commons.wikimedia.org/wiki/File:Colin_Groves_and_Debbie_Argue.jpg",
+   "author": "Colin Groves",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "what": "The skeleton of a Homo floresiensis woman at the Natural History Museum in London, England.",
+   "source": "https://commons.wikimedia.org/wiki/File:Em_-_Homo_floresiensis_woman_-_3.jpg",
+   "author": "Emőke Dénes",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "what": "cast of Homo floresiensis compared to a microcephalic skull",
+   "source": "https://commons.wikimedia.org/wiki/File:H-floresiensis-Cretan-microcephalic.jpg",
+   "author": "Avandergeer (talk)",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "what": "A Homo floresiensis' skull",
+   "source": "https://commons.wikimedia.org/wiki/File:Homo_Florensiensis-MGL_95216-P5030051-white.jpg",
+   "author": "Rama",
+   "licence": "CC BY-SA 3.0 fr"
+  },
+  {
+   "what": "Cave where the remains of Homo floresiensis were discovered in 2003, Lian Bua, Flores, Indonesia [2007].",
+   "source": "https://commons.wikimedia.org/wiki/File:Homo_floresiensis_cave.jpg",
+   "author": "Rosino",
+   "licence": "CC BY-SA 2.0"
+  },
+  {
+   "what": "Exhibit in Naturmuseum Senckenberg, Frankfurt am Main, Germany. Photography was permitted in the museum without restrict",
+   "source": "https://commons.wikimedia.org/wiki/File:Homo_floresiensis_skull_-_Naturmuseum_Senckenberg_-_DSC02091.JPG",
+   "author": "Daderot",
+   "licence": "CC0"
+  }
+ ],
+ "youtube": {
+  "title": "HOMO FLORESIENSIS: THE MYSTERY #shorts",
+  "description": "Unearth the truth behind the 'Hobbit' species. Discover how this small human challenged our understanding of evolution. Sources: https://en.wikipedia.org/wiki/Homo_floresiensis\n\nImage credits (Wikimedia Commons):\n- Colin Groves – CC BY 3.0 – https://commons.wikimedia.org/wiki/File:Colin_Groves_and_Debbie_Argue.jpg\n- Emőke Dénes – CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Em_-_Homo_floresiensis_woman_-_3.jpg\n- Avandergeer (talk) – CC BY 3.0 – https://commons.wikimedia.org/wiki/File:H-floresiensis-Cretan-microcephalic.jpg\n- Rama – CC BY-SA 3.0 fr – https://commons.wikimedia.org/wiki/File:Homo_Florensiensis-MGL_95216-P5030051-white.jpg\n- Rosino – CC BY-SA 2.0 – https://commons.wikimedia.org/wiki/File:Homo_floresiensis_cave.jpg\n- Daderot – CC0 – https://commons.wikimedia.org/wiki/File:Homo_floresiensis_skull_-_Naturmuseum_Senckenberg_-_DSC02091.JPG\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Homo floresiensis",
+   "Hobbit",
+   "Human evolution",
+   "Archaeology",
+   "Indonesia",
+   "Liang Bua",
+   "Insular dwarfism"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "HOMO FLORESIENSIS",
+   "THE MYSTERY"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Homo_floresiensis"
+}

@@ -1,0 +1,72 @@
+{
+ "ok": false,
+ "problems": [
+  "number 36000 in narration not found in sources"
+ ],
+ "details": [
+  {
+   "claim": "Between 19 May and 21 October 1883, the volcanic island of Krakatoa began erupting, lasting more than five months.",
+   "quote_found": true
+  },
+  {
+   "claim": "On 27 August, the island had its most significant eruption, which destroyed over 70% of the island and its surrounding archipelago, the island collapsing into a caldera.",
+   "quote_found": true
+  },
+  {
+   "claim": "The eruption of 27 August had an estimated volcanic explosivity index of 6, and is one of the deadliest and most destructive volcanic events in recorded history.",
+   "quote_found": true
+  },
+  {
+   "claim": "At least 36,417 deaths are attributed to the eruption and the tsunamis it created.",
+   "quote_found": true
+  },
+  {
+   "number": "00",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "30",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "4800",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "46",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "5000",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "5",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "3110",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "1880",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "10",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "25",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "02",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "extra_statement": "Seismic activity intensified, with earthquakes felt as far as the Northern Territory of Australia in 1880.",
+   "verdict": "SUPPORTED"
+  }
+ ]
+}

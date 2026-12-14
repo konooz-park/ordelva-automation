@@ -1,0 +1,32 @@
+{
+ "ok": false,
+ "problems": [
+  "claim None: In 2009, additional finds were reported, increasing the minimum number of individuals repr (The quote exactly matches the claim, stating that additional finds were reported)"
+ ],
+ "details": [
+  {
+   "claim": "Excavations at Liang Bua cave revealed more skeletons, pushing the timeline back to 60,000 years ago.",
+   "quote_found": true
+  },
+  {
+   "claim": "Scholars debate whether H. floresiensis was a new species or a dwarfed descendant of Homo erectus.",
+   "quote_found": true
+  },
+  {
+   "claim": "In 2009, additional finds were reported, increasing the minimum number of individuals represented by bones to fourteen.",
+   "quote_found": true
+  },
+  {
+   "number": "50000",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "2003",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "extra_statement": "These small humans lived until around 50,000 years ago, challenging our understanding of human evolution.",
+   "verdict": "SUPPORTED"
+  }
+ ]
+}
