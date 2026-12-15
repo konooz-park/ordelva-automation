@@ -1,0 +1,54 @@
+{
+ "ok": true,
+ "problems": [],
+ "details": [
+  {
+   "claim": "Between 19 May and 21 October 1883, the volcanic island of Krakatoa began erupting, lasting more than five months.",
+   "quote_found": true
+  },
+  {
+   "claim": "On 27 August, the island had its most significant eruption, which destroyed over 70% of the island and its surrounding archipelago, the island collapsing into a caldera.",
+   "quote_found": true
+  },
+  {
+   "claim": "The explosion was heard 3,110 kilometres away in Perth, Western Australia, and Rodrigues near Mauritius, 4,800 kilometres away.",
+   "quote_found": true
+  },
+  {
+   "claim": "At least 36,417 deaths are attributed to the eruption and the tsunamis it created.",
+   "quote_found": true
+  },
+  {
+   "claim": "The energy released from the explosion has been estimated to be equal to about 200 megatonnes of TNT, roughly four times as powerful as the Tsar Bomba.",
+   "quote_found": true
+  },
+  {
+   "number": "6",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "160",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "25",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "02",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "30",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "10",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "extra_statement": "Seismic activity around the volcano was intense, with earthquakes felt as far as the Australian Northern Territory.",
+   "verdict": "SUPPORTED"
+  }
+ ]
+}

@@ -622,5 +622,30 @@
   "kind": "auto",
   "result": "error",
   "error": "dictionary update sequence element #0 has length 1; 2 is required"
+ },
+ {
+  "date": "2026-12-15",
+  "topic": "Lake Nyos disaster",
+  "format": "short",
+  "kind": "auto",
+  "result": "error",
+  "error": "dictionary update sequence element #0 has length 1; 2 is required"
+ },
+ {
+  "date": "2026-12-15",
+  "topic": "1883 eruption of Krakatoa",
+  "format": "short",
+  "kind": "auto",
+  "result": "error",
+  "error": "'>' not supported between instances of 'str' and 'NoneType'"
+ },
+ {
+  "date": "2026-12-15",
+  "topic": "Lake Agassiz",
+  "format": "short",
+  "kind": "auto",
+  "id": "20261215-lake-agassiz",
+  "decision": "hold",
+  "result": "hold"
  }
 ]

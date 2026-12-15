@@ -1,0 +1,206 @@
+{
+ "id": "20261215-lake-agassiz",
+ "format": "short",
+ "title": "Lake Agassiz",
+ "pillar": "geography",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "wonder",
+  "seed": 518
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "Imagine a vast, ancient lake, covering much of northern America.",
+   "say": "imagine a vast ancient lake covering much of northern america",
+   "scene": {
+    "type": "landscape",
+    "mood": "dawn",
+    "label": "Dawn landscape of vast water",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": []
+  },
+  {
+   "text": "This was Lake Agassiz, the largest lake of its time, over 13,000 years ago.",
+   "say": "this was lake agassiz the largest lake of its time over thirteen thousand years ago",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261215-lake-agassiz/media/a04ece2f138e.jpg",
+    "credit": "Chris Light / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "At its peak, it may have covered as much as 440,000 km2 (170,000 sq mi), larger than any currently existing lake in the world (including the Caspian Sea) and approximately the area of the Black Sea.",
+   "say": "at its peak it may have covered as much as 440,000 km2 (170,000 sq mi) larger than any currently existing lake in the world including the caspian sea and approximately the area of the black sea",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261215-lake-agassiz/media/ed3cd6322593.jpg",
+    "credit": "JOR Engineering, Inc. / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Fed by melting ice, it drained through the Traverse Gap, eroding the Minnesota River valley.",
+   "say": "fed by melting ice it drained through the traverse gap eroding the minnesota river valley",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261215-lake-agassiz/media/e2a7730bb755.jpg",
+    "credit": "Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The lowest point between the drainage of Hudson Bay and the Gulf of Mexico is in the Traverse Gap between the U.S. states of Minnesota and South Dakota, about 300 metres (980 ft) above sea level.",
+   "say": "the lowest point between the drainage of hudson bay and the gulf of mexico is in the traverse gap between the us states of minnesota and south dakota about 300 metres (980 ft) above sea level",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261215-lake-agassiz/media/7f4afd8f3b5c.jpg",
+    "credit": "Chris Light / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "As the ice retreated, Lake Agassiz refilled and drained multiple times, shaping the landscape.",
+   "say": "as the ice retreated lake agassiz refilled and drained multiple times shaping the landscape",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261215-lake-agassiz/media/e2a7730bb755.jpg",
+    "credit": "Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Eventually, its waters drained into the Arctic, raising global sea levels by an estimated 0.8 to 2.8 m (2.6 to 9.2 ft).",
+   "say": "eventually its waters drained into the arctic raising global sea levels by an estimated 0.8 to 2.8 m (2.6 to 9.2 ft)",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261215-lake-agassiz/media/7f4afd8f3b5c.jpg",
+    "credit": "Chris Light / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Follow ORDELVA for more on ancient mysteries.",
+   "say": "follow ordelva for more on ancient mysteries",
+   "scene": {
+    "type": "landscape",
+    "mood": "dusk",
+    "label": "Dusk landscape of vast water",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Lake Agassiz was the largest lake of its time, over 13,000 years ago.",
+   "quote": "At its greatest extent, it may have covered as much as 440,000 km2 (170,000 sq mi), larger than any currently existing lake in the world (including the Caspian Sea) and approximately the area of the Black Sea.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Agassiz"
+   ]
+  },
+  {
+   "claim": "The Traverse Gap was the lowest point for drainage, about 300 metres (980 ft) above sea level.",
+   "quote": "The lowest point between the drainage of Hudson Bay and the Gulf of Mexico is in the Traverse Gap between the U.S. states of Minnesota and South Dakota.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Agassiz"
+   ]
+  },
+  {
+   "claim": "Lake Agassiz drained into the Arctic Ocean, raising global sea levels by an estimated 0.8 to 2.8 m (2.6 to 9.2 ft).",
+   "quote": "The melting of remaining Hudson Bay ice caused Lake Agassiz to drain nearly completely. This final drainage of Lake Agassiz has been associated with an estimated 0.8 to 2.8 m (2.6 to 9.2 ft) rise in global sea levels.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Agassiz"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "Lockhart Phase of Lake Agassiz, ca 13,000 YBP. Teller and Leverington, 2004 (U.S. Geological Survey)",
+   "source": "https://commons.wikimedia.org/wiki/File:13,000_YBP_Lockhart_Phase.jpg",
+   "author": "Chris Light",
+   "licence": "CC BY-SA 3.0"
+  },
+  {
+   "what": "Map of Glacial Lake Agassiz and Lake Ojibway ca 7900 YBP.  Designed from Teller and Leverington, 2004 (U.S. Geological S",
+   "source": "https://commons.wikimedia.org/wiki/File:7,900_Glacial_Lake_Agassiz_%26_Glacial_Lake_Ojibway_(7900)_use_fileTeller_and_Leverington,_2004.jpg",
+   "author": "Chris Light",
+   "licence": "CC BY-SA 3.0"
+  },
+  {
+   "what": "Agassiz.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Agassiz.jpg",
+   "author": "unknown",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Aerial photograph showing the Traverse Gap in Minnesota and South Dakota and flooding at Browns Valley, Minnesota, from ",
+   "source": "https://commons.wikimedia.org/wiki/File:Browns_Valley_flood_07.jpg",
+   "author": "JOR Engineering, Inc.",
+   "licence": "CC BY-SA 3.0"
+  }
+ ],
+ "youtube": {
+  "title": "LARGE LAKE AGASSIZ #shorts",
+  "description": "Explore the vastness of Lake Agassiz, the largest lake of its time. https://en.wikipedia.org/wiki/Lake_Agassiz Sources: Wikipedia\n\nImage credits (Wikimedia Commons):\n- Chris Light – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:13,000_YBP_Lockhart_Phase.jpg\n- Chris Light – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:7,900_Glacial_Lake_Agassiz_%26_Glacial_Lake_Ojibway_(7900)_use_fileTeller_and_Leverington,_2004.jpg\n- unknown – Public domain – https://commons.wikimedia.org/wiki/File:Agassiz.jpg\n- JOR Engineering, Inc. – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:Browns_Valley_flood_07.jpg\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "lake agassiz",
+   "ancient lakes",
+   "glacial history",
+   "great lakes",
+   "ice age",
+   "history",
+   "geo",
+   "science",
+   "mystery"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "LARGE LAKE AGASSIZ",
+   "ANCIENT HISTORY"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Lake_Agassiz"
+}

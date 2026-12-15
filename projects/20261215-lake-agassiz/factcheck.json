@@ -1,0 +1,45 @@
+{
+ "ok": false,
+ "problems": [
+  "claim None: Lake Agassiz drained into the Arctic Ocean, raising global sea levels by an estimated 0.8  ()",
+  "statement without source: The lowest point between the drainage of Hudson Bay and the Gulf of Mexico is in the Traverse Gap between the U.S. state ()"
+ ],
+ "details": [
+  {
+   "claim": "Lake Agassiz was the largest lake of its time, over 13,000 years ago.",
+   "quote_found": true
+  },
+  {
+   "claim": "The Traverse Gap was the lowest point for drainage, about 300 metres (980 ft) above sea level.",
+   "quote_found": true
+  },
+  {
+   "claim": "Lake Agassiz drained into the Arctic Ocean, raising global sea levels by an estimated 0.8 to 2.8 m (2.6 to 9.2 ft).",
+   "quote_found": true
+  },
+  {
+   "number": "13000",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "980",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "300",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "extra_statement": "This was Lake Agassiz, the largest lake of its time, over 13,000 years ago. (Note: This is a restatement of the first verified claim.)",
+   "verdict": "SUPPORTED"
+  },
+  {
+   "extra_statement": "Fed by melting ice, it drained through the Minnesota River valley.",
+   "verdict": "SUPPORTED"
+  },
+  {
+   "extra_statement": "The lowest point between the drainage of Hudson Bay and the Gulf of Mexico is in the Traverse Gap between the U.S. states of Minnesota and South Dakota, about 300 metres (980 ft) above sea level. (Note: This is a restatement of the second verified claim.)",
+   "verdict": null
+  }
+ ]
+}
