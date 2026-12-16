@@ -672,5 +672,31 @@
   "kind": "auto",
   "result": "error",
   "error": "dictionary update sequence element #0 has length 1; 2 is required"
+ },
+ {
+  "date": "2026-12-16",
+  "topic": "Dancing plague of 1518",
+  "format": "short",
+  "kind": "auto",
+  "id": "20261216-dancing-plague-of-1518",
+  "decision": "skip",
+  "result": "skip"
+ },
+ {
+  "date": "2026-12-16",
+  "topic": "1883 eruption of Krakatoa",
+  "format": "short",
+  "kind": "auto",
+  "result": "error",
+  "error": "dictionary update sequence element #0 has length 1; 2 is required"
+ },
+ {
+  "date": "2026-12-16",
+  "topic": "Lighthouse of Alexandria",
+  "format": "short",
+  "kind": "auto",
+  "id": "20261216-lighthouse-of-alexandria",
+  "decision": "hold",
+  "result": "hold"
  }
 ]

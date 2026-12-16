@@ -824,9 +824,10 @@
       "created": "2026-12-16 07:14",
       "title": "Dancing plague of 1518",
       "format": "short",
-      "status": "researching",
+      "status": "skipped",
       "pillar": "history",
-      "updated": "2026-12-16 07:14"
+      "updated": "2026-12-16 21:47",
+      "reason": "fewer than 3 commercially licensed images"
     },
     "20261216-1883-eruption-of-krakatoa": {
       "id": "20261216-1883-eruption-of-krakatoa",
@@ -835,7 +836,19 @@
       "format": "short",
       "status": "researching",
       "pillar": "science",
-      "updated": "2026-12-16 07:17"
+      "updated": "2026-12-16 21:47"
+    },
+    "20261216-lighthouse-of-alexandria": {
+      "id": "20261216-lighthouse-of-alexandria",
+      "created": "2026-12-16 21:53",
+      "title": "Lighthouse of Alexandria",
+      "format": "short",
+      "status": "held",
+      "pillar": "history",
+      "updated": "2026-12-16 22:25",
+      "qa_failures": [
+        "narration has 74 words; required 95-160"
+      ]
     }
   },
   "errors": [
@@ -1018,6 +1031,11 @@
       "video": "1883 eruption of Krakatoa",
       "msg": "Traceback (most recent call last):\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/pipeline.py\", line 251, in daily\n    pid, decision = produce(topic, fmt)\n                    ^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/pipeline.py\", line 150, in produce\n    spec = build_spec(pid, topic, art, media, script, fmt)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/pipeline.py\", line 43, in build_spec\n    sc = dict(b.get(\"scene\") or {})\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: dictionary update sequence element #0 has length 1; 2 is required\n",
       "at": "2026-12-16 07:40"
+    },
+    {
+      "video": "1883 eruption of Krakatoa",
+      "msg": "Traceback (most recent call last):\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/pipeline.py\", line 251, in daily\n    pid, decision = produce(topic, fmt)\n                    ^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/pipeline.py\", line 150, in produce\n    spec = build_spec(pid, topic, art, media, script, fmt)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/pipeline.py\", line 43, in build_spec\n    sc = dict(b.get(\"scene\") or {})\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: dictionary update sequence element #0 has length 1; 2 is required\n",
+      "at": "2026-12-16 21:53"
     }
   ],
   "channel": {
