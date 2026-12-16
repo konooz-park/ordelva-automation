@@ -1,0 +1,60 @@
+{
+ "ok": false,
+ "problems": [
+  "statement without source: Constructed between the 8th and 7th centuries BC, it was expanded during the Christian era to protect against Roman pers (The quote mentions that the city was expanded during the Christian period to esc)"
+ ],
+ "details": [
+  {
+   "claim": "Derinkuyu is the largest excavated underground city in Turkey.",
+   "quote_found": true
+  },
+  {
+   "claim": "The city had amenities such as wine and oil presses, stables, and chapels.",
+   "quote_found": true
+  },
+  {
+   "claim": "The city was fully formed in the Byzantine era.",
+   "quote_found": true
+  },
+  {
+   "number": "1963",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "20000",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "8",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "7",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "extra_statement": "Derinkuyu, Turkey, an ancient city carved into rock, capable of housing 20,000 people.",
+   "verdict": "SUPPORTED"
+  },
+  {
+   "extra_statement": "Constructed between the 8th and 7th centuries BC, it was expanded during the Christian era to protect against Roman persecution.",
+   "verdict": null
+  },
+  {
+   "extra_statement": "The city could be closed from the inside with large rolling stone doors, ensuring its inhabitants' safety.",
+   "verdict": "SUPPORTED"
+  },
+  {
+   "extra_statement": "During the Arab–Byzantine wars, the city sheltered locals from raiders, with a network of tunnels and chapels.",
+   "verdict": "SUPPORTED"
+  },
+  {
+   "extra_statement": "The complex features large ventilation shafts, ensuring fresh air for its inhabitants.",
+   "verdict": "SUPPORTED"
+  },
+  {
+   "extra_statement": "and a unique barrel-vaulted ceiling room used as a religious school.",
+   "verdict": "SUPPORTED"
+  }
+ ]
+}

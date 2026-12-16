@@ -1,0 +1,187 @@
+{
+ "id": "20261216-derinkuyu-underground-city",
+ "format": "short",
+ "title": "Derinkuyu underground city",
+ "pillar": "history",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "mystery",
+  "seed": 760
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "Derinkuyu, Turkey, an ancient city carved into rock, capable of housing 20,000 people. #shorts",
+   "say": "Derinkuyu, Turkey, an ancient city carved into rock, capable of housing 20,000 people.",
+   "scene": {
+    "type": "title",
+    "title": "DERINKUYU UNDERGROUND ",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": []
+  },
+  {
+   "text": "Constructed between the 8th and 7th centuries BC, it was expanded during the Christian era to protect against Roman persecution.",
+   "say": "Constructed between the 8th and 7th centuries BC, it was expanded during the Christian era to protect against Roman persecution.",
+   "scene": {
+    "type": "title",
+    "title": "DERINKUYU UNDERGROUND ",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The city could be closed from the inside with large rolling stone doors, ensuring its inhabitants' safety.",
+   "say": "The city could be closed from the inside with large rolling stone doors, ensuring its inhabitants' safety.",
+   "scene": {
+    "type": "title",
+    "title": "DERINKUYU UNDERGROUND ",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "During the Arab–Byzantine wars, the city sheltered locals from raiders, with a network of tunnels and chapels.",
+   "say": "During the Arab–Byzantine wars, the city sheltered locals from raiders, with a network of tunnels and chapels.",
+   "scene": {
+    "type": "title",
+    "title": "DERINKUYU UNDERGROUND ",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The complex features large ventilation shafts, ensuring fresh air for its inhabitants, and a unique barrel-vaulted ceiling room used as a religious school.",
+   "say": "The complex features large ventilation shafts, ensuring fresh air for its inhabitants, and a unique barrel-vaulted ceiling room used as a religious school.",
+   "scene": {
+    "type": "title",
+    "title": "DERINKUYU UNDERGROUND ",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Renovated in 1963, Derinkuyu remains a testament to ancient engineering and resilience.",
+   "say": "Renovated in 1963, Derinkuyu remains a testament to ancient engineering and resilience.",
+   "scene": {
+    "type": "title",
+    "title": "DERINKUYU UNDERGROUND ",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Derinkuyu is the largest excavated underground city in Turkey.",
+   "quote": "It is the largest excavated underground city in Turkey and is one of several underground complexes found throughout Cappadocia.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Derinkuyu_underground_city"
+   ]
+  },
+  {
+   "claim": "The city had amenities such as wine and oil presses, stables, and chapels.",
+   "quote": "The city had amenities found in other underground complexes across Cappadocia, such as wine and oil presses, stables, cellars, storage rooms, refectories, and chapels.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Derinkuyu_underground_city"
+   ]
+  },
+  {
+   "claim": "The city was fully formed in the Byzantine era.",
+   "quote": "The city was fully formed in the Byzantine era.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Derinkuyu_underground_city"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  }
+ ],
+ "youtube": {
+  "title": "DERINKUYU UNDERGROUND CITY #shorts",
+  "description": "Explore the largest excavated underground city in Turkey, Derinkuyu. Discover its history, architecture, and the stories of those who lived there. Sources: https://en.wikipedia.org/wiki/Derinkuyu_underground_city\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Derinkuyu",
+   "underground city",
+   "Cappadocia",
+   "ancient engineering",
+   "history",
+   "Turkey",
+   "Byzantine era",
+   "Christianity",
+   "Mystery",
+   "Archaeology"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "DERINKUYU",
+   "ANCIENT CAPPADOCIA"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Derinkuyu_underground_city"
+}

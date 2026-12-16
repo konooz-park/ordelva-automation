@@ -806,6 +806,36 @@
       "qa_failures": [
         "narration has 201 words; required 95-160"
       ]
+    },
+    "20261216-derinkuyu-underground-city": {
+      "id": "20261216-derinkuyu-underground-city",
+      "created": "2026-12-16 06:37",
+      "title": "Derinkuyu underground city",
+      "format": "short",
+      "status": "held",
+      "pillar": "history",
+      "updated": "2026-12-16 07:14",
+      "qa_failures": [
+        "statement without source: Constructed between the 8th and 7th centuries BC, it was expanded during the Christian era to protect against Roman pers (The quote mentions that the city was expanded during the Christian period to esc)"
+      ]
+    },
+    "20261216-dancing-plague-of-1518": {
+      "id": "20261216-dancing-plague-of-1518",
+      "created": "2026-12-16 07:14",
+      "title": "Dancing plague of 1518",
+      "format": "short",
+      "status": "researching",
+      "pillar": "history",
+      "updated": "2026-12-16 07:14"
+    },
+    "20261216-1883-eruption-of-krakatoa": {
+      "id": "20261216-1883-eruption-of-krakatoa",
+      "created": "2026-12-16 07:17",
+      "title": "1883 eruption of Krakatoa",
+      "format": "short",
+      "status": "researching",
+      "pillar": "science",
+      "updated": "2026-12-16 07:17"
     }
   },
   "errors": [
@@ -978,6 +1008,16 @@
       "video": "1883 eruption of Krakatoa",
       "msg": "Traceback (most recent call last):\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/pipeline.py\", line 251, in daily\n    pid, decision = produce(topic, fmt)\n                    ^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/pipeline.py\", line 173, in produce\n    rep = decide(pid, art[\"text\"], fact_rep)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/autoqa.py\", line 107, in decide\n    dup = duplicate_check(pid, narration, spec[\"youtube\"][\"title\"])\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/autoqa.py\", line 37, in duplicate_check\n    worst = max(worst, (j, f.stem))\n            ^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: '>' not supported between instances of 'str' and 'NoneType'\n",
       "at": "2026-12-15 11:32"
+    },
+    {
+      "video": "Dancing plague of 1518",
+      "msg": "Traceback (most recent call last):\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/pipeline.py\", line 251, in daily\n    pid, decision = produce(topic, fmt)\n                    ^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/pipeline.py\", line 150, in produce\n    spec = build_spec(pid, topic, art, media, script, fmt)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/pipeline.py\", line 101, in build_spec\n    \"facts\": [{\"claim\": f.get(\"claim\"), \"quote\": f.get(\"quote\"), \"sources\": [art[\"url\"]]} for f in script.get(\"facts\", [])],\n                        ^^^^^\nAttributeError: 'str' object has no attribute 'get'\n",
+      "at": "2026-12-16 07:17"
+    },
+    {
+      "video": "1883 eruption of Krakatoa",
+      "msg": "Traceback (most recent call last):\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/pipeline.py\", line 251, in daily\n    pid, decision = produce(topic, fmt)\n                    ^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/pipeline.py\", line 150, in produce\n    spec = build_spec(pid, topic, art, media, script, fmt)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/pipeline.py\", line 43, in build_spec\n    sc = dict(b.get(\"scene\") or {})\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: dictionary update sequence element #0 has length 1; 2 is required\n",
+      "at": "2026-12-16 07:40"
     }
   ],
   "channel": {

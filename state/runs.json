@@ -647,5 +647,30 @@
   "id": "20261215-lake-agassiz",
   "decision": "hold",
   "result": "hold"
+ },
+ {
+  "date": "2026-12-16",
+  "topic": "Derinkuyu underground city",
+  "format": "short",
+  "kind": "auto",
+  "id": "20261216-derinkuyu-underground-city",
+  "decision": "hold",
+  "result": "hold"
+ },
+ {
+  "date": "2026-12-16",
+  "topic": "Dancing plague of 1518",
+  "format": "short",
+  "kind": "auto",
+  "result": "error",
+  "error": "'str' object has no attribute 'get'"
+ },
+ {
+  "date": "2026-12-16",
+  "topic": "1883 eruption of Krakatoa",
+  "format": "short",
+  "kind": "auto",
+  "result": "error",
+  "error": "dictionary update sequence element #0 has length 1; 2 is required"
  }
 ]
