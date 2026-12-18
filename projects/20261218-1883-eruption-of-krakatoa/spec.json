@@ -1,0 +1,195 @@
+{
+ "id": "20261218-1883-eruption-of-krakatoa",
+ "format": "short",
+ "title": "1883 eruption of Krakatoa",
+ "pillar": "science",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "mystery",
+  "seed": 809
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "The volcano of Krakatoa erupted in 1883, devastating Indonesia.",
+   "say": "The volcano of Krakatoa erupted in eighteen eighty-three, devastating Indonesia.",
+   "scene": {
+    "type": "title",
+    "title": "KRAKATOA",
+    "subtitle": "1883",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": []
+  },
+  {
+   "text": "Seismic activity around the volcano was intense, with earthquakes felt as far as Australia.",
+   "say": "Seismic activity around the volcano was intense, with earthquakes felt as far as Australia.",
+   "scene": {
+    "type": "title",
+    "title": "1883 ERUPTION OF KRAKA",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "In the early phase, ash columns and steam vents were observed, with explosions heard in Batavia.",
+   "say": "In the early phase, ash columns and steam vents were observed, with explosions heard in Batavia.",
+   "scene": {
+    "type": "title",
+    "title": "1883 ERUPTION OF KRAKA",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "By August 27, eleven enormous explosions marked the climax of the eruption, with the loudest sound ever recorded.",
+   "say": "By August 27, eleven enormous explosions marked the climax of the eruption, with the loudest sound ever recorded.",
+   "scene": {
+    "type": "title",
+    "title": "1883 ERUPTION OF KRAKA",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The third explosion, at 10:02 a.m., was heard 3,110 km away in Perth, Western Australia, and 4,800 km away in Rodrigues, Mauritius.",
+   "say": "The third explosion, at 10:02 a.m., was heard 3,110 km away in Perth, Western Australia, and 4,800 km away in Rodrigues, Mauritius.",
+   "scene": {
+    "type": "title",
+    "title": "1883 ERUPTION OF KRAKA",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The pressure wave from the eruption circled the globe three and a half times, rupturing eardrums and causing significant damage.",
+   "say": "The pressure wave from the eruption circled the globe three and a half times, rupturing eardrums and causing significant damage.",
+   "scene": {
+    "type": "title",
+    "title": "1883 ERUPTION OF KRAKA",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Massive tsunamis struck the coastlines, with waves up to 46 meters high, destroying towns and villages.",
+   "say": "Massive tsunamis struck the coastlines, with waves up to 46 meters high, destroying towns and villages.",
+   "scene": {
+    "type": "title",
+    "title": "1883 ERUPTION OF KRAKA",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The eruption lasted more than five months, from 19 May to 21 October 1883.",
+   "quote": "Between 19 May and 21 October 1883, the volcanic island of Krakatoa (located in the Sunda Strait, then part of the Dutch East Indies—modern-day Indonesia) began erupting, lasting more than five months.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa"
+   ]
+  },
+  {
+   "claim": "The third explosion, on 27 August 1883, was the loudest sound ever measured.",
+   "quote": "The third explosion, at 10:02 a.m. (some sources say 9:58 a.m.), was so powerful that it was heard 3,110 km (1,930 mi) away in Perth, Western Australia, and the Indian Ocean island of Rodrigues, near Mauritius, 4,800 km (3,000 mi) away, where the blast was thought to have been cannon fire from a nearby ship.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  }
+ ],
+ "youtube": {
+  "title": "Krakatoa's 1883 Eruption: The Loudest Sound in History #shorts",
+  "description": "Discover the devastating 1883 eruption of Krakatoa. It was one of the deadliest and most destructive volcanic events in history, with the loudest sound ever recorded. Learn more: https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa\n\nSources:\n- https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Krakatoa",
+   "1883 eruption",
+   "volcanic history",
+   "tsunami",
+   "sound",
+   "explosion",
+   "Indonesia",
+   "natural disaster"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "THE LOUDEST SOUND ",
+   "KRAKATOA 1883"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa"
+}

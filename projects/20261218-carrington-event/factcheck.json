@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "problems": [],
+ "details": [
+  {
+   "claim": "The Carrington Event was the most intense geomagnetic storm in recorded history.",
+   "quote_found": true
+  },
+  {
+   "claim": "Auroras were seen globally, with reports of lights so bright they woke gold miners in the US.",
+   "quote_found": true
+  },
+  {
+   "claim": "Telegraph systems failed, and operators used the auroral current to continue communication.",
+   "quote_found": true
+  }
+ ]
+}

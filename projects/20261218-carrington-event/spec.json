@@ -1,0 +1,202 @@
+{
+ "id": "20261218-carrington-event",
+ "format": "short",
+ "title": "Carrington Event",
+ "pillar": "science",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "mystery",
+  "seed": 516
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "On 1 and 2 September 1859, the Carrington Event, the most intense geomagnetic storm in recorded history, occurred.",
+   "say": "On 1 and 2 September 1859, the Carrington Event, the most intense geomagnetic storm in recorded history, occurred.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261218-carrington-event/media/4914fdbad427.jpg",
+    "credit": "Richard Christopher Carrington / Public domain"
+   },
+   "sfx": []
+  },
+  {
+   "text": "British astronomers Richard Carrington and Richard Hodgson independently recorded the first solar flare observations.",
+   "say": "British astronomers Richard Carrington and Richard Hodgson independently recorded the first solar flare observations.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261218-carrington-event/media/1ab251740aa1.jpg",
+    "credit": "NASA/JPL / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Auroras were seen globally, with reports of lights so bright they woke gold miners in the US.",
+   "say": "Auroras were seen globally, with reports of lights so bright they woke gold miners in the US.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261218-carrington-event/media/8c73a7a6795d.jpg",
+    "credit": "ISS Expedition 23 crew / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Telegraph systems failed, and operators used the auroral current to continue communication.",
+   "say": "Telegraph systems failed, and operators used the auroral current to continue communication.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261218-carrington-event/media/3052bcd8687e.jpg",
+    "credit": "NASA, ESA, J. Hester and A. Loll (Arizon / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Today, a similar event could cause widespread electrical disruptions and blackouts, affecting critical infrastructure.",
+   "say": "Today, a similar event could cause widespread electrical disruptions and blackouts, affecting critical infrastructure.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261218-carrington-event/media/4914fdbad427.jpg",
+    "credit": "Richard Christopher Carrington / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "In 1859, the aurora borealis over the Rocky Mountains was so bright that it woke gold miners, who prepared breakfast thinking it was morning.",
+   "say": "In 1859, the aurora borealis over the Rocky Mountains was so bright that it woke gold miners, who prepared breakfast thinking it was morning.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261218-carrington-event/media/8c73a7a6795d.jpg",
+    "credit": "ISS Expedition 23 crew / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Telegraph operators in Europe and North America experienced electrical surges, causing fires and disrupting communication.",
+   "say": "Telegraph operators in Europe and North America experienced electrical surges, causing fires and disrupting communication.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261218-carrington-event/media/3052bcd8687e.jpg",
+    "credit": "NASA, ESA, J. Hester and A. Loll (Arizon / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Follow ORDELVA for more.",
+   "say": "Follow ORDELVA for more.",
+   "scene": {
+    "type": "landscape",
+    "mood": "dawn",
+    "label": "",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Carrington Event was the most intense geomagnetic storm in recorded history.",
+   "quote": "The Carrington Event was the most intense geomagnetic storm in recorded history, peaking on 1–2 September 1859 during solar cycle 10.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Carrington_Event"
+   ]
+  },
+  {
+   "claim": "Auroras were seen globally, with reports of lights so bright they woke gold miners in the US.",
+   "quote": "The aurora borealis over the Rocky Mountains in the United States was so bright that the glow awakened gold miners, who were reported to have begun to prepare breakfast because they thought it was morning.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Carrington_Event"
+   ]
+  },
+  {
+   "claim": "Telegraph systems failed, and operators used the auroral current to continue communication.",
+   "quote": "Because of the geomagnetically induced current from the electromagnetic field, telegraph systems all over Europe and North America failed, in some cases giving their operators electric shocks. Telegraph pylons threw sparks. Some operators were able to continue to send and receive messages despite having disconnected their power supplies.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Carrington_Event"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "Drawing of sunspots by Richard Carrington (1826-1875), the English astronomer",
+   "source": "https://commons.wikimedia.org/wiki/File:Carrington_Richard_drawing_of_1859_sunspots.jpeg",
+   "author": "Richard Christopher Carrington",
+   "licence": "Public domain"
+  },
+  {
+   "what": "This is  a montage of planetary images taken by spacecraft managed by the Jet Propulsion Laboratory in Pasadena, CA. Inc",
+   "source": "https://commons.wikimedia.org/wiki/File:Solar_system.jpg",
+   "author": "NASA/JPL",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Aurora Australis Observed From the International Space Station\nAmong the views of Earth afforded astronauts aboard the I",
+   "source": "https://commons.wikimedia.org/wiki/File:Aurora_Australis_From_ISS.JPG",
+   "author": "ISS Expedition 23 crew",
+   "licence": "Public domain"
+  },
+  {
+   "what": "This is a mosaic image, one of the largest ever taken by NASA's Hubble Space Telescope, of the Crab Nebula, a six-light-",
+   "source": "https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg",
+   "author": "NASA, ESA, J. Hester and A. Loll (Arizona State University)",
+   "licence": "Public domain"
+  }
+ ],
+ "youtube": {
+  "title": "CARRINGTON EVENT: The Most Intense Solar Storm in History #shorts",
+  "description": "Explore the Carrington Event, the most intense geomagnetic storm in recorded history, which caused widespread disruptions in 1859. Learn how it could impact us today. Sources: https://en.wikipedia.org/wiki/Carrington_Event\n\nImage credits (Wikimedia Commons):\n- Richard Christopher Carrington – Public domain – https://commons.wikimedia.org/wiki/File:Carrington_Richard_drawing_of_1859_sunspots.jpeg\n- NASA/JPL – Public domain – https://commons.wikimedia.org/wiki/File:Solar_system.jpg\n- ISS Expedition 23 crew – Public domain – https://commons.wikimedia.org/wiki/File:Aurora_Australis_From_ISS.JPG\n- NASA, ESA, J. Hester and A. Loll (Arizona State University) – Public domain – https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Carrington Event",
+   "Solar Flare",
+   "Geomagnetic Storm",
+   "Auroras",
+   "Telegraph Failure",
+   "Solar Superstorm"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "CARRINGTON EVENT",
+   "THE MOST INTENSE S"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Carrington_Event"
+}

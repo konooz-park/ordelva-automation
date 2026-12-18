@@ -1,0 +1,28 @@
+{
+ "ok": false,
+ "problems": [
+  "only 2 claims listed"
+ ],
+ "details": [
+  {
+   "claim": "The eruption lasted more than five months, from 19 May to 21 October 1883.",
+   "quote_found": true
+  },
+  {
+   "claim": "The third explosion, on 27 August 1883, was the loudest sound ever measured.",
+   "quote_found": true
+  },
+  {
+   "number": "46",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "27",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "extra_statement": "Seismic activity around the volcano was intense, with earthquakes felt as far as Australia.",
+   "verdict": "SUPPORTED"
+  }
+ ]
+}
