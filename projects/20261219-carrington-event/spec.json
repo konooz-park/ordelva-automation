@@ -1,0 +1,172 @@
+{
+ "id": "20261219-carrington-event",
+ "format": "short",
+ "title": "Carrington Event",
+ "pillar": "science",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "mystery",
+  "seed": 258
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "On 1 September 1859, British astronomers Richard Carrington and Richard Hodgson observed a solar flare, the first recorded.",
+   "say": "On one September",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261219-carrington-event/media/4914fdbad427.jpg",
+    "credit": "Richard Christopher Carrington / Public domain"
+   },
+   "sfx": []
+  },
+  {
+   "text": "This flare triggered the most intense geomagnetic storm in history, visible worldwide, causing widespread auroras including in Colombia, far from the poles.",
+   "say": "This flare triggered the most intense geomagnetic storm in history, visible worldwide, causing widespread auroras including in Colombia, far from the poles.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261219-carrington-event/media/8c73a7a6795d.jpg",
+    "credit": "ISS Expedition 23 crew / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The storm caused sparking and fires in telegraph stations, with operators in Boston and Portland communicating using the aurora's current.",
+   "say": "The storm caused sparking and fires in telegraph stations, with operators in Boston and Portland communicating using the aurora's current.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261219-carrington-event/media/3052bcd8687e.jpg",
+    "credit": "NASA, ESA, J. Hester and A. Loll (Arizon / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "A 2024 study analyzed digitized magnetogram readings from magnetic observatories at Kew and Greenwich, revealing a far greater change rate than modern digital measurements, indicating a potential for even more intense storms today.",
+   "say": "A 2024 study analyzed digitized magnetogram readings from magnetic observatories at Kew and Greenwich, revealing a far greater change rate than modern digital measurements, indicating a potential for even more intense storms today.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261219-carrington-event/media/1ab251740aa1.jpg",
+    "credit": "NASA/JPL / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Follow ORDELVA for more.",
+   "say": "Follow ORDELVA for more.",
+   "scene": {
+    "type": "landscape",
+    "mood": "dawn",
+    "label": "",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "On 1 September 1859, British astronomers Richard Carrington and Richard Hodgson observed a solar flare, the first recorded.",
+   "quote": "Just before noon on 1 September 1859, the English astronomers Richard Carrington and Richard Hodgson independently recorded the earliest observations of a solar flare.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Carrington_Event"
+   ]
+  },
+  {
+   "claim": "This flare triggered the most intense geomagnetic storm in history, visible worldwide, causing widespread auroras including in Colombia, far from the poles.",
+   "quote": "Auroras were seen around the world in the northern and southern hemispheres. The aurora borealis over the Rocky Mountains in the United States was so bright that the glow awakened gold miners, who were reported to have begun to prepare breakfast because they thought it was morning. The aurora was also visible from the poles to low latitude areas such as south-central Mexico, Cuba, Hawaii, Queensland, southern Japan and China, New Zealand, and even at lower latitudes very close to the equator, such as Colombia.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Carrington_Event"
+   ]
+  },
+  {
+   "claim": "The storm caused sparking and fires in telegraph stations, with operators in Boston and Portland communicating using the aurora's current.",
+   "quote": "Because of the geomagnetically induced current from the electromagnetic field, telegraph systems all over Europe and North America failed, in some cases giving their operators electric shocks. The following conversation occurred between two operators of the American telegraph line between Boston, Massachusetts, and Portland, Maine, on the night of 2 September 1859 (as reported in the Boston Evening Traveler):",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Carrington_Event"
+   ]
+  },
+  {
+   "claim": "A 2024 study analyzed digitized magnetogram readings from magnetic observatories at Kew and Greenwich, revealing a far greater change rate than modern digital measurements, indicating a potential for even more intense storms today.",
+   "quote": "Initial analysis suggests the rates of change of the field of over 700 nT/min exceeded the 1-in-100 years extreme value of 350–400 nT/min at this latitude based on digital-era records, indicating a far greater change rate than modern digital measurements.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Carrington_Event"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "Drawing of sunspots by Richard Carrington (1826-1875), the English astronomer",
+   "source": "https://commons.wikimedia.org/wiki/File:Carrington_Richard_drawing_of_1859_sunspots.jpeg",
+   "author": "Richard Christopher Carrington",
+   "licence": "Public domain"
+  },
+  {
+   "what": "This is  a montage of planetary images taken by spacecraft managed by the Jet Propulsion Laboratory in Pasadena, CA. Inc",
+   "source": "https://commons.wikimedia.org/wiki/File:Solar_system.jpg",
+   "author": "NASA/JPL",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Aurora Australis Observed From the International Space Station\nAmong the views of Earth afforded astronauts aboard the I",
+   "source": "https://commons.wikimedia.org/wiki/File:Aurora_Australis_From_ISS.JPG",
+   "author": "ISS Expedition 23 crew",
+   "licence": "Public domain"
+  },
+  {
+   "what": "This is a mosaic image, one of the largest ever taken by NASA's Hubble Space Telescope, of the Crab Nebula, a six-light-",
+   "source": "https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg",
+   "author": "NASA, ESA, J. Hester and A. Loll (Arizona State University)",
+   "licence": "Public domain"
+  }
+ ],
+ "youtube": {
+  "title": "Carrington Event: The Great Solar Storm of 1859 #shorts",
+  "description": "Explore the Carrington Event, the most intense geomagnetic storm in history, and its impact on telegraph systems and auroras. Sources: https://en.wikipedia.org/wiki/Carrington_Event\n\nImage credits (Wikimedia Commons):\n- Richard Christopher Carrington – Public domain – https://commons.wikimedia.org/wiki/File:Carrington_Richard_drawing_of_1859_sunspots.jpeg\n- NASA/JPL – Public domain – https://commons.wikimedia.org/wiki/File:Solar_system.jpg\n- ISS Expedition 23 crew – Public domain – https://commons.wikimedia.org/wiki/File:Aurora_Australis_From_ISS.JPG\n- NASA, ESA, J. Hester and A. Loll (Arizona State University) – Public domain – https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Carrington Event",
+   "Solar Flare",
+   "1859",
+   "Aurora",
+   "Telegraph Systems"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "THE CARRINGTON EVE",
+   "1859: THE GREAT ST"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Carrington_Event"
+}

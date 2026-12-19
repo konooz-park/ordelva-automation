@@ -1,0 +1,28 @@
+{
+ "ok": false,
+ "problems": [
+  "claim None: A 2024 study analyzed digitized magnetogram readings from magnetic observatories at Kew an (The claim refers to a 2024 study, but the quote only discusses initial analysis )"
+ ],
+ "details": [
+  {
+   "claim": "On 1 September 1859, British astronomers Richard Carrington and Richard Hodgson observed a solar flare, the first recorded.",
+   "quote_found": true
+  },
+  {
+   "claim": "This flare triggered the most intense geomagnetic storm in history, visible worldwide, causing widespread auroras including in Colombia, far from the poles.",
+   "quote_found": true
+  },
+  {
+   "claim": "The storm caused sparking and fires in telegraph stations, with operators in Boston and Portland communicating using the aurora's current.",
+   "quote_found": true
+  },
+  {
+   "claim": "A 2024 study analyzed digitized magnetogram readings from magnetic observatories at Kew and Greenwich, revealing a far greater change rate than modern digital measurements, indicating a potential for even more intense storms today.",
+   "quote_found": true
+  },
+  {
+   "number": "2024",
+   "note": "in source text but not in a cited quote"
+  }
+ ]
+}

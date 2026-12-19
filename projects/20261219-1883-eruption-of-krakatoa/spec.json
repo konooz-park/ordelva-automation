@@ -1,0 +1,226 @@
+{
+ "id": "20261219-1883-eruption-of-krakatoa",
+ "format": "short",
+ "title": "1883 eruption of Krakatoa",
+ "pillar": "science",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "mystery",
+  "seed": 237
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "Krakatoa, the silent giant of the Sunda Strait, erupted in 1883, reshaping the world.",
+   "say": "Krakatoa, the silent giant of the Sunda Strait, erupted in eighteen eighty-three, reshaping the world.",
+   "scene": {
+    "type": "landscape",
+    "mood": "dawn",
+    "label": "Krakatoa, Sunda Strait",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": []
+  },
+  {
+   "text": "Between 19 May and 21 October 1883, the volcanic island of Krakatoa began erupting, lasting more than five months.",
+   "say": "Between 19 May and 21 October 1883, the volcanic island of Krakatoa began erupting, lasting more than five months.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261219-1883-eruption-of-krakatoa/media/2c0a4a8453ba.jpg",
+    "credit": "AnonymousUnknown author / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "On 27 August, eleven enormous explosions marked the climax, heard 3,110 km away in Perth, Western Australia, and Rodrigues near Mauritius.",
+   "say": "On twenty-seven August, eleven enormous explosions marked the climax, heard three thousand one hundred and ten kilometres away in Perth, Western Australia, and Rodrigues near Mauritius.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261219-1883-eruption-of-krakatoa/media/d7d09a3d2357.jpg",
+    "credit": "Krakatoa Committee of the Royal Society, / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The third explosion at 10:02 a.m. was the loudest sound ever measured, with a loudness of 180 dBSPL.",
+   "say": "The third explosion at ten oh two a.m. was the loudest sound ever measured, with a loudness of one hundred and eighty dBSPL.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261219-1883-eruption-of-krakatoa/media/5709e5979b25.jpg",
+    "credit": "James St. John / CC BY 2.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The pressure wave circled the globe three times, rupturing eardrums and breaking windows, recorded on barographs worldwide.",
+   "say": "The pressure wave circled the globe three times, rupturing eardrums and breaking windows, recorded on barographs worldwide.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261219-1883-eruption-of-krakatoa/media/cd77009fd99e.jpg",
+    "credit": "Lithograph: Parker &amp; Coward, Britain / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Tsunamis up to 30 meters high devastated coastal towns, with the largest wave reaching 46 meters in height.",
+   "say": "Tsunamis up to thirty meters high devastated coastal towns, with the largest wave reaching forty-six meters in height.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261219-1883-eruption-of-krakatoa/media/d7d09a3d2357.jpg",
+    "credit": "Krakatoa Committee of the Royal Society, / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The eruption killed at least 36,417 people and reshaped the landscape, with significant seismic activity reported until February 1884.",
+   "say": "The eruption killed at least thirty-six thousand four hundred and seventeen people and reshaped the landscape, with significant seismic activity reported until February 1884.",
+   "scene": {
+    "type": "map_pin",
+    "lat": -6.102,
+    "lon": 105.423,
+    "name": "1883 eruption of Krakatoa"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Follow ORDELVA for more.",
+   "say": "Follow ORDELVA for more.",
+   "scene": {
+    "type": "title",
+    "title": "MORE MYSTERIES",
+    "subtitle": "UNCOVERED",
+    "bg": {
+     "type": "map_pin",
+     "lat": -6.102,
+     "lon": 105.423,
+     "name": "1883 eruption of Krakatoa",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Between 19 May and 21 October 1883, the volcanic island of Krakatoa began erupting, lasting more than five months.",
+   "quote": "Between 19 May and 21 October 1883, the volcanic island of Krakatoa began erupting, lasting more than five months.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa"
+   ]
+  },
+  {
+   "claim": "On 27 August, eleven enormous explosions marked the climax, heard 3,110 km away in Perth, Western Australia, and Rodrigues near Mauritius.",
+   "quote": "On 27 August, eleven enormous explosions occurred, which marked the climax of the eruption. The third explosion, at 10:02 a.m. (some sources say 9:58 a.m.), was so powerful that it was heard 3,110 km (1,930 mi) away in Perth, Western Australia, and the Indian Ocean island of Rodrigues, near Mauritius, 4,800 km (3,000 mi) away, where the blast was thought to have been cannon fire from a nearby ship.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa"
+   ]
+  },
+  {
+   "claim": "The third explosion at 10:02 a.m. was the loudest sound ever measured, with a loudness of 180 dBSPL.",
+   "quote": "The third explosion, at 10:02 a.m. (some sources say 9:58 a.m.), was so powerful that it was heard 3,110 km (1,930 mi) away in Perth, Western Australia, and the Indian Ocean island of Rodrigues, near Mauritius, 4,800 km (3,000 mi) away, where the blast was thought to have been cannon fire from a nearby ship. The loudness of the blast heard 160 km (100 mi) from the volcano has been calculated to have been 180 dBSPL (180 dB re 20 μPa, or 20 kPa).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa"
+   ]
+  },
+  {
+   "claim": "The pressure wave circled the globe three times, rupturing eardrums and breaking windows, recorded on barographs worldwide.",
+   "quote": "The pressure wave was recorded on barographs worldwide. Several barographs recorded the wave seven times over five days: four times with the wave travelling away from the volcano to its antipodal point and three times travelling back to the volcano. Hence, the wave rounded the globe three and a half times.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa"
+   ]
+  },
+  {
+   "claim": "Tsunamis up to 30 meters high devastated coastal towns, with the largest wave reaching 46 meters in height.",
+   "quote": "The waves reached heights of up to 24 metres (79 ft) along the south coast of Sumatra and up to 42 metres (138 ft) along the west coast of Java. The tsunamis washed the land clean of vegetation and destroyed human settlements. The Loudon, which at the time was anchored near the village of Telok Betong, survived the waves. Passengers produced this eyewitness account: 'Suddenly we saw a gigantic wave of prodigious height advancing toward the seashore with considerable speed. Immediately, the crew ... managed to set sail in face of the imminent danger; the ship had just enough time to meet with the wave from the front. The ship met the wave head on and the Loudon was lifted up with a dizzying rapidity and made a formidable leap... The ship rode at a high angle over the crest of the wave and down the other side. The wave continued on its journey toward land, and the benumbed crew watched as the sea in a single sweeping motion consumed the town. There, where an instant before had lain the town of Telok Betong, nothing remained but the open sea.'",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "Title: De uitbarsting van de KrakatauShelfmark: KITLV 5888Subject (topical): Volcanic EruptionsVolcanoesSubject (geograp",
+   "source": "https://commons.wikimedia.org/wiki/File:De_uitbarsting_van_de_Krakatau,_KITLV_5888.tiff",
+   "author": "AnonymousUnknown author",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Illustration: The eruption of Krakatoa, and subsequent phenomena, 1888. Edited by George James Symonds (1838-1900). Illu",
+   "source": "https://commons.wikimedia.org/wiki/File:Houghton_71-1250_-_Krakatoa,_twilight_and_afterglow.jpg",
+   "author": "Krakatoa Committee of the Royal Society, G. J. Symons (editor)",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Rhyodacite pumice from the late Holocene of Indonesia.  (8.6 cm across at its widest)\nKrakatoa (also spelled Krakatau) i",
+   "source": "https://commons.wikimedia.org/wiki/File:Rhyodacite_pumice_(late_August_1883_eruption_of_Krakatoa_Volcano,_Indonesia;_collected_at_Takwa_Beach,_coastal_Kenya,_eastern_Africa)_1.jpg",
+   "author": "James St. John",
+   "licence": "CC BY 2.0"
+  },
+  {
+   "what": "An 1888 lithograph of the 1883 eruption of Krakatoa.",
+   "source": "https://commons.wikimedia.org/wiki/File:Krakatoa_eruption_lithograph.jpg",
+   "author": "Lithograph: Parker &amp; Coward, Britain;",
+   "licence": "Public domain"
+  }
+ ],
+ "youtube": {
+  "title": "Krakatoa: The Loudest Sound in History #shorts",
+  "description": "Discover the 1883 eruption of Krakatoa, one of the most powerful and destructive volcanic events in recorded history. Follow ORDELVA for more.\n\nSources:\n- https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa\n\nImage credits (Wikimedia Commons):\n- AnonymousUnknown author – Public domain – https://commons.wikimedia.org/wiki/File:De_uitbarsting_van_de_Krakatau,_KITLV_5888.tiff\n- Krakatoa Committee of the Royal Society, G. J. Symons (edito – Public domain – https://commons.wikimedia.org/wiki/File:Houghton_71-1250_-_Krakatoa,_twilight_and_afterglow.jpg\n- James St. John – CC BY 2.0 – https://commons.wikimedia.org/wiki/File:Rhyodacite_pumice_(late_August_1883_eruption_of_Krakatoa_Volcano,_Indonesia;_collected_at_Takwa_Beach,_coastal_Kenya,_eastern_Africa)_1.jpg\n- Lithograph: Parker &amp; Coward, Britain; – Public domain – https://commons.wikimedia.org/wiki/File:Krakatoa_eruption_lithograph.jpg\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Krakatoa",
+   "volcanic eruption",
+   "1883",
+   "tsunami",
+   "pressure wave",
+   "tectonic",
+   "Indonesia",
+   "natural disaster"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "KRAKATOA ERUPTION ",
+   "ONE OF THE LOUDEST"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa"
+}

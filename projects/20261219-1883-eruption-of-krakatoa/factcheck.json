@@ -1,0 +1,42 @@
+{
+ "ok": true,
+ "problems": [],
+ "details": [
+  {
+   "claim": "Between 19 May and 21 October 1883, the volcanic island of Krakatoa began erupting, lasting more than five months.",
+   "quote_found": true
+  },
+  {
+   "claim": "On 27 August, eleven enormous explosions marked the climax, heard 3,110 km away in Perth, Western Australia, and Rodrigues near Mauritius.",
+   "quote_found": true
+  },
+  {
+   "claim": "The third explosion at 10:02 a.m. was the loudest sound ever measured, with a loudness of 180 dBSPL.",
+   "quote_found": true
+  },
+  {
+   "claim": "The pressure wave circled the globe three times, rupturing eardrums and breaking windows, recorded on barographs worldwide.",
+   "quote_found": true
+  },
+  {
+   "claim": "Tsunamis up to 30 meters high devastated coastal towns, with the largest wave reaching 46 meters in height.",
+   "quote_found": true
+  },
+  {
+   "number": "36417",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "1884",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "30",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "46",
+   "note": "in source text but not in a cited quote"
+  }
+ ]
+}
