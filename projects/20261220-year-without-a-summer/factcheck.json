@@ -1,0 +1,30 @@
+{
+ "ok": true,
+ "problems": [],
+ "details": [
+  {
+   "claim": "The year 1816 is known as the Year Without a Summer.",
+   "quote_found": true
+  },
+  {
+   "claim": "Mount Tambora erupted in April 1815, the largest in at least 1,300 years.",
+   "quote_found": true
+  },
+  {
+   "claim": "The eruption caused a temporary drop in the Earth's average land temperature of about one degree Celsius.",
+   "quote_found": true
+  },
+  {
+   "number": "2000",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "1766",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "extra_statement": "In the United States, a persistent 'dry fog' dimmed the sunlight, causing frosts and crop failures.",
+   "verdict": "SUPPORTED"
+  }
+ ]
+}

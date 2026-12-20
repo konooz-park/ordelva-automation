@@ -1,0 +1,30 @@
+{
+ "ok": true,
+ "problems": [],
+ "details": [
+  {
+   "claim": "On 1 September 1859, British astronomer Richard Carrington observed a solar flare, sparking the most intense geomagnetic storm in recorded history.",
+   "quote_found": true
+  },
+  {
+   "claim": "The storm caused widespread auroras, with reports of lights visible in the sky as far south as Colombia.",
+   "quote_found": true
+  },
+  {
+   "claim": "Telegraph systems failed, with operators in Boston and Portland, Maine, continuing to send messages using the auroral current.",
+   "quote_found": true
+  },
+  {
+   "claim": "Auroras were seen around the world, with reports of the lights being visible as far south as Colombia, even awakening gold miners and allowing them to read newspapers by the light.",
+   "quote_found": true
+  },
+  {
+   "number": "2.6",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "600",
+   "note": "in source text but not in a cited quote"
+  }
+ ]
+}

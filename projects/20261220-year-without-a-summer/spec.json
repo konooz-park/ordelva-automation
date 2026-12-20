@@ -1,0 +1,216 @@
+{
+ "id": "20261220-year-without-a-summer",
+ "format": "short",
+ "title": "Year Without a Summer",
+ "pillar": "science",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "mystery",
+  "seed": 406
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "In 1816, the world faced a chilling event: the Year Without a Summer.",
+   "say": "in eighteen sixteen",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261220-year-without-a-summer/media/3419d024c1d7.jpg",
+    "credit": "Giorgiogp2 / CC BY-SA 3.0"
+   },
+   "sfx": []
+  },
+  {
+   "text": "Mount Tambora, in Indonesia, erupted in April 1815, sending ash and gases into the stratosphere.",
+   "say": "in april eighteen fifteen",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261220-year-without-a-summer/media/1da7b2edd5e3.jpg",
+    "credit": "Caspar David Friedrich / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "This led to global cooling, with Europe experiencing its coldest summer on record between 1766 and 2000.",
+   "say": "Europe experienced its coldest summer on record between seventeen sixty-six and two thousand",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261220-year-without-a-summer/media/c845e019c37c.jpg",
+    "credit": "J. M. W. Turner / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "In the United States, a persistent 'dry fog' dimmed the sunlight, causing frosts and crop failures.",
+   "say": "a persistent dry fog dimmed the sunlight causing frosts and crop failures",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261220-year-without-a-summer/media/dc46e427f594.jpg",
+    "credit": "Caspar David Friedrich / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Across the globe, from Europe to Asia, the effects were widespread, leading to famines and social unrest.",
+   "say": "from europe to asia the effects were widespread leading to famines and social unrest",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261220-year-without-a-summer/media/3419d024c1d7.jpg",
+    "credit": "Giorgiogp2 / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "In Europe, the eruption of Mount Tambora in 1815 caused a temporary drop in the Earth's average land temperature of about one degree Celsius, exacerbating the Little Ice Age.",
+   "say": "the eruption of mount tambora in eighteen fifteen caused a temporary drop in the earths average land temperature of about one degree celsius exacerbating the little ice age",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261220-year-without-a-summer/media/1da7b2edd5e3.jpg",
+    "credit": "Caspar David Friedrich / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "In the United Kingdom and France, food riots and famine became common, while in North America, a 'dry fog' caused unusual cold and frost throughout the summer months.",
+   "say": "in the united kingdom and france food riots and famine became common while in north america a dry fog caused unusual cold and frost throughout the summer months",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261220-year-without-a-summer/media/c845e019c37c.jpg",
+    "credit": "J. M. W. Turner / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The effects of the volcanic eruption were felt globally, leading to severe agricultural distress and economic hardship.",
+   "say": "the effects of the volcanic eruption were felt globally leading to severe agricultural distress and economic hardship",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261220-year-without-a-summer/media/dc46e427f594.jpg",
+    "credit": "Caspar David Friedrich / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Follow ORDELVA for more.",
+   "say": "follow ordelva for more",
+   "scene": {
+    "type": "landscape",
+    "mood": "dawn",
+    "label": "1816",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The year 1816 is known as the Year Without a Summer.",
+   "quote": "The year 1816 is known as the Year Without a Summer because of severe climate abnormalities that caused average global temperatures to decrease by 0.4–0.7 °C (0.7–1 °F).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Year_Without_a_Summer"
+   ]
+  },
+  {
+   "claim": "Mount Tambora erupted in April 1815, the largest in at least 1,300 years.",
+   "quote": "The eruption of Mount Tambora in April 1815 was the largest in at least 1,300 years (after the hypothesized eruption causing the volcanic winter of 536); its effect on the climate may have been exacerbated by the 1814 eruption of Mayon in the Philippines.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Year_Without_a_Summer"
+   ]
+  },
+  {
+   "claim": "The eruption caused a temporary drop in the Earth's average land temperature of about one degree Celsius.",
+   "quote": "The 1815 Tambora eruption caused a temporary drop in the Earth's average land temperature of about one degree Celsius; smaller temperature drops were recorded from the 1812–1814 eruptions.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Year_Without_a_Summer"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "1816 summer temperature anomaly (°C) with respect to 1971-2000 climatology.\nData source:ftp://ftp.ncdc.noaa.gov/pub/data",
+   "source": "https://commons.wikimedia.org/wiki/File:1816_summer.png",
+   "author": "Giorgiogp2",
+   "licence": "CC BY-SA 3.0"
+  },
+  {
+   "what": "Caspar David Friedrich - Two Men by the Sea - WGA8249.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Two_Men_by_the_Sea_-_WGA8249.jpg",
+   "author": "Caspar David Friedrich",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Chichester Canal",
+   "source": "https://commons.wikimedia.org/wiki/File:Chichester_Canal_(1828).jpg",
+   "author": "J. M. W. Turner",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Friedrich, Caspar David - Mönch am Meer - Alte Nationalgalerie in Berlin.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Friedrich,_Caspar_David_-_M%C3%B6nch_am_Meer_-_Alte_Nationalgalerie_in_Berlin.jpg",
+   "author": "Caspar David Friedrich",
+   "licence": "Public domain"
+  }
+ ],
+ "youtube": {
+  "title": "The Year Without a Summer #shorts",
+  "description": "In 1816, the world faced a chilling event: the Year Without a Summer. Mount Tambora erupted in April 1815, sending ash and gases into the stratosphere, leading to global cooling. Follow ORDELVA for more. Sources: https://en.wikipedia.org/wiki/Year_Without_a_Summer\n\nImage credits (Wikimedia Commons):\n- Giorgiogp2 – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:1816_summer.png\n- Caspar David Friedrich – Public domain – https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Two_Men_by_the_Sea_-_WGA8249.jpg\n- J. M. W. Turner – Public domain – https://commons.wikimedia.org/wiki/File:Chichester_Canal_(1828).jpg\n- Caspar David Friedrich – Public domain – https://commons.wikimedia.org/wiki/File:Friedrich,_Caspar_David_-_M%C3%B6nch_am_Meer_-_Alte_Nationalgalerie_in_Berlin.jpg\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Year Without a Summer",
+   "volcanic eruption",
+   "global cooling",
+   "1816",
+   "Mount Tambora",
+   "famine",
+   "1815 eruption",
+   "climate anomaly"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "1816 - YEAR WITHOU",
+   "MOUNT TAMBORA ERUP"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Year_Without_a_Summer"
+}
