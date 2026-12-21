@@ -1,0 +1,46 @@
+{
+ "ok": true,
+ "problems": [],
+ "details": [
+  {
+   "claim": "Europe experienced the coldest summer in two hundred years.",
+   "quote_found": true
+  },
+  {
+   "claim": "The eruption of Mount Tambora in 1815 was the largest in at least 1,300 years.",
+   "quote_found": true
+  },
+  {
+   "claim": "Persistent 'dry fog' in North America caused unusual cold and frost.",
+   "quote_found": true
+  },
+  {
+   "number": "1",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "1816",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "0.4",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "1300",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "0.7",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "1815",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "extra_statement": "1816 is known as the Year Without a Summer, with severe climate abnormalities causing average global temperatures to decrease by 0.4–0.7 °C (0.7–1 °F).",
+   "verdict": "SUPPORTED"
+  }
+ ]
+}

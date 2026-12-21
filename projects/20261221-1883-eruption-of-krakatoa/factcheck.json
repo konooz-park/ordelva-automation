@@ -1,0 +1,48 @@
+{
+ "ok": false,
+ "problems": [
+  "only 2 claims listed",
+  "statement without source: Tsunamis up to 30 metres high devastated coastal areas, destroying towns and vegetation. (The quote mentions that the tsunami was 46 metres high, which is higher than the)",
+  "statement without source: The eruption's pressure wave circled the globe three and a half times. (The quote directly states that the acoustic pressure wave circled the globe more)",
+  "statement without source: Krakatoa's paroxysmal phase ended with the collapse of its cone. (The quote does not explicitly state that the paroxysmal phase ended with the col)",
+  "statement without source: The 1883 eruption of Krakatoa remains one of the most destructive in history. (The quote supports the claim by stating that the 1883 eruption of Krakatoa is on)"
+ ],
+ "details": [
+  {
+   "claim": "On 27 August, eleven enormous explosions marked the eruption's climax.",
+   "quote_found": true
+  },
+  {
+   "claim": "The third explosion at 10:02 a.m. was heard over 3,110 kilometres away.",
+   "quote_found": true
+  },
+  {
+   "number": "30",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "1883",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "extra_statement": "The blast was so powerful, it ruptured eardrums and sent shockwaves around the globe.",
+   "verdict": "SUPPORTED"
+  },
+  {
+   "extra_statement": "Tsunamis up to 30 metres high devastated coastal areas, destroying towns and vegetation.",
+   "verdict": null
+  },
+  {
+   "extra_statement": "The eruption's pressure wave circled the globe three and a half times.",
+   "verdict": null
+  },
+  {
+   "extra_statement": "Krakatoa's paroxysmal phase ended with the collapse of its cone.",
+   "verdict": null
+  },
+  {
+   "extra_statement": "The 1883 eruption of Krakatoa remains one of the most destructive in history.",
+   "verdict": null
+  }
+ ]
+}

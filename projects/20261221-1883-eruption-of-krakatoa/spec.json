@@ -1,0 +1,200 @@
+{
+ "id": "20261221-1883-eruption-of-krakatoa",
+ "format": "short",
+ "title": "1883 eruption of Krakatoa",
+ "pillar": "science",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "mystery",
+  "seed": 420
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "In August 1883, the volcano Krakatoa erupted with catastrophic force, reshaping the landscape.",
+   "say": "in august eighteen eighty-three the volcano krakatoa erupted with catastrophic force reshaping the landscape",
+   "scene": {
+    "type": "landscape",
+    "mood": "dawn",
+    "label": "ERUPTION",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": []
+  },
+  {
+   "text": "On 27 August, eleven enormous explosions marked the eruption's climax.",
+   "say": "on twenty-seventh august eleven enormous explosions marked the eruption's climax",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261221-1883-eruption-of-krakatoa/media/2c0a4a8453ba.jpg",
+    "credit": "AnonymousUnknown author / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The third explosion at 10:02 a.m. was heard over 3,110 kilometres away.",
+   "say": "the third explosion at ten oh two a.m. was heard over three thousand one hundred and ten kilometres away",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261221-1883-eruption-of-krakatoa/media/d7d09a3d2357.jpg",
+    "credit": "Krakatoa Committee of the Royal Society, / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The blast was so powerful, it ruptured eardrums and sent shockwaves around the globe.",
+   "say": "the blast was so powerful it ruptured eardrums and sent shockwaves around the globe",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261221-1883-eruption-of-krakatoa/media/5709e5979b25.jpg",
+    "credit": "James St. John / CC BY 2.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Tsunamis up to 30 metres high devastated coastal areas, destroying towns and vegetation.",
+   "say": "tsunamis up to thirty metres high devastated coastal areas destroying towns and vegetation",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261221-1883-eruption-of-krakatoa/media/cd77009fd99e.jpg",
+    "credit": "Lithograph: Parker &amp; Coward, Britain / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The eruption's pressure wave circled the globe three and a half times.",
+   "say": "the eruption's pressure wave circled the globe three and a half times",
+   "scene": {
+    "type": "landscape",
+    "mood": "dawn",
+    "label": "EARTHQUAKE",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Krakatoa's paroxysmal phase ended with the collapse of its cone.",
+   "say": "krakatoa's paroxysmal phase ended with the collapse of its cone",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261221-1883-eruption-of-krakatoa/media/5709e5979b25.jpg",
+    "credit": "James St. John / CC BY 2.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The 1883 eruption of Krakatoa remains one of the most destructive in history.",
+   "say": "the eighteen eighty-three eruption of krakatoa remains one of the most destructive in history",
+   "scene": {
+    "type": "landscape",
+    "mood": "dusk",
+    "label": "END",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "On 27 August, eleven enormous explosions marked the eruption's climax.",
+   "quote": "On 27 August, eleven enormous explosions occurred, which marked the climax of the eruption.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa"
+   ]
+  },
+  {
+   "claim": "The third explosion at 10:02 a.m. was heard over 3,110 kilometres away.",
+   "quote": "The third explosion, at 10:02 a.m., was so powerful that it was heard 3,110 kilometres (1,930 mi) away in Perth, Western Australia, and Rodrigues near Mauritius, 4,800 kilometres (3,000 mi) away.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "Title: De uitbarsting van de KrakatauShelfmark: KITLV 5888Subject (topical): Volcanic EruptionsVolcanoesSubject (geograp",
+   "source": "https://commons.wikimedia.org/wiki/File:De_uitbarsting_van_de_Krakatau,_KITLV_5888.tiff",
+   "author": "AnonymousUnknown author",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Illustration: The eruption of Krakatoa, and subsequent phenomena, 1888. Edited by George James Symonds (1838-1900). Illu",
+   "source": "https://commons.wikimedia.org/wiki/File:Houghton_71-1250_-_Krakatoa,_twilight_and_afterglow.jpg",
+   "author": "Krakatoa Committee of the Royal Society, G. J. Symons (editor)",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Rhyodacite pumice from the late Holocene of Indonesia.  (8.6 cm across at its widest)\nKrakatoa (also spelled Krakatau) i",
+   "source": "https://commons.wikimedia.org/wiki/File:Rhyodacite_pumice_(late_August_1883_eruption_of_Krakatoa_Volcano,_Indonesia;_collected_at_Takwa_Beach,_coastal_Kenya,_eastern_Africa)_1.jpg",
+   "author": "James St. John",
+   "licence": "CC BY 2.0"
+  },
+  {
+   "what": "An 1888 lithograph of the 1883 eruption of Krakatoa.",
+   "source": "https://commons.wikimedia.org/wiki/File:Krakatoa_eruption_lithograph.jpg",
+   "author": "Lithograph: Parker &amp; Coward, Britain;",
+   "licence": "Public domain"
+  }
+ ],
+ "youtube": {
+  "title": "Krakatoa: The Eruption of 1883 #shorts",
+  "description": "Explore the devastating 1883 eruption of Krakatoa, one of the most destructive in history. Learn about its catastrophic explosions and tsunamis. #Krakatoa #VolcanicEruption\n\nSources:\n- https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa\n\nImage credits (Wikimedia Commons):\n- AnonymousUnknown author – Public domain – https://commons.wikimedia.org/wiki/File:De_uitbarsting_van_de_Krakatau,_KITLV_5888.tiff\n- Krakatoa Committee of the Royal Society, G. J. Symons (edito – Public domain – https://commons.wikimedia.org/wiki/File:Houghton_71-1250_-_Krakatoa,_twilight_and_afterglow.jpg\n- James St. John – CC BY 2.0 – https://commons.wikimedia.org/wiki/File:Rhyodacite_pumice_(late_August_1883_eruption_of_Krakatoa_Volcano,_Indonesia;_collected_at_Takwa_Beach,_coastal_Kenya,_eastern_Africa)_1.jpg\n- Lithograph: Parker &amp; Coward, Britain; – Public domain – https://commons.wikimedia.org/wiki/File:Krakatoa_eruption_lithograph.jpg\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Krakatoa",
+   "1883 Eruption",
+   "Volcanic Eruption",
+   "Tsunami",
+   "Indonesia",
+   "Geography",
+   "History",
+   "Science",
+   "Natural Disaster"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "THE ERUPTION OF 18",
+   "DESTROYED KRAKATOA"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa"
+}
