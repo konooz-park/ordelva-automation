@@ -819,5 +819,30 @@
   "kind": "auto",
   "result": "error",
   "error": "'>' not supported between instances of 'str' and 'NoneType'"
+ },
+ {
+  "date": "2026-12-22",
+  "topic": "Lake Nyos disaster",
+  "format": "short",
+  "kind": "auto",
+  "id": "20261222-lake-nyos-disaster",
+  "decision": "hold",
+  "result": "hold"
+ },
+ {
+  "date": "2026-12-22",
+  "topic": "Salar de Uyuni",
+  "format": "short",
+  "kind": "auto",
+  "result": "error",
+  "error": "dictionary update sequence element #0 has length 1; 2 is required"
+ },
+ {
+  "date": "2026-12-22",
+  "topic": "Carrington Event",
+  "format": "short",
+  "kind": "auto",
+  "result": "error",
+  "error": "dictionary update sequence element #0 has length 1; 2 is required"
  }
 ]

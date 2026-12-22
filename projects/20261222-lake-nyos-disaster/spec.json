@@ -1,0 +1,190 @@
+{
+ "id": "20261222-lake-nyos-disaster",
+ "format": "short",
+ "title": "Lake Nyos disaster",
+ "pillar": "geography",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "wonder",
+  "seed": 849
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "In 1986, Lake Nyos in Cameroon released a deadly cloud of CO2, killing 1,746 people and 3,500 animals.",
+   "say": "nineteen eighty-six",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261222-lake-nyos-disaster/media/a1149627e001.jpg",
+    "credit": "Photographer: Bill Evans, USGS / Public domain"
+   },
+   "sfx": []
+  },
+  {
+   "text": "Scientists believe the lake, in a volcanic region, had been supersaturated with CO2, leading to a sudden release.",
+   "say": "supersaturated",
+   "scene": {
+    "type": "landscape",
+    "mood": "dusk",
+    "label": "Lake Nyos, Cameroon",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The gas cloud, 50 metres thick, moved down valleys, suffocating those in its path.",
+   "say": "50 metres",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261222-lake-nyos-disaster/media/849846c866ea.jpg",
+    "credit": "Buaidh / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Survivor Joseph Nkwain described waking up to find his daughter dead and his body covered in strange wounds.",
+   "say": "dead daughter, wounds",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261222-lake-nyos-disaster/media/a1149627e001.jpg",
+    "credit": "Photographer: Bill Evans, USGS / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Since then, a degassing system has been installed to reduce CO2 levels and prevent future disasters.",
+   "say": "de-gassing system",
+   "scene": {
+    "type": "title",
+    "title": "SAFETY MEASURE",
+    "subtitle": "PREVENTING FUTURE DISASTERS",
+    "bg": {
+     "type": "image",
+     "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261222-lake-nyos-disaster/media/a1149627e001.jpg",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Following the disaster, Lake Kivu, 2,000 times larger, was found to be at risk, but recent studies suggest the danger may be less severe.",
+   "say": "Lake Kivu, 2,000 times larger",
+   "scene": {
+    "type": "map_pin",
+    "lat": 6.44,
+    "lon": 10.3,
+    "name": "Lake Nyos disaster"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "ORDELVA explores the mysteries of our world. Follow for more.",
+   "say": "Follow ORDELVA for more.",
+   "scene": {
+    "type": "landscape",
+    "mood": "dawn",
+    "label": "World Mysteries",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "On 21 August 1986, a limnic eruption at Lake Nyos in northwestern Cameroon killed 1,746 people and 3,500 livestock.",
+   "quote": "On 21 August 1986, a limnic eruption at Lake Nyos in northwestern Cameroon killed 1,746 people and 3,500 livestock.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Nyos_disaster"
+   ]
+  },
+  {
+   "claim": "The gas cloud, 50 metres thick, moved down valleys, suffocating those in its path.",
+   "quote": "The mass was about 50 metres (160 ft) thick, and travelled downward at 20–50 kilometres per hour (12–31 mph; 6–14 m/s).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Nyos_disaster"
+   ]
+  },
+  {
+   "claim": "Survivor Joseph Nkwain described waking up to find his daughter dead and his body covered in strange wounds.",
+   "quote": "I could not speak. I became unconscious. I could not open my mouth because then I smelled something terrible [...]",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Nyos_disaster"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "Walden Pond, Massachusetts on June 27, 2012.  This is a square crop of File:2012-06-27-Walden-Pond-02 33.jpg by User:Cba",
+   "source": "https://commons.wikimedia.org/wiki/File:Walden_Pond,_Massachusetts_on_June_27,_2012.png",
+   "author": "Buaidh",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "what": "Artificial carbon dioxide vent in Lake Nyos, Cameroon. 2006.\nIn 1986, Lake Nyos, in the volcanic region of Cameroon, rel",
+   "source": "https://commons.wikimedia.org/wiki/File:Lake_nyos_co2_vent.jpg",
+   "author": "Photographer: Bill Evans, USGS",
+   "licence": "Public domain"
+  }
+ ],
+ "youtube": {
+  "title": "Lake Nyos Disaster: The Deadly Cloud #shorts",
+  "description": "On August 21, 1986, Lake Nyos in Cameroon released a deadly cloud of CO2, killing over 1,700 people and 3,500 animals. Follow ORDELVA for more #LakeNyos #CO2Disaster\n\nSources:\n- https://en.wikipedia.org/wiki/Lake_Nyos_disaster\n\nImage credits (Wikimedia Commons):\n- Buaidh – CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Walden_Pond,_Massachusetts_on_June_27,_2012.png\n- Photographer: Bill Evans, USGS – Public domain – https://commons.wikimedia.org/wiki/File:Lake_nyos_co2_vent.jpg\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Lake Nyos",
+   "CO2 Disaster",
+   "Cameroon",
+   "Volcanic Region",
+   "Limnic Eruption",
+   "Survivors",
+   "Degassing System",
+   "Lake Kivu",
+   "Mystery",
+   "Geology",
+   "Environment"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "LAKES OF DEATH",
+   "CAMEROON 1986"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Lake_Nyos_disaster"
+}

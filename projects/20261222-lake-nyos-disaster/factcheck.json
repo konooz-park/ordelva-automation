@@ -1,0 +1,28 @@
+{
+ "ok": false,
+ "problems": [
+  "claim NOT_SUPPORTED: Survivor Joseph Nkwain described waking up to find his daughter dead and his body covered  (The quote does not mention any survivors or specific details about their experie)"
+ ],
+ "details": [
+  {
+   "claim": "On 21 August 1986, a limnic eruption at Lake Nyos in northwestern Cameroon killed 1,746 people and 3,500 livestock.",
+   "quote_found": true
+  },
+  {
+   "claim": "The gas cloud, 50 metres thick, moved down valleys, suffocating those in its path.",
+   "quote_found": true
+  },
+  {
+   "claim": "Survivor Joseph Nkwain described waking up to find his daughter dead and his body covered in strange wounds.",
+   "quote_found": true
+  },
+  {
+   "number": "2",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "2000",
+   "note": "in source text but not in a cited quote"
+  }
+ ]
+}
