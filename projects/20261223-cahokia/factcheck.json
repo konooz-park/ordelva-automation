@@ -1,0 +1,44 @@
+{
+ "ok": false,
+ "problems": [
+  "quote not found in source: Cahokia was the largest and most complex archaeological site north of the great "
+ ],
+ "details": [
+  {
+   "claim": "Cahokia was the largest pre-Columbian city north of Mexico.",
+   "quote_found": true
+  },
+  {
+   "claim": "Monks Mound was 100 feet high and covered 16 acres.",
+   "quote_found": true
+  },
+  {
+   "claim": "At its peak, Cahokia's population reached 20,000 people.",
+   "quote_found": true
+  },
+  {
+   "claim": "Cahokia was the largest and most complex archaeological site north of the great pre-Columbian cities in Mexico, a hub of trade with goods from as far as the Gulf Coast and the Great Lakes.",
+   "quote_found": false
+  },
+  {
+   "number": "1050",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "20000",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "100",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "1350",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "16",
+   "note": "in source text but not in a cited quote"
+  }
+ ]
+}

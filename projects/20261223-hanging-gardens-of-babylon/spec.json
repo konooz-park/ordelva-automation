@@ -1,0 +1,228 @@
+{
+ "id": "20261223-hanging-gardens-of-babylon",
+ "format": "short",
+ "title": "Hanging Gardens of Babylon",
+ "pillar": "history",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "mystery",
+  "seed": 788
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "The Hanging Gardens of Babylon, one of the Seven Wonders, were a marvel of engineering.",
+   "say": "The Hanging Gardens of Babylon, one of the Seven Wonders, were a marvel of engineering.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261223-hanging-gardens-of-babylon/media/ee9851653f36.jpg",
+    "credit": "Allan Gluck / CC BY 4.0"
+   },
+   "sfx": []
+  },
+  {
+   "text": "Built by King Nebuchadnezzar II for his wife, Queen Amytis, to replicate her homeland.",
+   "say": "Built by King Nebuchadnezzar II for his wife, Queen Amytis, to replicate her homeland.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261223-hanging-gardens-of-babylon/media/dae9bb639589.jpg",
+    "credit": "Noah Wiener , Hanging Gardens of Babylon / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Descriptions from ancient sources paint a picture of lush, tiered gardens.",
+   "say": "Descriptions from ancient sources paint a picture of lush, tiered gardens.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261223-hanging-gardens-of-babylon/media/e6eaa784337c.jpg",
+    "credit": "„H. Waldeck“ / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "However, no definitive archaeological evidence has been found in Babylon.",
+   "say": "However, no definitive archaeological evidence has been found in Babylon.",
+   "scene": {
+    "type": "map_pin",
+    "lat": 32.5355,
+    "lon": 44.4275,
+    "name": "Hanging Gardens of Babylon"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Some scholars suggest the gardens may have been built by Assyrian King Sennacherib in Nineveh.",
+   "say": "Some scholars suggest the gardens may have been built by Assyrian King Sennacherib in Nineveh.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261223-hanging-gardens-of-babylon/media/25631bdd4ce7.jpg",
+    "credit": "CC BY 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Sennacherib's inscriptions describe advanced water engineering techniques.",
+   "say": "Sennacherib's inscriptions describe advanced water engineering techniques.",
+   "scene": {
+    "type": "landscape",
+    "mood": "dawn",
+    "label": "Water engineering",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The gardens were said to have been built by the Neo-Babylonian King Nebuchadnezzar II for his Median wife, Queen Amytis, because she missed the green hills and valleys of her homeland.",
+   "say": "The gardens were said to have been built by the Neo-Babylonian King Nebuchadnezzar II for his Median wife, Queen Amytis, because she missed the green hills and valleys of her homeland.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261223-hanging-gardens-of-babylon/media/aeeb2b3f7e10.jpg",
+    "credit": "DestinationFearFan / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Despite the mystery, the gardens remain a fascinating subject of historical debate.",
+   "say": "Despite the mystery, the gardens remain a fascinating subject of historical debate.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261223-hanging-gardens-of-babylon/media/ee9851653f36.jpg",
+    "credit": "Allan Gluck / CC BY 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Follow ORDELVA for more.",
+   "say": "Follow ORDELVA for more.",
+   "scene": {
+    "type": "title",
+    "title": "MORE",
+    "subtitle": "MYSTERIES",
+    "bg": {
+     "type": "image",
+     "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261223-hanging-gardens-of-babylon/media/ee9851653f36.jpg",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "King Nebuchadnezzar II is credited with the construction of the Hanging Gardens.",
+   "quote": "In this palace he erected very high walls, supported by stone pillars; and by planting what was called a pensile paradise, and replenishing it with all sorts of trees, he rendered the prospect an exact resemblance of a mountainous country. This he did to gratify his queen, because she had been brought up in Media, and was fond of a mountainous situation.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hanging_Gardens_of_Babylon"
+   ]
+  },
+  {
+   "claim": "The gardens were located in the ancient city of Babylon.",
+   "quote": "They were described as a remarkable feat of engineering with an ascending series of tiered gardens containing a wide variety of trees, shrubs, and vines, resembling a large green mountain constructed of mud bricks.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hanging_Gardens_of_Babylon"
+   ]
+  },
+  {
+   "claim": "Sennacherib, an Assyrian king, may have built similar gardens in Nineveh.",
+   "quote": "Sennacherib king of the world king of Assyria. Over a great distance I had a watercourse directed to the environs of Nineveh, joining together the waters....",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hanging_Gardens_of_Babylon"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "Assyrian Relief of the Banquet of Ashurbanipal From Nineveh N Palace, Gypsum,  British Museum.  Ashurbanipal reclines on",
+   "source": "https://commons.wikimedia.org/wiki/File:Assyrian_Relief_of_the_Banquet_of_Ashurbanipal_From_Nineveh_Gypsum_N_Palace_British_Museum_01.jpg",
+   "author": "Allan Gluck",
+   "licence": "CC BY 4.0"
+  },
+  {
+   "what": "photo of Assyrian wall relief showing garden in the ancient city of Nineveh (Mosul Iraq)",
+   "source": "https://commons.wikimedia.org/wiki/File:Gardens_of_Ninevah.png",
+   "author": "Noah Wiener , Hanging Gardens of Babylon … in Assyrian Nineveh",
+   "licence": "Public domain"
+  },
+  {
+   "what": "\"Hängende Gärten der Semiramis\", signiert H. Waldeck, Öl auf Leinwand, 94,5 x 174 cm",
+   "source": "https://commons.wikimedia.org/wiki/File:Waldeck_H%C3%A4ngende_G%C3%A4rten_der_Semiramis.jpg",
+   "author": "„H. Waldeck“",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Babylon: the city (above); the hanging gardens of Babylon (below)\n\nIconographic Collections\nKeywords: Robert von. Spalar",
+   "source": "https://commons.wikimedia.org/wiki/File:Babylon;_the_city_(above);_the_hanging_gardens_of_Babylon_Wellcome_L0047679.jpg",
+   "author": "unknown",
+   "licence": "CC BY 4.0"
+  },
+  {
+   "what": "Hanging Gardens of Babylon",
+   "source": "https://commons.wikimedia.org/wiki/File:Hanging_Gardens_of_Babylon_model.jpg",
+   "author": "DestinationFearFan",
+   "licence": "CC BY-SA 4.0"
+  }
+ ],
+ "youtube": {
+  "title": "MYSTERIES OF THE HANGING GARDENS #shorts",
+  "description": "Were the Hanging Gardens of Babylon actually built by Assyrian King Sennacherib in Nineveh? Explore the mystery with ORDELVA. Sources: https://en.wikipedia.org/wiki/Hanging_Gardens_of_Babylon, https://www.britishmuseum.org/research/collection_online/collection_object_details.aspx?objectID=1848662251\n\nImage credits (Wikimedia Commons):\n- Allan Gluck – CC BY 4.0 – https://commons.wikimedia.org/wiki/File:Assyrian_Relief_of_the_Banquet_of_Ashurbanipal_From_Nineveh_Gypsum_N_Palace_British_Museum_01.jpg\n- Noah Wiener , Hanging Gardens of Babylon … in Assyrian Ninev – Public domain – https://commons.wikimedia.org/wiki/File:Gardens_of_Ninevah.png\n- „H. Waldeck“ – Public domain – https://commons.wikimedia.org/wiki/File:Waldeck_H%C3%A4ngende_G%C3%A4rten_der_Semiramis.jpg\n- unknown – CC BY 4.0 – https://commons.wikimedia.org/wiki/File:Babylon;_the_city_(above);_the_hanging_gardens_of_Babylon_Wellcome_L0047679.jpg\n- DestinationFearFan – CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Hanging_Gardens_of_Babylon_model.jpg\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Hanging Gardens",
+   "Babylon",
+   "Seven Wonders",
+   "Ancient Engineering",
+   "Sennacherib",
+   "Nineveh",
+   "Myth",
+   "History"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "MYSTERIES OF THE H",
+   "BABYLON VS NINEVEH"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Hanging_Gardens_of_Babylon"
+}

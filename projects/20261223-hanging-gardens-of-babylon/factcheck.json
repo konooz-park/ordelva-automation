@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "problems": [],
+ "details": [
+  {
+   "claim": "King Nebuchadnezzar II is credited with the construction of the Hanging Gardens.",
+   "quote_found": true
+  },
+  {
+   "claim": "The gardens were located in the ancient city of Babylon.",
+   "quote_found": true
+  },
+  {
+   "claim": "Sennacherib, an Assyrian king, may have built similar gardens in Nineveh.",
+   "quote_found": true
+  }
+ ]
+}

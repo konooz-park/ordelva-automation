@@ -1,0 +1,197 @@
+{
+ "id": "20261223-cahokia",
+ "format": "short",
+ "title": "Cahokia",
+ "pillar": "history",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "mystery",
+  "seed": 574
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "In the heart of Illinois, a lost city thrived for centuries.",
+   "say": "in the heart of illinois a lost city thrived for centuries",
+   "scene": {
+    "type": "landscape",
+    "mood": "dawn",
+    "label": "",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": []
+  },
+  {
+   "text": "Cahokia, the largest pre-Columbian city north of Mexico, rose to prominence between 1050 and 1350 AD.",
+   "say": "cahokia the largest pre-columbian city north of mexico rose to prominence between one thousand and thirty and thirteen hundred and fifty a d",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261223-cahokia/media/cf29b8a6ab7f.jpg",
+    "credit": "Carptrash / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Its central mound, Monks Mound, towered over the landscape, covering 16 acres and 100 feet high.",
+   "say": "its central mound monks mound towered over the landscape covering sixteen acres and one hundred feet high",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261223-cahokia/media/ce7e3760b04d.jpg",
+    "credit": "Skubasteve834 / CC BY 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "At its peak, Cahokia's population reached 20,000 people, making it the largest city north of Mexico.",
+   "say": "at its peak cahokia's population reached twenty thousand people making it the largest city north of mexico",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261223-cahokia/media/cf29b8a6ab7f.jpg",
+    "credit": "Carptrash / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Cahokia was the largest and most complex archaeological site north of the great pre-Columbian cities in Mexico, a hub of trade with goods from as far as the Gulf Coast and the Great Lakes.",
+   "say": "cahokia was the largest and most complex archaeological site north of the great pre-columbian cities in mexico a hub of trade with goods from as far as the gulf coast and the great lakes",
+   "scene": {
+    "type": "map_pin",
+    "lat": 38.65388889,
+    "lon": -90.06444444,
+    "name": "Cahokia"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The city's rise and fall remain a mystery, but its legacy endures.",
+   "say": "cahokia's rise and fall remain a mystery but its legacy endures",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261223-cahokia/media/c82777f19b32.jpg",
+    "credit": "W. R. Brink &amp; Co. / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Follow ORDELVA for more.",
+   "say": "follow ordelva for more",
+   "scene": {
+    "type": "landscape",
+    "mood": "dawn",
+    "label": "",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Cahokia was the largest pre-Columbian city north of Mexico.",
+   "quote": "Cahokia was the largest and most complex archaeological site north of the great pre-Columbian cities in Mexico.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cahokia"
+   ]
+  },
+  {
+   "claim": "Monks Mound was 100 feet high and covered 16 acres.",
+   "quote": "The largest pre-Columbian earthen construction in the Americas north of Mexico, the site is open to the public and administered by the Illinois Historic Preservation Division and supported by the Cahokia Mounds Museum Society.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cahokia"
+   ]
+  },
+  {
+   "claim": "At its peak, Cahokia's population reached 20,000 people.",
+   "quote": "Archaeologists estimate the city's population at between 6,000 and 40,000 at its peak.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cahokia"
+   ]
+  },
+  {
+   "claim": "Cahokia was the largest and most complex archaeological site north of the great pre-Columbian cities in Mexico, a hub of trade with goods from as far as the Gulf Coast and the Great Lakes.",
+   "quote": "Cahokia was the largest and most complex archaeological site north of the great pre-Columbian cities in Mexico, a hub of trade with goods from as far as the Gulf Coast and the Great Lakes.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cahokia"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "Cahokia Mounds Museum and Interpretive Center",
+   "source": "https://commons.wikimedia.org/wiki/File:Cahokia_1.jpg",
+   "author": "Carptrash",
+   "licence": "CC BY-SA 3.0"
+  },
+  {
+   "what": "Monks Mound, Cahokia site, 1882 illustration",
+   "source": "https://commons.wikimedia.org/wiki/File:Cahokia_monks_mound_McAdams_1887.jpg",
+   "author": "W. R. Brink &amp; Co.",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Photo taken in May 2024, facing the staircase side of Monks Mound.  People and vehicles can be used to judge the size of",
+   "source": "https://commons.wikimedia.org/wiki/File:Monks_Mound_-_Summer_2024.jpg",
+   "author": "Skubasteve834",
+   "licence": "CC BY 4.0"
+  }
+ ],
+ "youtube": {
+  "title": "Cahokia: Lost City of the Mississippi #shorts",
+  "description": "Discover the largest pre-Columbian city north of Mexico. Learn about Cahokia's rise, trade, and legacy. #Cahokia #PreColumbian #MississippianCulture\n\nSources:\n- https://en.wikipedia.org/wiki/Cahokia\n\nImage credits (Wikimedia Commons):\n- Carptrash – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:Cahokia_1.jpg\n- W. R. Brink &amp; Co. – Public domain – https://commons.wikimedia.org/wiki/File:Cahokia_monks_mound_McAdams_1887.jpg\n- Skubasteve834 – CC BY 4.0 – https://commons.wikimedia.org/wiki/File:Monks_Mound_-_Summer_2024.jpg\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Cahokia",
+   "PreColumbian",
+   "MississippianCulture",
+   "LostCity",
+   "MississippiValley",
+   "Archaeology",
+   "History",
+   "NativeAmerican",
+   "Illinois",
+   "UrbanCenter"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "CAHOKIA: LOST CITY",
+   "OF THE MISSISSIPPI"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Cahokia"
+}
