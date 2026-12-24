@@ -1,0 +1,30 @@
+{
+ "ok": true,
+ "problems": [],
+ "details": [
+  {
+   "claim": "The Kingdom of Aksum flourished from 100 to 960 AD.",
+   "quote_found": true
+  },
+  {
+   "claim": "Aksum controlled vast territories including Yemen.",
+   "quote_found": true
+  },
+  {
+   "claim": "Aksum adopted Christianity in the 4th century.",
+   "quote_found": true
+  },
+  {
+   "claim": "Aksum's power began to wane by the 7th century.",
+   "quote_found": true
+  },
+  {
+   "number": "100",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "960",
+   "note": "in source text but not in a cited quote"
+  }
+ ]
+}

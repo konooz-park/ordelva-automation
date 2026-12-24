@@ -1,0 +1,22 @@
+{
+ "ok": true,
+ "problems": [],
+ "details": [
+  {
+   "claim": "The Hanging Gardens were described as a series of tiered gardens with a variety of trees and vines.",
+   "quote_found": true
+  },
+  {
+   "claim": "Nebuchadnezzar II is credited with building the gardens for his Median wife, Amytis.",
+   "quote_found": true
+  },
+  {
+   "claim": "Stephanie Dalley suggests the gardens were actually built by Sennacherib in Nineveh.",
+   "quote_found": true
+  },
+  {
+   "extra_statement": "According to Stephanie Dalley, the Hanging Gardens of Babylon were actually the well-documented gardens constructed by Sennacherib for his palace at Nineveh.",
+   "verdict": "SUPPORTED"
+  }
+ ]
+}

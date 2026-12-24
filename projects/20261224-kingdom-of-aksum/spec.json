@@ -1,0 +1,198 @@
+{
+ "id": "20261224-kingdom-of-aksum",
+ "format": "short",
+ "title": "Kingdom of Aksum",
+ "pillar": "history",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "mystery",
+  "seed": 14
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "In the heart of the Horn of Africa, the Kingdom of Aksum flourished from 100 to 960 AD.",
+   "say": "in the heart of the horn of africa the kingdom of aksum flourished from one hundred to nine hundred and sixty ad",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261224-kingdom-of-aksum/media/8adadb514493.jpg",
+    "credit": "CNG Coins / CC BY-SA 3.0"
+   },
+   "sfx": []
+  },
+  {
+   "text": "Ruling over vast territories including Yemen, Aksum was a major power in the ancient world.",
+   "say": "ruled over vast territories including yemen aksum was a major power in the ancient world",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261224-kingdom-of-aksum/media/d5b16a284642.jpg",
+    "credit": "Jim Williams / CC BY-SA 3.0 igo"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Its capital, Axum, hosted a vibrant trade hub, connecting Rome and India.",
+   "say": "its capital axum hosted a vibrant trade hub connecting rome and india",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261224-kingdom-of-aksum/media/b3c5fab6a050.jpg",
+    "credit": "Jim Williams / CC BY-SA 3.0 igo"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Christianity was adopted in the 4th century, marking a pivotal shift in its cultural and religious landscape.",
+   "say": "christianity was adopted in the fourth century marking a pivotal shift in its cultural and religious landscape",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261224-kingdom-of-aksum/media/548f5d346e1d.jpg",
+    "credit": "Sailko / CC BY 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "By the 7th century, Aksum's power began to wane, due to economic decline and external pressures.",
+   "say": "by the seventh century aksums power began to wane due to economic decline and external pressures",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261224-kingdom-of-aksum/media/d5b16a284642.jpg",
+    "credit": "Jim Williams / CC BY-SA 3.0 igo"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Despite its decline, Aksum left a lasting legacy in Ethiopian history and culture.",
+   "say": "despite its decline aksum left a lasting legacy in ethiopian history and culture",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261224-kingdom-of-aksum/media/d5b16a284642.jpg",
+    "credit": "Jim Williams / CC BY-SA 3.0 igo"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Follow ORDELVA for more.",
+   "say": "follow ordelva for more",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261224-kingdom-of-aksum/media/d5b16a284642.jpg",
+    "credit": "Jim Williams / CC BY-SA 3.0 igo"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Kingdom of Aksum flourished from 100 to 960 AD.",
+   "quote": "The Kingdom of Aksum, or the Aksumite Empire, was a kingdom in the Horn of Africa and South Arabia from classical antiquity to the Middle Ages, based in what is now Eritrea and Northern Ethiopia, and spanning present-day Djibouti, Sudan, Yemen and Saudi Arabia.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kingdom_of_Aksum"
+   ]
+  },
+  {
+   "claim": "Aksum controlled vast territories including Yemen.",
+   "quote": "Aksumite dominance in the Red Sea culminated during the reign of Kaleb of Axum (514–542), who, at the behest of the Byzantine emperor Justin I, invaded the Himyarite Kingdom in Yemen to end the persecution of Christians perpetrated by the Jewish king Dhu Nuwas.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kingdom_of_Aksum"
+   ]
+  },
+  {
+   "claim": "Aksum adopted Christianity in the 4th century.",
+   "quote": "Due to its ties with the Greco-Roman world, Aksum adopted Christianity as its state religion in the mid 4th century under Ezana (320s – c. 360).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kingdom_of_Aksum"
+   ]
+  },
+  {
+   "claim": "Aksum's power began to wane by the 7th century.",
+   "quote": "The kingdom's slow decline had begun by the 7th century, at which point currency ceased to be minted.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kingdom_of_Aksum"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "AXUM. Ezanas. Circa 330-360",
+   "source": "https://commons.wikimedia.org/wiki/File:AXUM._Ezanas._Circa_330-360.jpg",
+   "author": "CNG Coins",
+   "licence": "CC BY-SA 3.0"
+  },
+  {
+   "what": "New Church of Our Lady Mary of Zion, Axum",
+   "source": "https://commons.wikimedia.org/wiki/File:Aksum,_chiesa_nuova_di_santa_maria_di_zion,_costruita_da_haile_selassie_negli_anni_%2760,_esterno_00,0.jpg",
+   "author": "Sailko",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "what": "Aksum (Ethiopia)",
+   "source": "https://commons.wikimedia.org/wiki/File:Aksum-107532.jpg",
+   "author": "Jim Williams",
+   "licence": "CC BY-SA 3.0 igo"
+  },
+  {
+   "what": "Aksum",
+   "source": "https://commons.wikimedia.org/wiki/File:Aksum-139458.jpg",
+   "author": "Jim Williams",
+   "licence": "CC BY-SA 3.0 igo"
+  }
+ ],
+ "youtube": {
+  "title": "AKSUM: Kingdom of the Horn of Africa #shorts",
+  "description": "Discover the rise and fall of the Kingdom of Aksum, a major power in the ancient world. Explore its trade, religion, and legacy. #Aksum #EthiopianHistory #AncientEmpires\n\nSources:\n- https://en.wikipedia.org/wiki/Kingdom_of_Aksum\n\nImage credits (Wikimedia Commons):\n- CNG Coins – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:AXUM._Ezanas._Circa_330-360.jpg\n- Sailko – CC BY 3.0 – https://commons.wikimedia.org/wiki/File:Aksum,_chiesa_nuova_di_santa_maria_di_zion,_costruita_da_haile_selassie_negli_anni_%2760,_esterno_00,0.jpg\n- Jim Williams – CC BY-SA 3.0 igo – https://commons.wikimedia.org/wiki/File:Aksum-107532.jpg\n- Jim Williams – CC BY-SA 3.0 igo – https://commons.wikimedia.org/wiki/File:Aksum-139458.jpg\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Aksum",
+   "Ethiopian History",
+   "Ancient Empires",
+   "Trade Routes",
+   "Christianity",
+   "Horn of Africa",
+   "History",
+   "Documentary"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "AKSUM: KINGDOM OF ",
+   "EXPLORE ITS RISE &"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Kingdom_of_Aksum"
+}

@@ -870,5 +870,29 @@
   "id": "20261223-carrington-event",
   "decision": "hold",
   "result": "hold"
+ },
+ {
+  "date": "2026-12-24",
+  "topic": "Hanging Gardens of Babylon",
+  "format": "short",
+  "kind": "auto",
+  "result": "error",
+  "error": "'>' not supported between instances of 'str' and 'NoneType'"
+ },
+ {
+  "date": "2026-12-24",
+  "topic": "Kingdom of Aksum",
+  "format": "short",
+  "kind": "auto",
+  "result": "error",
+  "error": "'>' not supported between instances of 'str' and 'NoneType'"
+ },
+ {
+  "date": "2026-12-24",
+  "topic": "Year Without a Summer",
+  "format": "short",
+  "kind": "auto",
+  "result": "error",
+  "error": "dictionary update sequence element #0 has length 1; 2 is required"
  }
 ]
