@@ -894,5 +894,30 @@
   "kind": "auto",
   "result": "error",
   "error": "dictionary update sequence element #0 has length 1; 2 is required"
+ },
+ {
+  "date": "2026-12-25",
+  "topic": "Hanging Gardens of Babylon",
+  "format": "short",
+  "kind": "auto",
+  "result": "error",
+  "error": "'>' not supported between instances of 'str' and 'NoneType'"
+ },
+ {
+  "date": "2026-12-25",
+  "topic": "Kingdom of Aksum",
+  "format": "short",
+  "kind": "auto",
+  "id": "20261225-kingdom-of-aksum",
+  "decision": "hold",
+  "result": "hold"
+ },
+ {
+  "date": "2026-12-25",
+  "topic": "Year Without a Summer",
+  "format": "short",
+  "kind": "auto",
+  "result": "error",
+  "error": "dictionary update sequence element #0 has length 1; 2 is required"
  }
 ]

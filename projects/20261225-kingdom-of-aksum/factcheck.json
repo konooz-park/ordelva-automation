@@ -1,0 +1,41 @@
+{
+ "ok": false,
+ "problems": [
+  "quote not found in source: In the heart of the Horn of Africa, the Kingdom of Aksum thrived from the 1st ce",
+  "quote not found in source: Axum, its capital, rose to prominence through trade and conquest."
+ ],
+ "details": [
+  {
+   "claim": "The Kingdom of Aksum thrived from the 1st century to the 10th century.",
+   "quote_found": false
+  },
+  {
+   "claim": "Axum rose to prominence through trade and conquest.",
+   "quote_found": false
+  },
+  {
+   "claim": "By the 3rd century, Aksum was a major power, controlling parts of Yemen and the Red Sea.",
+   "quote_found": true
+  },
+  {
+   "claim": "Christianity was adopted in the 4th century, marking the kingdom's cultural shift.",
+   "quote_found": true
+  },
+  {
+   "number": "3",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "7",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "10",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "1",
+   "note": "in source text but not in a cited quote"
+  }
+ ]
+}

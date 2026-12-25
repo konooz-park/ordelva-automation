@@ -1,0 +1,227 @@
+{
+ "id": "20261225-kingdom-of-aksum",
+ "format": "short",
+ "title": "Kingdom of Aksum",
+ "pillar": "history",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "mystery",
+  "seed": 544
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "In the heart of the Horn of Africa, the Kingdom of Aksum thrived from the 1st century to the 10th century.",
+   "say": "in the heart of the horn of africa the kingdom of aksum thrived from the first century to the 10th century",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261225-kingdom-of-aksum/media/d5b16a284642.jpg",
+    "credit": "Jim Williams / CC BY-SA 3.0 igo"
+   },
+   "sfx": []
+  },
+  {
+   "text": "Axum, its capital, rose to prominence through trade and conquest.",
+   "say": "axum its capital rose to prominence through trade and conquest",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261225-kingdom-of-aksum/media/8adadb514493.jpg",
+    "credit": "CNG Coins / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "By the 3rd century, Aksum was a major power, controlling parts of Yemen and the Red Sea.",
+   "say": "by the 3rd century aksum was a major power controlling parts of yemen and the red sea",
+   "scene": {
+    "type": "title",
+    "title": "KINGDOM OF AKSUM",
+    "bg": {
+     "type": "image",
+     "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261225-kingdom-of-aksum/media/8adadb514493.jpg",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Christianity was adopted in the 4th century, marking the kingdom's cultural shift.",
+   "say": "christianity was adopted in the 4th century marking the kingdom's cultural shift",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261225-kingdom-of-aksum/media/548f5d346e1d.jpg",
+    "credit": "Sailko / CC BY 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The kingdom's grandeur is evident in its towering stelae and monumental architecture.",
+   "say": "the kingdom's grandeur is evident in its towering stelae and monumental architecture",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261225-kingdom-of-aksum/media/b3c5fab6a050.jpg",
+    "credit": "Jim Williams / CC BY-SA 3.0 igo"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "However, by the 7th century, Aksum began its slow decline.",
+   "say": "however by the 7th century aksum began its slow decline",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261225-kingdom-of-aksum/media/227ce0d83351.jpg",
+    "credit": "Tesfawel / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Despite its fall, Aksum remains a pivotal chapter in ancient history.",
+   "say": "despite its fall aksum remains a pivotal chapter in ancient history",
+   "scene": {
+    "type": "landscape",
+    "mood": "dawn",
+    "label": "dawn over ancient ruins",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Follow ORDELVA for more.",
+   "say": "follow ordelta for more",
+   "scene": {
+    "type": "title",
+    "title": "MORE",
+    "subtitle": "HISTORY",
+    "bg": {
+     "type": "image",
+     "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261225-kingdom-of-aksum/media/227ce0d83351.jpg",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Kingdom of Aksum thrived from the 1st century to the 10th century.",
+   "quote": "In the heart of the Horn of Africa, the Kingdom of Aksum thrived from the 1st century to the 10th century.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kingdom_of_Aksum"
+   ]
+  },
+  {
+   "claim": "Axum rose to prominence through trade and conquest.",
+   "quote": "Axum, its capital, rose to prominence through trade and conquest.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kingdom_of_Aksum"
+   ]
+  },
+  {
+   "claim": "By the 3rd century, Aksum was a major power, controlling parts of Yemen and the Red Sea.",
+   "quote": "By the end of the third century AD, Aksum had gained recognition by the prophet Mani in the Kephalaia, as one of the four great powers of the world alongside Rome, Persia, and China.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kingdom_of_Aksum"
+   ]
+  },
+  {
+   "claim": "Christianity was adopted in the 4th century, marking the kingdom's cultural shift.",
+   "quote": "As the kingdom became a major power on the trade route between Rome and India and gained a monopoly of Indian Ocean trade, it entered the Greco-Roman cultural sphere. Due to its ties with the Greco-Roman world, Aksum adopted Christianity as its state religion in the mid 4th century under Ezana (320s – c. 360).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kingdom_of_Aksum"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "AXUM. Ezanas. Circa 330-360",
+   "source": "https://commons.wikimedia.org/wiki/File:AXUM._Ezanas._Circa_330-360.jpg",
+   "author": "CNG Coins",
+   "licence": "CC BY-SA 3.0"
+  },
+  {
+   "what": "New Church of Our Lady Mary of Zion, Axum",
+   "source": "https://commons.wikimedia.org/wiki/File:Aksum,_chiesa_nuova_di_santa_maria_di_zion,_costruita_da_haile_selassie_negli_anni_%2760,_esterno_00,0.jpg",
+   "author": "Sailko",
+   "licence": "CC BY 3.0"
+  },
+  {
+   "what": "Aksum (Ethiopia)",
+   "source": "https://commons.wikimedia.org/wiki/File:Aksum-107532.jpg",
+   "author": "Jim Williams",
+   "licence": "CC BY-SA 3.0 igo"
+  },
+  {
+   "what": "Aksum",
+   "source": "https://commons.wikimedia.org/wiki/File:Aksum-139458.jpg",
+   "author": "Jim Williams",
+   "licence": "CC BY-SA 3.0 igo"
+  },
+  {
+   "what": "This picture is captured in the summer of 2018.",
+   "source": "https://commons.wikimedia.org/wiki/File:Aksum_obelisk.jpg",
+   "author": "Tesfawel",
+   "licence": "CC BY-SA 4.0"
+  }
+ ],
+ "youtube": {
+  "title": "Aksum: The Rise and Fall of a Great Empire #shorts",
+  "description": "Discover the history of the Kingdom of Aksum, a major power in the 1st to 10th centuries. Explore its rise, trade, and religious transformation. #Aksum #Ethiopia #AncientHistory\n\nSources:\n- https://en.wikipedia.org/wiki/Kingdom_of_Aksum\n\nImage credits (Wikimedia Commons):\n- CNG Coins – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:AXUM._Ezanas._Circa_330-360.jpg\n- Sailko – CC BY 3.0 – https://commons.wikimedia.org/wiki/File:Aksum,_chiesa_nuova_di_santa_maria_di_zion,_costruita_da_haile_selassie_negli_anni_%2760,_esterno_00,0.jpg\n- Jim Williams – CC BY-SA 3.0 igo – https://commons.wikimedia.org/wiki/File:Aksum-107532.jpg\n- Jim Williams – CC BY-SA 3.0 igo – https://commons.wikimedia.org/wiki/File:Aksum-139458.jpg\n- Tesfawel – CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Aksum_obelisk.jpg\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Aksum",
+   "Ethiopia",
+   "Ancient History",
+   "Trade",
+   "Religion",
+   "Empire",
+   "Kingdom of Aksum",
+   "Axum",
+   "Horn of Africa"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "AKSUM: RISE AND FA",
+   "ANCIENT EMPIRE #SH"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Kingdom_of_Aksum"
+}
