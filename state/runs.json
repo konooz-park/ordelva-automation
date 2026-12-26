@@ -919,5 +919,29 @@
   "kind": "auto",
   "result": "error",
   "error": "dictionary update sequence element #0 has length 1; 2 is required"
+ },
+ {
+  "date": "2026-12-26",
+  "topic": "Salar de Uyuni",
+  "format": "short",
+  "kind": "auto",
+  "result": "error",
+  "error": "'>' not supported between instances of 'str' and 'NoneType'"
+ },
+ {
+  "date": "2026-12-26",
+  "topic": "Beringia",
+  "format": "short",
+  "kind": "auto",
+  "result": "error",
+  "error": "dictionary update sequence element #0 has length 1; 2 is required"
+ },
+ {
+  "date": "2026-12-26",
+  "topic": "Year Without a Summer",
+  "format": "short",
+  "kind": "auto",
+  "result": "error",
+  "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:11434/api/chat"
  }
 ]

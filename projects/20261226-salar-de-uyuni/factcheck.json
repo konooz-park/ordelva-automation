@@ -1,0 +1,30 @@
+{
+ "ok": true,
+ "problems": [],
+ "details": [
+  {
+   "claim": "The Salar de Uyuni is the largest salt flat in the world.",
+   "quote_found": true
+  },
+  {
+   "claim": "It mirrors the sky during the rainy season.",
+   "quote_found": true
+  },
+  {
+   "claim": "Lithium is extracted from the salt flats.",
+   "quote_found": true
+  },
+  {
+   "extra_statement": "Tourists stay in salt hotels, built from the very salt that covers the flat.",
+   "verdict": "SUPPORTED"
+  },
+  {
+   "extra_statement": "An old train cemetery, abandoned after the mining industry collapsed, stands as a relic.",
+   "verdict": "SUPPORTED"
+  },
+  {
+   "extra_statement": "Salar de Uyuni’s flatness and high altitude make it ideal for calibration of satellites.",
+   "verdict": "SUPPORTED"
+  }
+ ]
+}

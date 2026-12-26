@@ -1147,6 +1147,37 @@
       "status": "researching",
       "pillar": "science",
       "updated": "2026-12-25 20:35"
+    },
+    "20261226-salar-de-uyuni": {
+      "id": "20261226-salar-de-uyuni",
+      "created": "2026-12-26 18:09",
+      "title": "Salar de Uyuni",
+      "format": "short",
+      "status": "qa_failed",
+      "pillar": "geography",
+      "updated": "2026-12-26 18:20",
+      "file": "/home/runner/work/ordelva-automation/ordelva-automation/output/20261226-salar-de-uyuni.mp4",
+      "seconds": 47.53,
+      "qa_passed": false,
+      "lufs": -14.0
+    },
+    "20261226-beringia": {
+      "id": "20261226-beringia",
+      "created": "2026-12-26 18:20",
+      "title": "Beringia",
+      "format": "short",
+      "status": "researching",
+      "pillar": "geography",
+      "updated": "2026-12-26 18:20"
+    },
+    "20261226-year-without-a-summer": {
+      "id": "20261226-year-without-a-summer",
+      "created": "2026-12-26 18:53",
+      "title": "Year Without a Summer",
+      "format": "short",
+      "status": "researching",
+      "pillar": "science",
+      "updated": "2026-12-26 18:53"
     }
   },
   "errors": [
@@ -1444,6 +1475,21 @@
       "video": "Year Without a Summer",
       "msg": "Traceback (most recent call last):\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/pipeline.py\", line 251, in daily\n    pid, decision = produce(topic, fmt)\n                    ^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/pipeline.py\", line 150, in produce\n    spec = build_spec(pid, topic, art, media, script, fmt)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/pipeline.py\", line 43, in build_spec\n    sc = dict(b.get(\"scene\") or {})\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: dictionary update sequence element #0 has length 1; 2 is required\n",
       "at": "2026-12-25 20:42"
+    },
+    {
+      "video": "Salar de Uyuni",
+      "msg": "Traceback (most recent call last):\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/pipeline.py\", line 251, in daily\n    pid, decision = produce(topic, fmt)\n                    ^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/pipeline.py\", line 173, in produce\n    rep = decide(pid, art[\"text\"], fact_rep)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/autoqa.py\", line 107, in decide\n    dup = duplicate_check(pid, narration, spec[\"youtube\"][\"title\"])\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/autoqa.py\", line 37, in duplicate_check\n    worst = max(worst, (j, f.stem))\n            ^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: '>' not supported between instances of 'str' and 'NoneType'\n",
+      "at": "2026-12-26 18:20"
+    },
+    {
+      "video": "Beringia",
+      "msg": "Traceback (most recent call last):\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/pipeline.py\", line 251, in daily\n    pid, decision = produce(topic, fmt)\n                    ^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/pipeline.py\", line 150, in produce\n    spec = build_spec(pid, topic, art, media, script, fmt)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/pipeline.py\", line 43, in build_spec\n    sc = dict(b.get(\"scene\") or {})\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: dictionary update sequence element #0 has length 1; 2 is required\n",
+      "at": "2026-12-26 18:53"
+    },
+    {
+      "video": "Year Without a Summer",
+      "msg": "Traceback (most recent call last):\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/pipeline.py\", line 251, in daily\n    pid, decision = produce(topic, fmt)\n                    ^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/pipeline.py\", line 148, in produce\n    script = write_script({\"title\": art[\"title\"], \"url\": art[\"url\"]}, notes,\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/llm.py\", line 126, in write_script\n    return chat(prompt, system=\"You are a meticulous documentary scriptwriter and fact-checker.\", temperature=0.5)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/llm.py\", line 71, in chat\n    txt, model = fn(messages, temperature, fmt_json)\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/llm.py\", line 61, in _ollama\n    r.raise_for_status()\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://127.0.0.1:11434/api/chat\n",
+      "at": "2026-12-26 18:57"
     }
   ],
   "channel": {

@@ -1,0 +1,204 @@
+{
+ "id": "20261226-salar-de-uyuni",
+ "format": "short",
+ "title": "Salar de Uyuni",
+ "pillar": "geography",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "wonder",
+  "seed": 127
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "The largest salt flat in the world, Salar de Uyuni, spans 10,582 square kilometers in Bolivia.",
+   "say": "The largest salt flat in the world, Salar de Uyuni, spans 10,582 square kilometers in Bolivia.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261226-salar-de-uyuni/media/cbd23f4c250d.jpg",
+    "credit": "CC BY-SA 3.0"
+   },
+   "sfx": []
+  },
+  {
+   "text": "Its vast expanse, 129 km wide, mirrors the sky with a thin film of water after rain.",
+   "say": "Its vast expanse, 129 km wide, mirrors the sky with a thin film of water after rain.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261226-salar-de-uyuni/media/eb1228f53588.jpg",
+    "credit": "Diego Delso / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Formed from ancient lakes, Salar de Uyuni is rich in lithium, crucial for modern technology.",
+   "say": "Formed from ancient lakes, Salar de Uyuni is rich in lithium, crucial for modern technology.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261226-salar-de-uyuni/media/0a329c98f7be.jpg",
+    "credit": "Pierre Markuse / CC BY 2.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Tourists stay in salt hotels, built from the very salt that covers the flat.",
+   "say": "Tourists stay in salt hotels, built from the very salt that covers the flat.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261226-salar-de-uyuni/media/61cb025305ee.jpg",
+    "credit": "Vaido Otsar / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "An old train cemetery, abandoned after the mining industry collapsed, stands as a relic.",
+   "say": "An old train cemetery, abandoned after the mining industry collapsed, stands as a relic.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261226-salar-de-uyuni/media/e2ac3f10eddb.jpg",
+    "credit": "Martin St-Amant / CC BY 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Calibration for satellites, Salar de Uyuni’s flatness and high altitude make it ideal.",
+   "say": "Calibration for satellites, Salar de Uyuni’s flatness and high altitude make it ideal.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261226-salar-de-uyuni/media/444cf8fbdd76.jpg",
+    "credit": "YoshiVic / CC BY 2.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Visit Salar de Uyuni for its unique beauty and scientific importance.",
+   "say": "Visit Salar de Uyuni for its unique beauty and scientific importance.",
+   "scene": {
+    "type": "landscape",
+    "mood": "dawn",
+    "label": "",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Salar de Uyuni is the largest salt flat in the world.",
+   "quote": "The Salar de Uyuni is the largest salt flat in the world, with an area of approximately 10,582 square kilometres (4,086 mi2).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Salar_de_Uyuni"
+   ]
+  },
+  {
+   "claim": "It mirrors the sky during the rainy season.",
+   "quote": "Following rain, a thin layer of dead calm water transforms the flat into the world's largest mirror, 129 km (80 miles) across.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Salar_de_Uyuni"
+   ]
+  },
+  {
+   "claim": "Lithium is extracted from the salt flats.",
+   "quote": "As of 2024, with an estimated 23 mln. t, Bolivia holds about 22% of the world's known lithium resources (105 mln. tons); most of those are in the Salar de Uyuni.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Salar_de_Uyuni"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "FishIslandSalarUyuni.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:FishIslandSalarUyuni.jpg",
+   "author": "unknown",
+   "licence": "CC BY-SA 3.0"
+  },
+  {
+   "what": "Reflections in the Uyuni salt flat during sunrise, Daniel Campos Province, Potosí Department, southwesten Bolivia, not f",
+   "source": "https://commons.wikimedia.org/wiki/File:Gringo_Trail_banner_Salar_de_Uyuni.JPG",
+   "author": "Diego Delso",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "what": "Contains modified Copernicus Sentinel data [2023], processed by Pierre Markuse\nLithium brine extraction in the Salar de ",
+   "source": "https://commons.wikimedia.org/wiki/File:Lithium_brine_extraction_in_the_Salar_de_Uyuni_salt_flat,_Potos%C3%AD,_Bolivia_-_3_January_2023_(52616752619).jpg",
+   "author": "Pierre Markuse",
+   "licence": "CC BY 2.0"
+  },
+  {
+   "what": "Luna Salada Hotel in Bolivia",
+   "source": "https://commons.wikimedia.org/wiki/File:Luna_Salada_Hotel_2017_01.jpg",
+   "author": "Vaido Otsar",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "what": "Reflejo del cielo en el salar de Uyuni, Potosí, Bolivia.",
+   "source": "https://commons.wikimedia.org/wiki/File:Salar_de_Uyuni_lake.jpg",
+   "author": "YoshiVic",
+   "licence": "CC BY 2.0"
+  },
+  {
+   "what": "Train cemetery in Uyuni, Bolivia",
+   "source": "https://commons.wikimedia.org/wiki/File:Uyuni_D%C3%A9cembre_2007_-_Cimeti%C3%A8re_de_Trains_1.jpg",
+   "author": "Martin St-Amant",
+   "licence": "CC BY 3.0"
+  }
+ ],
+ "youtube": {
+  "title": "SALAR DE UYUNI: Bolivia's Miraculous Salt Flat #shorts",
+  "description": "Explore the largest salt flat in the world, Salar de Uyuni, Bolivia. Discover its formation, economic significance, and scientific importance. #SalarDeUyuni #Bolivia #SaltFlat\n\nSources:\n- https://en.wikipedia.org/wiki/Salar_de_Uyuni\n\nImage credits (Wikimedia Commons):\n- unknown – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:FishIslandSalarUyuni.jpg\n- Diego Delso – CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Gringo_Trail_banner_Salar_de_Uyuni.JPG\n- Pierre Markuse – CC BY 2.0 – https://commons.wikimedia.org/wiki/File:Lithium_brine_extraction_in_the_Salar_de_Uyuni_salt_flat,_Potos%C3%AD,_Bolivia_-_3_January_2023_(52616752619).jpg\n- Vaido Otsar – CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Luna_Salada_Hotel_2017_01.jpg\n- YoshiVic – CC BY 2.0 – https://commons.wikimedia.org/wiki/File:Salar_de_Uyuni_lake.jpg\n- Martin St-Amant – CC BY 3.0 – https://commons.wikimedia.org/wiki/File:Uyuni_D%C3%A9cembre_2007_-_Cimeti%C3%A8re_de_Trains_1.jpg\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Salar de Uyuni",
+   "Bolivia",
+   "Salt Flat",
+   "Lithium",
+   "Satellite Calibration",
+   "Geography",
+   "Science",
+   "Tourism"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "SALAR DE UYUNI",
+   "BOLIVIA'S WIDE MIR"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Salar_de_Uyuni"
+}

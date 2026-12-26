@@ -1,0 +1,31 @@
+{
+ "ok": false,
+ "problems": [
+  "quote not found in source: Beringia emerged around 22,000 years ago.",
+  "quote not found in source: Glaciers blocked the way south, but as sea levels dropped, humans crossed this b",
+  "quote not found in source: During the Ice Age, Beringia supported a unique ecosystem, with plants and anima",
+  "quote not found in source: Today, only the Diomede Islands remain as a visible link to this ancient land."
+ ],
+ "details": [
+  {
+   "claim": "Beringia emerged around 22,000 years ago.",
+   "quote_found": false
+  },
+  {
+   "claim": "Glaciers blocked the way south, but as sea levels dropped, humans crossed this bridge.",
+   "quote_found": false
+  },
+  {
+   "claim": "During the Ice Age, Beringia supported a unique ecosystem, with plants and animals thriving in its cold, dry climate.",
+   "quote_found": false
+  },
+  {
+   "claim": "Today, only the Diomede Islands remain as a visible link to this ancient land.",
+   "quote_found": false
+  },
+  {
+   "number": "22000",
+   "note": "in source text but not in a cited quote"
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "id": "20261226-beringia",
+ "format": "short",
+ "title": "Beringia",
+ "pillar": "geography",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "wonder",
+  "seed": 517
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "Beringia, a land bridge between Asia and North America, emerged around 22,000 years ago, supporting a unique ecosystem during the Ice Age.",
+   "say": "Beringia, a land bridge between Asia and North America, emerged around twenty-two thousand years ago, supporting a unique ecosystem during the Ice Age.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261226-beringia/media/7928fcd968f4.jpg",
+    "credit": "Merikanto / CC BY-SA 4.0"
+   },
+   "sfx": []
+  },
+  {
+   "text": "Glaciers blocked the way south, but as sea levels dropped, humans crossed this bridge, marking the beginning of the human migration into the Americas.",
+   "say": "Glaciers blocked the way south, but as sea levels dropped, humans crossed this bridge, marking the beginning of the human migration into the Americas.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261226-beringia/media/8129a88f5207.jpg",
+    "credit": "Merikanto / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "During the Ice Age, Beringia supported a unique ecosystem, with plants and animals thriving in its cold, dry climate, making it a crucial refugium.",
+   "say": "During the Ice Age, Beringia supported a unique ecosystem, with plants and animals thriving in its cold, dry climate, making it a crucial refugium.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261226-beringia/media/9144071d23e2.jpg",
+    "credit": "Youonlyliveoncehahahaahahah / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Today, only the Diomede Islands remain as a visible link to this ancient land, serving as a reminder of a time when the continents were connected.",
+   "say": "Today, only the Diomede Islands remain as a visible link to this ancient land, serving as a reminder of a time when the continents were connected.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261226-beringia/media/9144071d23e2.jpg",
+    "credit": "Youonlyliveoncehahahaahahah / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Follow ORDELVA for more.",
+   "say": "Follow ORDELVA for more.",
+   "scene": {
+    "type": "landscape",
+    "mood": "dawn",
+    "label": "",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Beringia emerged around 22,000 years ago.",
+   "quote": "Beringia emerged around 22,000 years ago.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Beringia"
+   ]
+  },
+  {
+   "claim": "Glaciers blocked the way south, but as sea levels dropped, humans crossed this bridge.",
+   "quote": "Glaciers blocked the way south, but as sea levels dropped, humans crossed this bridge.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Beringia"
+   ]
+  },
+  {
+   "claim": "During the Ice Age, Beringia supported a unique ecosystem, with plants and animals thriving in its cold, dry climate.",
+   "quote": "During the Ice Age, Beringia supported a unique ecosystem, with plants and animals thriving in its cold, dry climate.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Beringia"
+   ]
+  },
+  {
+   "claim": "Today, only the Diomede Islands remain as a visible link to this ancient land.",
+   "quote": "Today, only the Diomede Islands remain as a visible link to this ancient land.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Beringia"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "Transverse Mercator over the Bering land bridge",
+   "source": "https://commons.wikimedia.org/wiki/File:BeringiaTopoTraMer.png",
+   "author": "Youonlyliveoncehahahaahahah",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "what": "Beringia, 8000 years ago",
+   "source": "https://commons.wikimedia.org/wiki/File:Beringia_8000bp_2.png",
+   "author": "Merikanto",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "what": "Precipitation at last gracial maximum in beringia, ca. 22000 years before past, according of CCSM4 climate simulation.",
+   "source": "https://commons.wikimedia.org/wiki/File:Lgm_ccsm4_beringia_annual_precipitation.png",
+   "author": "Merikanto",
+   "licence": "CC BY-SA 4.0"
+  }
+ ],
+ "youtube": {
+  "title": "BERINGIA: Land Bridge to America #shorts",
+  "description": "Explore the prehistoric Beringia land bridge and its significance in human migration. #Beringia #Prehistory\n\nSources:\n- https://en.wikipedia.org/wiki/Beringia\n\nImage credits (Wikimedia Commons):\n- Youonlyliveoncehahahaahahah – CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:BeringiaTopoTraMer.png\n- Merikanto – CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Beringia_8000bp_2.png\n- Merikanto – CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Lgm_ccsm4_beringia_annual_precipitation.png\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Beringia",
+   "Land Bridge",
+   "Human Migration",
+   "Prehistory",
+   "Ice Age",
+   "Alaska",
+   "Russia",
+   "Refugium"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "BERINGIA",
+   "ANCIENT LAND BRIDG"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Beringia"
+}
