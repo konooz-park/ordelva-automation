@@ -1,0 +1,194 @@
+{
+ "id": "20261227-beringia",
+ "format": "short",
+ "title": "Beringia",
+ "pillar": "geography",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "wonder",
+  "seed": 584
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "During the Last Glacial Maximum, a land bridge connected Siberia and Alaska, stretching up to 1,000 km wide.",
+   "say": "During the Last Glacial Maximum, a land bridge connected Siberia and Alaska, stretching up to 1,000 km wide.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261227-beringia/media/9144071d23e2.jpg",
+    "credit": "Youonlyliveoncehahahaahahah / CC BY-SA 4.0"
+   },
+   "sfx": []
+  },
+  {
+   "text": "This land bridge, known as Beringia, was a vast, cold, dry steppe that stretched from the Arctic to China.",
+   "say": "This land bridge, known as Beringia, was a vast, cold, dry steppe that stretched from the Arctic to China.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261227-beringia/media/8129a88f5207.jpg",
+    "credit": "Merikanto / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Mammoths, horses, and other megafauna roamed this vast landscape, migrating between Asia and North America.",
+   "say": "Mammoths, horses, and other megafauna roamed this vast landscape, migrating between Asia and North America.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261227-beringia/media/0a9162748e41.jpg",
+    "credit": "Original uploader was Dantheman9758 at e / CC BY 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Around 23,000 to 21,000 years ago, a small human population of at most a few thousand arrived in Beringia from eastern Siberia.",
+   "say": "Around 23,000 to 21,000 years ago, a small human population of at most a few thousand arrived in Beringia from eastern Siberia.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261227-beringia/media/8129a88f5207.jpg",
+    "credit": "Merikanto / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "From Beringia, they migrated into the Americas, setting the stage for human habitation.",
+   "say": "From Beringia, they migrated into the Americas, setting the stage for human habitation.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261227-beringia/media/8129a88f5207.jpg",
+    "credit": "Merikanto / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Today, only the Diomede Islands remain, marking the former land connection.",
+   "say": "Today, only the Diomede Islands remain, marking the former land connection.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261227-beringia/media/8129a88f5207.jpg",
+    "credit": "Merikanto / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Follow ORDELVA for more.",
+   "say": "Follow ORDELVA for more.",
+   "scene": {
+    "type": "landscape",
+    "mood": "dawn",
+    "label": "",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "During the Last Glacial Maximum, a land bridge connected Siberia and Alaska.",
+   "quote": "During the Last Glacial Maximum, a land bridge connected Siberia and Alaska.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Beringia"
+   ]
+  },
+  {
+   "claim": "This bridge was up to 1,000 km wide, allowing animals and humans to migrate.",
+   "quote": "The land bridge was up to 1,000 km (620 mi) wide at its greatest extent and which covered an area as large as British Columbia and Alberta together, totaling about 1.6 million km2 (620,000 sq mi), allowing biological dispersal to occur between Asia and North America.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Beringia"
+   ]
+  },
+  {
+   "claim": "Around 23,000 to 21,000 years ago, a small human population arrived in Beringia.",
+   "quote": "It is believed that a small human population of at most a few thousand arrived in Beringia from eastern Siberia during the Last Glacial Maximum before expanding into the settlement of the Americas sometime before 23,000 and 21,000 years before present (YBP).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Beringia"
+   ]
+  },
+  {
+   "claim": "Today, only the Diomede Islands remain, marking the former land connection.",
+   "quote": "Today, the only land that is visible from the central part of the Bering land bridge are the Diomede Islands, the Pribilof Islands of St. Paul and St. George, St. Lawrence Island, St. Matthew Island, and King Island.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Beringia"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "Transverse Mercator over the Bering land bridge",
+   "source": "https://commons.wikimedia.org/wiki/File:BeringiaTopoTraMer.png",
+   "author": "Youonlyliveoncehahahaahahah",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "what": "Beringia, 8000 years ago",
+   "source": "https://commons.wikimedia.org/wiki/File:Beringia_8000bp_2.png",
+   "author": "Merikanto",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "what": "mastodon rendering",
+   "source": "https://commons.wikimedia.org/wiki/File:High_res_mastodon_rendering.jpg",
+   "author": "Original uploader was Dantheman9758 at en.wikipedia\n\n(Original text : Dantheman9758 (talk))",
+   "licence": "CC BY 3.0"
+  }
+ ],
+ "youtube": {
+  "title": "Beringia: The Frozen Bridge #shorts",
+  "description": "Explore the prehistoric land bridge that connected Siberia and Alaska, and how it shaped the migration of animals and humans. #Beringia #IceAge #Migration\n\nSources:\n- https://en.wikipedia.org/wiki/Beringia\n\nImage credits (Wikimedia Commons):\n- Youonlyliveoncehahahaahahah – CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:BeringiaTopoTraMer.png\n- Merikanto – CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Beringia_8000bp_2.png\n- Original uploader was Dantheman9758 at en.wikipedia\n\n(Origin – CC BY 3.0 – https://commons.wikimedia.org/wiki/File:High_res_mastodon_rendering.jpg\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Beringia",
+   "Ice Age",
+   "Migration",
+   "Land Bridge",
+   "Prehistory",
+   "Animals",
+   "Humans",
+   "Bering Strait",
+   "Geography"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "BERINGIA: FROZEN B",
+   "MIGRATION STORY"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Beringia"
+}

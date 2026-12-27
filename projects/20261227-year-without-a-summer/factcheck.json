@@ -1,0 +1,46 @@
+{
+ "ok": false,
+ "problems": [
+  "claim NOT_SUPPORTED: The eruption caused a temporary drop in Earth's average land temperature of about one degr (The quote mentions a temperature drop of about one degree Celsius, but it refers)",
+  "statement without source: Europe and North America faced extreme cold and failed crops. (The quote discusses extreme weather conditions in North America, including a 'dr)",
+  "statement without source: North America also faced extreme weather conditions, with persistent 'dry fog' dimming sunlight. (The quote does not mention 'persistent' dry fog, only that a 'dry fog' was obser)"
+ ],
+ "details": [
+  {
+   "claim": "Average global temperatures decreased by 0.4–0.7 °C (0.7–1 °F) in 1816.",
+   "quote_found": true
+  },
+  {
+   "claim": "The eruption of Mount Tambora in 1815 was the largest in at least 1,300 years.",
+   "quote_found": true
+  },
+  {
+   "claim": "The eruption caused a temporary drop in Earth's average land temperature of about one degree Celsius.",
+   "quote_found": true
+  },
+  {
+   "number": "37",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "extra_statement": "In New England, frost killed crops in July and August.",
+   "verdict": "SUPPORTED"
+  },
+  {
+   "extra_statement": "Europe and North America faced extreme cold and failed crops.",
+   "verdict": null
+  },
+  {
+   "extra_statement": "Famine and food riots were common.",
+   "verdict": "SUPPORTED"
+  },
+  {
+   "extra_statement": "The United Kingdom and France experienced hardship, with food riots and famine becoming common.",
+   "verdict": "SUPPORTED"
+  },
+  {
+   "extra_statement": "North America also faced extreme weather conditions, with persistent 'dry fog' dimming sunlight.",
+   "verdict": "UNCLEAR"
+  }
+ ]
+}

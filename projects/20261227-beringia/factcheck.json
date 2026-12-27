@@ -1,0 +1,25 @@
+{
+ "ok": false,
+ "problems": [
+  "quote not found in source: During the Last Glacial Maximum, a land bridge connected Siberia and Alaska.",
+  "claim UNCLEAR: Today, only the Diomede Islands remain, marking the former land connection. (The quote does not specifically mention the Diomede Islands as the only remainin)"
+ ],
+ "details": [
+  {
+   "claim": "During the Last Glacial Maximum, a land bridge connected Siberia and Alaska.",
+   "quote_found": false
+  },
+  {
+   "claim": "This bridge was up to 1,000 km wide, allowing animals and humans to migrate.",
+   "quote_found": true
+  },
+  {
+   "claim": "Around 23,000 to 21,000 years ago, a small human population arrived in Beringia.",
+   "quote_found": true
+  },
+  {
+   "claim": "Today, only the Diomede Islands remain, marking the former land connection.",
+   "quote_found": true
+  }
+ ]
+}

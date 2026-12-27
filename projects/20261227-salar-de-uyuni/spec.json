@@ -1,0 +1,165 @@
+{
+ "id": "20261227-salar-de-uyuni",
+ "format": "short",
+ "title": "Salar de Uyuni",
+ "pillar": "geography",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "wonder",
+  "seed": 117
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "The largest salt flat in the world, Salar de Uyuni covers 10,582 square kilometres, making it a unique natural wonder.",
+   "say": "The largest salt flat in the world, Salar de Uyuni covers 10,582 square kilometres, making it a unique natural wonder.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261227-salar-de-uyuni/media/cbd23f4c250d.jpg",
+    "credit": "CC BY-SA 3.0"
+   },
+   "sfx": []
+  },
+  {
+   "text": "Located in southwestern Bolivia, near the Andes, it's a key breeding ground for flamingos and a tourist attraction, with salt hotels built from the ground up.",
+   "say": "Located in southwestern Bolivia, near the Andes, it's a key breeding ground for flamingos and a tourist attraction, with salt hotels built from the ground up.",
+   "scene": {
+    "type": "map_pin",
+    "lat": -20.133775,
+    "lon": -67.48913333,
+    "name": "Salar de Uyuni"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "During the wet season, the flat transforms into a 129 km-wide mirror, perfect for photography. The Salar is crucial for satellite calibration, offering stable conditions for Earth observation.",
+   "say": "During the wet season, the flat transforms into a 129 km-wide mirror, perfect for photography. The Salar is crucial for satellite calibration, offering stable conditions for Earth observation.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261227-salar-de-uyuni/media/eb1228f53588.jpg",
+    "credit": "Diego Delso / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The Salar de Uyuni is a key breeding ground for flamingos, and it's also a climatological transitional zone, where unique cloud formations occur.",
+   "say": "The Salar de Uyuni is a key breeding ground for flamingos, and it's also a climatological transitional zone, where unique cloud formations occur.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261227-salar-de-uyuni/media/d8492426bdda.jpg",
+    "credit": "Earth Science and Remote Sensing Unit, N / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Follow ORDELVA for more on this unique landscape.",
+   "say": "Follow ORDELVA for more on this unique landscape.",
+   "scene": {
+    "type": "landscape",
+    "mood": "dawn",
+    "label": "",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salar de Uyuni covers 10,582 square kilometres.",
+   "quote": "The Salar de Uyuni is the largest salt flat in the world, with an area of approximately 10,582 square kilometres (4,086 mi2).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Salar_de_Uyuni"
+   ]
+  },
+  {
+   "claim": "The Salar de Uyuni is a key breeding ground for flamingos.",
+   "quote": "The Salar serves as the major transport route across the Bolivian Altiplano and is a prime breeding ground for several species of flamingos.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Salar_de_Uyuni"
+   ]
+  },
+  {
+   "claim": "The Salar de Uyuni is crucial for satellite calibration.",
+   "quote": "As the largest salt flat on Earth, the Salar de Uyuni is widely regarded as one of the most effective natural calibration sites for Earth-observing satellites.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Salar_de_Uyuni"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "FishIslandSalarUyuni.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:FishIslandSalarUyuni.jpg",
+   "author": "unknown",
+   "licence": "CC BY-SA 3.0"
+  },
+  {
+   "what": "Reflections in the Uyuni salt flat during sunrise, Daniel Campos Province, Potosí Department, southwesten Bolivia, not f",
+   "source": "https://commons.wikimedia.org/wiki/File:Gringo_Trail_banner_Salar_de_Uyuni.JPG",
+   "author": "Diego Delso",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "what": "View of Bolivia taken during ISS Expedition 59.",
+   "source": "https://commons.wikimedia.org/wiki/File:ISS059-E-517_-_View_of_Bolivia.jpg",
+   "author": "Earth Science and Remote Sensing Unit, NASA Johnson Space Center",
+   "licence": "Public domain"
+  }
+ ],
+ "youtube": {
+  "title": "Salar de Uyuni: The World's Largest Salt Flat #shorts",
+  "description": "Discover the Salar de Uyuni, the largest salt flat in the world, its unique breeding grounds for flamingos, and its role in satellite calibration. \n\nSources: \nhttps://en.wikipedia.org/wiki/Salar_de_Uyuni\n\nImage credits (Wikimedia Commons):\n- unknown – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:FishIslandSalarUyuni.jpg\n- Diego Delso – CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Gringo_Trail_banner_Salar_de_Uyuni.JPG\n- Earth Science and Remote Sensing Unit, NASA Johnson Space Ce – Public domain – https://commons.wikimedia.org/wiki/File:ISS059-E-517_-_View_of_Bolivia.jpg\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Salar de Uyuni",
+   "salt flat",
+   "flamingos",
+   "satellite calibration",
+   "Bolivia",
+   "Altiplano",
+   "geography",
+   "geology",
+   "tourism",
+   "lithium"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "SALAR DE UYUNI",
+   "THE LARGEST SALT F"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Salar_de_Uyuni"
+}

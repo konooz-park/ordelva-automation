@@ -1,0 +1,26 @@
+{
+ "ok": true,
+ "problems": [],
+ "details": [
+  {
+   "claim": "Salar de Uyuni covers 10,582 square kilometres.",
+   "quote_found": true
+  },
+  {
+   "claim": "The Salar de Uyuni is a key breeding ground for flamingos.",
+   "quote_found": true
+  },
+  {
+   "claim": "The Salar de Uyuni is crucial for satellite calibration.",
+   "quote_found": true
+  },
+  {
+   "number": "129",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "extra_statement": "During the wet season, the flat transforms into a 129 km-wide mirror, perfect for photography.",
+   "verdict": "SUPPORTED"
+  }
+ ]
+}
