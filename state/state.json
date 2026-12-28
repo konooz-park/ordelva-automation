@@ -18,7 +18,7 @@
       "title": "The Lost Land That Once Connected Britain to Europe",
       "format": "short",
       "status": "uploaded-private-test",
-      "updated": "2026-12-21 16:18",
+      "updated": "2026-12-28 17:19",
       "file": "/home/runner/work/ordelva-automation/ordelva-automation/output/doggerland-short.mp4",
       "seconds": 59.47,
       "qa_passed": true,
@@ -40,13 +40,13 @@
         "ok": true,
         "url": "https://www.youtube.com/watch?v=8b7HzWSom-I"
       },
-      "views": 3970,
+      "views": 3984,
       "likes": 100,
       "comments": 5,
-      "avg_view_pct": 85.73,
-      "avg_view_s": 51,
-      "minutes_watched": 1581,
-      "subs_gained": 14
+      "avg_view_pct": 38.92,
+      "avg_view_s": 23,
+      "minutes_watched": 3,
+      "subs_gained": 0
     },
     "20261122-chicxulub-crater": {
       "id": "20261122-chicxulub-crater",
@@ -1543,9 +1543,9 @@
     "title": "ORDELVA",
     "handle": "@ordelva",
     "uploads": "UUAK-bKBqIq0Yy9L4ctKBkSw",
-    "viewCount": "39903",
+    "viewCount": "40308",
     "subscriberCount": "72",
     "hiddenSubscriberCount": false,
-    "videoCount": "110"
+    "videoCount": "116"
   }
 }
