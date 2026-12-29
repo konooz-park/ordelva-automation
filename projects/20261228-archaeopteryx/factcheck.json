@@ -1,0 +1,28 @@
+{
+ "ok": false,
+ "problems": [
+  "claim None: The first Archaeopteryx feather was discovered in 1861. (The quote indirectly supports the claim by mentioning that the initial specimen )"
+ ],
+ "details": [
+  {
+   "claim": "Archaeopteryx lived in the Late Jurassic around 150 million years ago.",
+   "quote_found": true
+  },
+  {
+   "claim": "The first Archaeopteryx feather was discovered in 1861.",
+   "quote_found": true
+  },
+  {
+   "claim": "Archaeopteryx is a key piece of evidence for the transition from dinosaurs to birds.",
+   "quote_found": true
+  },
+  {
+   "number": "1861",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "extra_statement": "Archaeopteryx lived in a tropical archipelago, close to the equator, in what is now southern Germany.",
+   "verdict": "SUPPORTED"
+  }
+ ]
+}

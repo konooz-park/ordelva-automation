@@ -1,0 +1,34 @@
+{
+ "ok": true,
+ "problems": [],
+ "details": [
+  {
+   "claim": "Salar de Uyuni is the largest salt flat in the world, with an area of approximately 10,582 square kilometres (4,086 mi2).",
+   "quote_found": true
+  },
+  {
+   "claim": "It is now covered by an 8-meter-thick layer of salt, which is extremely flat. The average elevation varies by less than one meter over the entire area of the Salar.",
+   "quote_found": true
+  },
+  {
+   "claim": "The Salar de Uyuni is widely regarded as one of the most effective natural calibration sites for Earth-observing satellites.",
+   "quote_found": true
+  },
+  {
+   "number": "3656",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "129",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "10",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "extra_statement": "Home to flamingos and a unique train cemetery, it’s a natural wonder and a filming location for movies.",
+   "verdict": "SUPPORTED"
+  }
+ ]
+}

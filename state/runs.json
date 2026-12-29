@@ -967,5 +967,30 @@
   "kind": "auto",
   "result": "error",
   "error": "dictionary update sequence element #0 has length 1; 2 is required"
+ },
+ {
+  "date": "2026-12-28",
+  "topic": "Salar de Uyuni",
+  "format": "short",
+  "kind": "auto",
+  "result": "error",
+  "error": "'>' not supported between instances of 'str' and 'NoneType'"
+ },
+ {
+  "date": "2026-12-28",
+  "topic": "Beringia",
+  "format": "short",
+  "kind": "auto",
+  "result": "error",
+  "error": "dictionary update sequence element #0 has length 1; 2 is required"
+ },
+ {
+  "date": "2026-12-28",
+  "topic": "Archaeopteryx",
+  "format": "short",
+  "kind": "auto",
+  "id": "20261228-archaeopteryx",
+  "decision": "hold",
+  "result": "hold"
  }
 ]

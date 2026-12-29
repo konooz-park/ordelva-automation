@@ -1,0 +1,208 @@
+{
+ "id": "20261228-salar-de-uyuni",
+ "format": "short",
+ "title": "Salar de Uyuni",
+ "pillar": "geography",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "wonder",
+  "seed": 175
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "The largest salt flat in the world, Salar de Uyuni covers 10,582 square kilometres (4,086 mi2).",
+   "say": "The largest salt flat in the world, Salar de Uyuni covers 10,582 square kilometres (4,086 mi2).",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261228-salar-de-uyuni/media/cbd23f4c250d.jpg",
+    "credit": "CC BY-SA 3.0"
+   },
+   "sfx": []
+  },
+  {
+   "text": "Its average elevation is 3,656 metres, near the crest of the Andes, with an 8-meter-thick layer of salt.",
+   "say": "Its average elevation is 3,656 metres, near the crest of the Andes, with an 8-meter-thick layer of salt.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261228-salar-de-uyuni/media/eb1228f53588.jpg",
+    "credit": "Diego Delso / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "After rain, it transforms into the world's largest mirror, 129 km across, ideal for satellite calibration.",
+   "say": "After rain, it transforms into the world's largest mirror, 129 km across, ideal for satellite calibration.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261228-salar-de-uyuni/media/d8492426bdda.jpg",
+    "credit": "Earth Science and Remote Sensing Unit, N / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Home to flamingos and a unique train cemetery, it’s a natural wonder and a filming location for movies.",
+   "say": "Home to flamingos and a unique train cemetery, it’s a natural wonder and a filming location for movies.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261228-salar-de-uyuni/media/aa1b16ad40f9.jpg",
+    "credit": "Iain and Sarah / CC BY 2.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Salar de Uyuni is also a critical lithium source for global batteries, estimated to contain 10 billion tonnes of salt.",
+   "say": "Salar de Uyuni is also a critical lithium source for global batteries, estimated to contain 10 billion tonnes of salt.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261228-salar-de-uyuni/media/0a329c98f7be.jpg",
+    "credit": "Pierre Markuse / CC BY 2.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "A gateway to Bolivia's Altiplano, it’s a must-see for tourists and scientists alike, with a rich geological history.",
+   "say": "A gateway to Bolivia's Altiplano, it’s a must-see for tourists and scientists alike, with a rich geological history.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261228-salar-de-uyuni/media/61cb025305ee.jpg",
+    "credit": "Vaido Otsar / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Follow ORDELVA for more.",
+   "say": "Follow ORDELVA for more.",
+   "scene": {
+    "type": "title",
+    "title": "MORE HISTORY",
+    "subtitle": "MORE MYSTERIES",
+    "bg": {
+     "type": "image",
+     "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261228-salar-de-uyuni/media/61cb025305ee.jpg",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salar de Uyuni is the largest salt flat in the world, with an area of approximately 10,582 square kilometres (4,086 mi2).",
+   "quote": "The Salar de Uyuni is the largest salt flat in the world, with an area of approximately 10,582 square kilometres (4,086 mi2).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Salar_de_Uyuni"
+   ]
+  },
+  {
+   "claim": "It is now covered by an 8-meter-thick layer of salt, which is extremely flat. The average elevation varies by less than one meter over the entire area of the Salar.",
+   "quote": "It is now covered by an 8-meter-thick layer of salt, which is extremely flat. The average elevation varies by less than one meter over the entire area of the Salar.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Salar_de_Uyuni"
+   ]
+  },
+  {
+   "claim": "The Salar de Uyuni is widely regarded as one of the most effective natural calibration sites for Earth-observing satellites.",
+   "quote": "As the largest salt flat on Earth, the Salar de Uyuni is widely regarded as one of the most effective natural calibration sites for Earth-observing satellites.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Salar_de_Uyuni"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "FishIslandSalarUyuni.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:FishIslandSalarUyuni.jpg",
+   "author": "unknown",
+   "licence": "CC BY-SA 3.0"
+  },
+  {
+   "what": "Reflections in the Uyuni salt flat during sunrise, Daniel Campos Province, Potosí Department, southwesten Bolivia, not f",
+   "source": "https://commons.wikimedia.org/wiki/File:Gringo_Trail_banner_Salar_de_Uyuni.JPG",
+   "author": "Diego Delso",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "what": "View of Bolivia taken during ISS Expedition 59.",
+   "source": "https://commons.wikimedia.org/wiki/File:ISS059-E-517_-_View_of_Bolivia.jpg",
+   "author": "Earth Science and Remote Sensing Unit, NASA Johnson Space Center",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Parina Chica o Flamenco de James (Phoenicoparrus jamesi)- James's Flamingo Phoenicopterus jamesi, southwestern BoliviaJa",
+   "source": "https://commons.wikimedia.org/wiki/File:James_Flamingo.jpg",
+   "author": "Iain and Sarah",
+   "licence": "CC BY 2.0"
+  },
+  {
+   "what": "Contains modified Copernicus Sentinel data [2023], processed by Pierre Markuse\nLithium brine extraction in the Salar de ",
+   "source": "https://commons.wikimedia.org/wiki/File:Lithium_brine_extraction_in_the_Salar_de_Uyuni_salt_flat,_Potos%C3%AD,_Bolivia_-_3_January_2023_(52616752619).jpg",
+   "author": "Pierre Markuse",
+   "licence": "CC BY 2.0"
+  },
+  {
+   "what": "Luna Salada Hotel in Bolivia",
+   "source": "https://commons.wikimedia.org/wiki/File:Luna_Salada_Hotel_2017_01.jpg",
+   "author": "Vaido Otsar",
+   "licence": "CC BY-SA 4.0"
+  }
+ ],
+ "youtube": {
+  "title": "Salar de Uyuni: Bolivia's Salt Flat #shorts",
+  "description": "Discover the largest salt flat in the world, Salar de Uyuni. From its use in satellite calibration to its unique geology and lithium resources, learn about this incredible natural wonder. Sources: https://en.wikipedia.org/wiki/Salar_de_Uyuni\n\nImage credits (Wikimedia Commons):\n- unknown – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:FishIslandSalarUyuni.jpg\n- Diego Delso – CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Gringo_Trail_banner_Salar_de_Uyuni.JPG\n- Earth Science and Remote Sensing Unit, NASA Johnson Space Ce – Public domain – https://commons.wikimedia.org/wiki/File:ISS059-E-517_-_View_of_Bolivia.jpg\n- Iain and Sarah – CC BY 2.0 – https://commons.wikimedia.org/wiki/File:James_Flamingo.jpg\n- Pierre Markuse – CC BY 2.0 – https://commons.wikimedia.org/wiki/File:Lithium_brine_extraction_in_the_Salar_de_Uyuni_salt_flat,_Potos%C3%AD,_Bolivia_-_3_January_2023_(52616752619).jpg\n- Vaido Otsar – CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Luna_Salada_Hotel_2017_01.jpg\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Salar de Uyuni",
+   "Bolivia",
+   "Salt Flat",
+   "Geology",
+   "Lithium",
+   "Satellite Calibration",
+   "Flamingos",
+   "Train Cemetery"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "SALT FLAT WONDERS",
+   "BOLIVIA'S SALT PLA"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Salar_de_Uyuni"
+}

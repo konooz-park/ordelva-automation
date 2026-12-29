@@ -1,0 +1,215 @@
+{
+ "id": "20261228-archaeopteryx",
+ "format": "short",
+ "title": "Archaeopteryx",
+ "pillar": "science",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "mystery",
+  "seed": 717
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "In the Late Jurassic, 150 million years ago, a creature bridged the gap between dinosaurs and birds.",
+   "say": "in the late jurassic 150 million years ago",
+   "scene": {
+    "type": "landscape",
+    "mood": "dawn",
+    "label": "",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": []
+  },
+  {
+   "text": "Discovered in 1861, the first Archaeopteryx feather challenged Darwin's theories.",
+   "say": "discovered in 1861 the first archaeopteryx feather challenged darwin's theories",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261228-archaeopteryx/media/9d0b995b11b5.jpg",
+    "credit": "TotalDino / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Thirteen more specimens have since been found, each revealing more about this ancient bird.",
+   "say": "thirteen more specimens have since been found each revealing more about this ancient bird",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261228-archaeopteryx/media/8f8800c7f2da.jpg",
+    "credit": "H. Raab (User:Vesta) / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Feathers and bones tell the story of a creature that could fly but retained dinosaur features.",
+   "say": "feathers and bones tell the story of a creature that could fly but retained dinosaur features",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261228-archaeopteryx/media/585b7238698b.jpg",
+    "credit": "Anonymous Dinonerd / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Archaeopteryx lived in a tropical archipelago, close to the equator, in what is now southern Germany.",
+   "say": "archaeopteryx lived in a tropical archipelago close to the equator in what is now southern germany",
+   "scene": {
+    "type": "title",
+    "title": "ARCHAEOPTERYX",
+    "bg": {
+     "type": "image",
+     "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261228-archaeopteryx/media/585b7238698b.jpg",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Its discovery in 1861 coincided with Darwin's publication of 'On the Origin of Species'.",
+   "say": "discovery in 1861 coincided with darwin's publication of on the origin of species",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261228-archaeopteryx/media/2981ebf9a7c0.jpg",
+    "credit": "H. Raab (User:Vesta) / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Archaeopteryx is a key piece of evidence for the transition from dinosaurs to birds.",
+   "say": "archaeopteryx is a key piece of evidence for the transition from dinosaurs to birds",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261228-archaeopteryx/media/c727752fb068.jpg",
+    "credit": "H. Raab (User:Vesta) / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Follow ORDELVA for more on the mysteries of the past.",
+   "say": "follow ordelva for more on the mysteries of the past",
+   "scene": {
+    "type": "landscape",
+    "mood": "dusk",
+    "label": "",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Archaeopteryx lived in the Late Jurassic around 150 million years ago.",
+   "quote": "Archaeopteryx lived in the Late Jurassic around 150 million years ago, in what is now southern Germany, during a time when Europe was an archipelago of islands in a shallow warm tropical sea, much closer to the equator than it is now.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Archaeopteryx"
+   ]
+  },
+  {
+   "claim": "The first Archaeopteryx feather was discovered in 1861.",
+   "quote": "Over the years, fourteen body fossil specimens of Archaeopteryx have been found. All of the fossils come from the limestone deposits, quarried for centuries, near Solnhofen, Germany. The initial specimen was the first dinosaur to be discovered with feathers.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Archaeopteryx"
+   ]
+  },
+  {
+   "claim": "Archaeopteryx is a key piece of evidence for the transition from dinosaurs to birds.",
+   "quote": "These features make Archaeopteryx a clear candidate for a transitional fossil between non-avian dinosaurs and avian dinosaurs (birds). Thus, Archaeopteryx plays an important role, not only in the study of the origin of birds, but in the study of dinosaurs.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Archaeopteryx"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "Archaeopteryx lithographica, fragmentary fossil. As these fossil bones represent one wing of Archaeopteryx, this specime",
+   "source": "https://commons.wikimedia.org/wiki/File:Archaeopteryx_(Chicken_Wing).jpg",
+   "author": "H. Raab (User:Vesta)",
+   "licence": "CC BY-SA 3.0"
+  },
+  {
+   "what": "Fossil specimen of a partial skeleton of Archaeopteryx (catalogue no. SNSB BSPG VN-2010/1). This specimen is called “the",
+   "source": "https://commons.wikimedia.org/wiki/File:Archaeopteryx_(Daiting_Specimen).jpg",
+   "author": "H. Raab (User:Vesta)",
+   "licence": "CC BY-SA 3.0"
+  },
+  {
+   "what": "Between the late 19th century and the early 21st century, Archaeopteryx was generally accepted by paleontologists as the",
+   "source": "https://commons.wikimedia.org/wiki/File:Archaeopteryx_TD.png",
+   "author": "TotalDino",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "what": "Life reconstruction of the Thermopolis specimen of Archaeopteryx based on Scott Hartman's skeletal [1]",
+   "source": "https://commons.wikimedia.org/wiki/File:Archaeopteryx_Thermopolis_specimen_life_reconstruction.jpg",
+   "author": "Anonymous Dinonerd",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "what": "Archaeopteryx lithographica, cast of the lost Maxberg specimen, as displayed on the Munich Mineral Show 2009",
+   "source": "https://commons.wikimedia.org/wiki/File:Archaeopteryx_lithographica_(Cast_of_Maxberg_Specimen).jpg",
+   "author": "H. Raab (User:Vesta)",
+   "licence": "CC BY-SA 3.0"
+  }
+ ],
+ "youtube": {
+  "title": "Archaeopteryx: The First Bird? #shorts",
+  "description": "Archaeopteryx - the first bird? Follow ORDELVA for more on the mysteries of the past. #shorts\n\nSources:\n- https://en.wikipedia.org/wiki/Archaeopteryx\n\nImage credits (Wikimedia Commons):\n- H. Raab (User:Vesta) – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:Archaeopteryx_(Chicken_Wing).jpg\n- H. Raab (User:Vesta) – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:Archaeopteryx_(Daiting_Specimen).jpg\n- TotalDino – CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Archaeopteryx_TD.png\n- Anonymous Dinonerd – CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Archaeopteryx_Thermopolis_specimen_life_reconstruction.jpg\n- H. Raab (User:Vesta) – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:Archaeopteryx_lithographica_(Cast_of_Maxberg_Specimen).jpg\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Archaeopteryx",
+   "Dinosaur",
+   "Bird",
+   "Evolution",
+   "Fossil",
+   "History",
+   "Science",
+   "Mystery"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "ANCIENT BIRD BRIDG",
+   "DISCOVERED 150 MIL"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Archaeopteryx"
+}
