@@ -992,5 +992,31 @@
   "id": "20261228-archaeopteryx",
   "decision": "hold",
   "result": "hold"
+ },
+ {
+  "date": "2026-12-29",
+  "topic": "Hanging Gardens of Babylon",
+  "format": "short",
+  "kind": "auto",
+  "id": "20261229-hanging-gardens-of-babylon",
+  "decision": "hold",
+  "result": "hold"
+ },
+ {
+  "date": "2026-12-29",
+  "topic": "Salar de Uyuni",
+  "format": "short",
+  "kind": "auto",
+  "result": "error",
+  "error": "dictionary update sequence element #0 has length 1; 2 is required"
+ },
+ {
+  "date": "2026-12-29",
+  "topic": "Beringia",
+  "format": "short",
+  "kind": "auto",
+  "id": "20261229-beringia",
+  "decision": "hold",
+  "result": "hold"
  }
 ]

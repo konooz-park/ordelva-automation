@@ -1243,6 +1243,39 @@
       "qa_failures": [
         "claim None: The first Archaeopteryx feather was discovered in 1861. (The quote indirectly supports the claim by mentioning that the initial specimen )"
       ]
+    },
+    "20261229-hanging-gardens-of-babylon": {
+      "id": "20261229-hanging-gardens-of-babylon",
+      "created": "2026-12-29 20:49",
+      "title": "Hanging Gardens of Babylon",
+      "format": "short",
+      "status": "held",
+      "pillar": "history",
+      "updated": "2026-12-29 21:22",
+      "qa_failures": [
+        "narration has 83 words; required 95-160"
+      ]
+    },
+    "20261229-salar-de-uyuni": {
+      "id": "20261229-salar-de-uyuni",
+      "created": "2026-12-29 21:22",
+      "title": "Salar de Uyuni",
+      "format": "short",
+      "status": "researching",
+      "pillar": "geography",
+      "updated": "2026-12-29 21:22"
+    },
+    "20261229-beringia": {
+      "id": "20261229-beringia",
+      "created": "2026-12-29 21:38",
+      "title": "Beringia",
+      "format": "short",
+      "status": "held",
+      "pillar": "geography",
+      "updated": "2026-12-29 22:14",
+      "qa_failures": [
+        "narration has 87 words; required 95-160"
+      ]
     }
   },
   "errors": [
@@ -1580,6 +1613,11 @@
       "video": "Beringia",
       "msg": "Traceback (most recent call last):\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/pipeline.py\", line 251, in daily\n    pid, decision = produce(topic, fmt)\n                    ^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/pipeline.py\", line 150, in produce\n    spec = build_spec(pid, topic, art, media, script, fmt)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/pipeline.py\", line 43, in build_spec\n    sc = dict(b.get(\"scene\") or {})\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: dictionary update sequence element #0 has length 1; 2 is required\n",
       "at": "2026-12-28 23:49"
+    },
+    {
+      "video": "Salar de Uyuni",
+      "msg": "Traceback (most recent call last):\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/pipeline.py\", line 251, in daily\n    pid, decision = produce(topic, fmt)\n                    ^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/pipeline.py\", line 150, in produce\n    spec = build_spec(pid, topic, art, media, script, fmt)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/ordelva-automation/ordelva-automation/ordelva/pipeline.py\", line 43, in build_spec\n    sc = dict(b.get(\"scene\") or {})\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: dictionary update sequence element #0 has length 1; 2 is required\n",
+      "at": "2026-12-29 21:38"
     }
   ],
   "channel": {
