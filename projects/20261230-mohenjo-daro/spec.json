@@ -1,0 +1,199 @@
+{
+ "id": "20261230-mohenjo-daro",
+ "format": "short",
+ "title": "Mohenjo-daro",
+ "pillar": "history",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "mystery",
+  "seed": 859
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "Mohenjo-daro, one of the world's earliest major cities, thrived on the Indus River, built around 2500 BCE.",
+   "say": "Mohenjo-daro, one of the world's earliest major cities, thrived on the Indus River, built around 2500 BCE.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261230-mohenjo-daro/media/0b7e2c12c317.jpg",
+    "credit": "Junhi Han / CC BY-SA 3.0 igo"
+   },
+   "sfx": []
+  },
+  {
+   "text": "This planned metropolis featured sophisticated public baths, granaries, and wells, with an estimated population of 40,000.",
+   "say": "This planned metropolis featured sophisticated public baths, granaries, and wells, with an estimated population of 40,000.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261230-mohenjo-daro/media/4c5ee43b8da0.jpg",
+    "credit": "Saqib Qayyum / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Rediscovered in the 1920s, significant excavation began in 1924, led by John Marshall, revealing the Great Bath, a 2.4m deep pool likely used for ritual purification.",
+   "say": "Rediscovered in the 1920s, significant excavation began in 1924, led by John Marshall, revealing the Great Bath, a 2.4m deep pool likely used for ritual purification.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261230-mohenjo-daro/media/ea9a1d35bf05.jpg",
+    "credit": "Unknown authorUnknown author / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The Great Bath measures 12 metres long, 7 metres wide, and 2.4 metres deep, suggesting it was used for religious purification.",
+   "say": "The Great Bath measures 12 metres long, 7 metres wide, and 2.4 metres deep, suggesting it was used for religious purification.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261230-mohenjo-daro/media/4c5ee43b8da0.jpg",
+    "credit": "Saqib Qayyum / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "With a planned layout, Mohenjo-daro had sophisticated water supply and drainage systems, including over 700 wells.",
+   "say": "With a planned layout, Mohenjo-daro had sophisticated water supply and drainage systems, including over 700 wells.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261230-mohenjo-daro/media/52d5617d2fe7.jpg",
+    "credit": "Saqib Qayyum / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The city was abandoned around 1700 BCE, its decline remains a mystery, but flooding and overuse may have contributed to its fall.",
+   "say": "The city was abandoned around 1700 BCE, its decline remains a mystery, but flooding and overuse may have contributed to its fall.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261230-mohenjo-daro/media/4ebf6cfacdd9.jpg",
+    "credit": "US Federal Central Intelligence Agency ( / Public domain"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Follow ORDELVA for more.",
+   "say": "Follow ORDELVA for more.",
+   "scene": {
+    "type": "landscape",
+    "mood": "dawn",
+    "label": "",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Mohenjo-daro was built around 2500 BCE and was one of the largest cities of the ancient Indus Valley Civilisation.",
+   "quote": "Mohenjo-daro was built around 2500 BCE.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mohenjo-daro"
+   ]
+  },
+  {
+   "claim": "The Great Bath, a 2.4m deep pool, was likely used for ritual purification.",
+   "quote": "The pool measures 12 metres (39 ft) long, 7 metres (23 ft) wide and 2.4 metres (7.9 ft) deep. It may have been used for religious purification.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mohenjo-daro"
+   ]
+  },
+  {
+   "claim": "Significant excavation began in 1924, led by John Marshall.",
+   "quote": "Significant excavation has since been conducted at the site of the city, which was designated a UNESCO World Heritage Site in 1980, the first site in South Asia to be so designated.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mohenjo-daro"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "Archaeological Ruins at Moenjodaro (Pakistan)",
+   "source": "https://commons.wikimedia.org/wiki/File:Archaeological_Ruins_at_Moenjodaro-108221.jpg",
+   "author": "Junhi Han",
+   "licence": "CC BY-SA 3.0 igo"
+  },
+  {
+   "what": "The Great Bath. A 2.4m deep, 12m long, and 7m wide pool known as \"The Great Bath\" is located at the centre of the Citade",
+   "source": "https://commons.wikimedia.org/wiki/File:Great_bath_view_Mohenjodaro.JPG",
+   "author": "Saqib Qayyum",
+   "licence": "CC BY-SA 3.0"
+  },
+  {
+   "what": "The major sites of the Indus Valley Civilization fl 2600–1900 BCE in Pakistan, India and Afghanistan",
+   "source": "https://commons.wikimedia.org/wiki/File:IVC-major-sites-2.jpg",
+   "author": "US Federal Central Intelligence Agency (CIA)",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Mohenja-daro excavations in 1924",
+   "source": "https://commons.wikimedia.org/wiki/File:Mohenja-daro_excavations_1924.jpg",
+   "author": "Unknown authorUnknown author",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Excavated ruins of Mohenjo-daro, with the Great Bath in the foreground and the granary mound in the background",
+   "source": "https://commons.wikimedia.org/wiki/File:Mohenjo-daro.jpg",
+   "author": "Saqib Qayyum",
+   "licence": "CC BY-SA 3.0"
+  }
+ ],
+ "youtube": {
+  "title": "Mohenjo-daro: Ancient City of the Indus Valley #shorts",
+  "description": "Explore the mysterious ancient city of Mohenjo-daro, one of the world's earliest major cities. Built around 2500 BCE, it was a planned metropolis with sophisticated public baths, granaries, and wells. Rediscovered in the 1920s, significant excavation began in 1924, led by John Marshall. Follow ORDELVA for more.\n\nSources:\n- https://en.wikipedia.org/wiki/Mohenjo-daro\n\nImage credits (Wikimedia Commons):\n- Junhi Han – CC BY-SA 3.0 igo – https://commons.wikimedia.org/wiki/File:Archaeological_Ruins_at_Moenjodaro-108221.jpg\n- Saqib Qayyum – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:Great_bath_view_Mohenjodaro.JPG\n- US Federal Central Intelligence Agency (CIA) – Public domain – https://commons.wikimedia.org/wiki/File:IVC-major-sites-2.jpg\n- Unknown authorUnknown author – Public domain – https://commons.wikimedia.org/wiki/File:Mohenja-daro_excavations_1924.jpg\n- Saqib Qayyum – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:Mohenjo-daro.jpg\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Mohenjo-daro",
+   "Indus Valley Civilization",
+   "Ancient Cities",
+   "Archaeology",
+   "History",
+   "Pakistan",
+   "World Heritage Site",
+   "Public Baths",
+   "Granaries"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "MOHENJO-DARO: ANCI",
+   "INDUS VALLEY CIVIL"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Mohenjo-daro"
+}

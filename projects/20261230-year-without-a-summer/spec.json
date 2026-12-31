@@ -1,0 +1,218 @@
+{
+ "id": "20261230-year-without-a-summer",
+ "format": "short",
+ "title": "Year Without a Summer",
+ "pillar": "science",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "mystery",
+  "seed": 841
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "In 1816, the world experienced a 'Year Without a Summer' due to volcanic eruptions.",
+   "say": "in the year eighteen sixteen the world experienced a year without a summer due to volcanic eruptions",
+   "scene": {
+    "type": "title",
+    "title": "YEAR WITHOUT A SUMMER",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": []
+  },
+  {
+   "text": "Mount Tambora in Indonesia erupted, blocking sunlight and cooling the planet.",
+   "say": "mount tambora in the dutch east indies erupted blocking sunlight and cooling the planet",
+   "scene": {
+    "type": "title",
+    "title": "YEAR WITHOUT A SUMMER",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Europe, still recovering from the Napoleonic Wars, faced severe crop failures and food shortages.",
+   "say": "europe still recovering from the napoleonic wars faced severe crop failures and food shortages",
+   "scene": {
+    "type": "title",
+    "title": "YEAR WITHOUT A SUMMER",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "In the United States, a 'dry fog' dimmed the sunlight, causing unusual cold and frost.",
+   "say": "in the united states a dry fog dimmed the sunlight causing unusual cold and frost",
+   "scene": {
+    "type": "title",
+    "title": "YEAR WITHOUT A SUMMER",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Crops failed in New England, leading to food shortages and economic distress.",
+   "say": "crops failed in new england leading to food shortages and economic distress",
+   "scene": {
+    "type": "title",
+    "title": "YEAR WITHOUT A SUMMER",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The year 1816 is known as the last great subsistence crisis in the Western world.",
+   "say": "the year eighteen sixteen is known as the last great subsistence crisis in the western world",
+   "scene": {
+    "type": "title",
+    "title": "YEAR WITHOUT A SUMMER",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Historians still debate the exact impact of solar activity on global climate.",
+   "say": "historians still debate the exact impact of solar activity on global climate",
+   "scene": {
+    "type": "title",
+    "title": "YEAR WITHOUT A SUMMER",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Follow ORDELVA for more on historical mysteries and natural disasters.",
+   "say": "follow ordelva for more on historical mysteries and natural disasters",
+   "scene": {
+    "type": "title",
+    "title": "YEAR WITHOUT A SUMMER",
+    "subtitle": "",
+    "bg": {
+     "type": "landscape",
+     "mood": "dusk",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "1816 is known as the Year Without a Summer.",
+   "quote": "The year 1816 is known as the Year Without a Summer because of severe climate abnormalities that caused average global temperatures to decrease by 0.4–0.7 °C (0.7–1 °F).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Year_Without_a_Summer"
+   ]
+  },
+  {
+   "claim": "The eruption of Mount Tambora in 1815 was the largest in at least 1,300 years.",
+   "quote": "The eruption had a volcanic explosivity index (VEI) ranking of 7, and ejected at least 37 km3 (8.9 cu mi) of dense-rock equivalent material into the atmosphere. It remains the most recent confirmed VEI-7 eruption to date.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Year_Without_a_Summer"
+   ]
+  },
+  {
+   "claim": "The volcanic ash and gases released into the atmosphere blocked sunlight, leading to global cooling.",
+   "quote": "The volcanic ash and gases released into the atmosphere blocked sunlight, leading to global cooling.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Year_Without_a_Summer"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  }
+ ],
+ "youtube": {
+  "title": "1816: Year Without a Summer #shorts",
+  "description": "Explore the climatic anomalies of 1816, a year so cold it became known as the 'Year Without a Summer'. Discover the impact of volcanic eruptions on global temperatures and the socio-economic challenges faced in Europe and North America. Sources: https://en.wikipedia.org/wiki/Year_Without_a_Summer\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Year Without a Summer",
+   "volcanic winter",
+   "1816",
+   "climate change",
+   "historical disasters",
+   "famine",
+   "weather anomalies"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "1816: YEAR WITHOUT",
+   "VOLCANIC ERUPTION "
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Year_Without_a_Summer"
+}

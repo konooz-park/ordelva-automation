@@ -1,0 +1,26 @@
+{
+ "ok": true,
+ "problems": [],
+ "details": [
+  {
+   "claim": "The ship burial has prompted comparisons with the world of the Old English poem Beowulf.",
+   "quote_found": true
+  },
+  {
+   "claim": "Sutton Hoo is the site of two Anglo-Saxon cemeteries dating from the 6th to 7th centuries.",
+   "quote_found": true
+  },
+  {
+   "claim": "Rædwald, the first king of the East Angles, is the most likely person to have been buried in the ship.",
+   "quote_found": true
+  },
+  {
+   "number": "1938",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "extra_statement": "The visitor centre displays replicas and original artefacts, including a suite of dress fittings in gold and gems, a ceremonial helmet, a shield, a sword, a lyre, and silver plate from the Eastern Roman Empire.",
+   "verdict": "SUPPORTED"
+  }
+ ]
+}

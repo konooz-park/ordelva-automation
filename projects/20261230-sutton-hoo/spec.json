@@ -1,0 +1,204 @@
+{
+ "id": "20261230-sutton-hoo",
+ "format": "short",
+ "title": "Sutton Hoo",
+ "pillar": "history",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "mystery",
+  "seed": 365
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "In 1938, a ship burial was discovered at Sutton Hoo, Suffolk, England.",
+   "say": "in nineteen thirty-eight, a ship burial was discovered at sutton hoo, suffolk, england",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261230-sutton-hoo/media/ff2ac75aa2ba.jpg",
+    "credit": "Gary Todd from Xinzheng, China / CC0"
+   },
+   "sfx": []
+  },
+  {
+   "text": "The ship contained gold, gems, and a ceremonial helmet.",
+   "say": "the ship contained gold, gems, and a ceremonial helmet",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261230-sutton-hoo/media/73ea1ea317c7.jpg",
+    "credit": "Nilfanion / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Archaeologists believe it belonged to Rædwald, first king of the East Angles.",
+   "say": "archaeologists believe it belonged to rædwald, first king of the east angles",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261230-sutton-hoo/media/72d7a05bce75.jpg",
+    "credit": "Geni / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Sutton Hoo offers a window into Anglo-Saxon culture, lacking historical records.",
+   "say": "sutton hoo offers a window into anglo-saxon culture, lacking historical records",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261230-sutton-hoo/media/4c094253e40e.jpg",
+    "credit": "Michael Garlick / CC BY-SA 2.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Later excavations revealed more mounds and artifacts, including grave goods from the 6th to 7th centuries.",
+   "say": "later excavations revealed more mounds and artifacts, including grave goods from the 6th to 7th centuries",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261230-sutton-hoo/media/7ede80251dd0.jpg",
+    "credit": "Sutton_Hoo_Burial_Mound.jpg: Geoff Dalli / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The visitor centre displays replicas and original artefacts, including a suite of dress fittings in gold and gems, a ceremonial helmet, a shield, a sword, a lyre, and silver plate from the Eastern Roman Empire.",
+   "say": "today, the visitor centre displays replicas and original artefacts, including a suite of dress fittings in gold and gems, a ceremonial helmet, a shield, a sword, a lyre, and silver plate from the eastern roman empire",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20261230-sutton-hoo/media/e491cd5d9615.jpg",
+    "credit": "Jononmac46 / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Follow ORDELVA for more.",
+   "say": "follow ordelva for more",
+   "scene": {
+    "type": "landscape",
+    "mood": "dawn",
+    "label": "sunset at sutton hoo",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The ship burial has prompted comparisons with the world of the Old English poem Beowulf.",
+   "quote": "The ship burial has prompted comparisons with the world of the Old English poem Beowulf, which is in part set in Götaland in southern Sweden, a place that has archaeological parallels with some of the Sutton Hoo artefacts.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sutton_Hoo"
+   ]
+  },
+  {
+   "claim": "Sutton Hoo is the site of two Anglo-Saxon cemeteries dating from the 6th to 7th centuries.",
+   "quote": "Sutton Hoo is the site of two Anglo-Saxon cemeteries dating from the 6th to 7th centuries near Woodbridge, Suffolk, England.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sutton_Hoo"
+   ]
+  },
+  {
+   "claim": "Rædwald, the first king of the East Angles, is the most likely person to have been buried in the ship.",
+   "quote": "Scholars believe that Rædwald, the first king of the East Angles who was an actual historical figure, is the most likely person to have been buried in the ship.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sutton_Hoo"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "Sutton Hoo Exhibit, British Museum, London, England, UK. Complete indexed photo collection at WorldHistoryPics.com.",
+   "source": "https://commons.wikimedia.org/wiki/File:Anglo-Saxon_Sword_Belt_End_Ornament_from_Sutton_Hoo_Burial,_625-630_AD.jpg",
+   "author": "Gary Todd from Xinzheng, China",
+   "licence": "CC0"
+  },
+  {
+   "what": "Relief map of England, UK.\nEquirectangular map projection on WGS 84 datum, with N/S stretched 170%\nGeographic limits:\n\nW",
+   "source": "https://commons.wikimedia.org/wiki/File:England_relief_location_map.jpg",
+   "author": "Nilfanion",
+   "licence": "CC BY-SA 3.0"
+  },
+  {
+   "what": "Sutton hoo Great_gold_buckle 1939,1010.1",
+   "source": "https://commons.wikimedia.org/wiki/File:Great_gold_buckle_sutton_hoo.JPG",
+   "author": "Geni",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "what": "Sutton Hoo, The High Hall Exhibition: Byzantine bucket (detail)",
+   "source": "https://commons.wikimedia.org/wiki/File:Sutton_Hoo,_The_High_Hall_Exhibition,_Byzantine_bucket_(detail)_-_geograph.org.uk_-_6945887.jpg",
+   "author": "Michael Garlick",
+   "licence": "CC BY-SA 2.0"
+  },
+  {
+   "what": "Items from the Sutton Hoo Ship burial in the British Museum",
+   "source": "https://commons.wikimedia.org/wiki/File:Sutton_Hoo_(4)_(cropped).JPG",
+   "author": "Jononmac46",
+   "licence": "CC BY-SA 3.0"
+  },
+  {
+   "what": "Burial mound 2 at Sutton Hoo, Suffolk, UK. The photo was taken close to sunset on 21 June 2006 (day of the Summer Solsti",
+   "source": "https://commons.wikimedia.org/wiki/File:Sutton_Hoo_Burial_Mound_cleaned.jpg",
+   "author": "Sutton_Hoo_Burial_Mound.jpg: Geoff Dallimore\nderivative work: SilkTork (talk)",
+   "licence": "CC BY-SA 3.0"
+  }
+ ],
+ "youtube": {
+  "title": "Sutton Hoo: A Window into Anglo-Saxon England #shorts",
+  "description": "Discover the Sutton Hoo ship burial, a treasure trove of Anglo-Saxon artifacts. Explore the site that offers a glimpse into the life of Rædwald, the first king of the East Angles. Sutton Hoo: A Window into Anglo-Saxon England. https://en.wikipedia.org/wiki/Sutton_Hoo\n\nSources:\n- https://en.wikipedia.org/wiki/Sutton_Hoo\n\nImage credits (Wikimedia Commons):\n- Gary Todd from Xinzheng, China – CC0 – https://commons.wikimedia.org/wiki/File:Anglo-Saxon_Sword_Belt_End_Ornament_from_Sutton_Hoo_Burial,_625-630_AD.jpg\n- Nilfanion – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:England_relief_location_map.jpg\n- Geni – CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Great_gold_buckle_sutton_hoo.JPG\n- Michael Garlick – CC BY-SA 2.0 – https://commons.wikimedia.org/wiki/File:Sutton_Hoo,_The_High_Hall_Exhibition,_Byzantine_bucket_(detail)_-_geograph.org.uk_-_6945887.jpg\n- Jononmac46 – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:Sutton_Hoo_(4)_(cropped).JPG\n- Sutton_Hoo_Burial_Mound.jpg: Geoff Dallimore\nderivative work – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:Sutton_Hoo_Burial_Mound_cleaned.jpg\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Sutton Hoo",
+   "Anglo-Saxon",
+   "Archaeology",
+   "History",
+   "Rædwald",
+   "Beowulf",
+   "England",
+   "Burial"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "SUTTON HOO",
+   "ANGLO-SAXON TREASU"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Sutton_Hoo"
+}

@@ -1,0 +1,40 @@
+{
+ "ok": false,
+ "problems": [
+  "claim None: Significant excavation began in 1924, led by John Marshall. ()"
+ ],
+ "details": [
+  {
+   "claim": "Mohenjo-daro was built around 2500 BCE and was one of the largest cities of the ancient Indus Valley Civilisation.",
+   "quote_found": true
+  },
+  {
+   "claim": "The Great Bath, a 2.4m deep pool, was likely used for ritual purification.",
+   "quote_found": true
+  },
+  {
+   "claim": "Significant excavation began in 1924, led by John Marshall.",
+   "quote_found": true
+  },
+  {
+   "number": "1924",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "700",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "1700",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "1920",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "40000",
+   "note": "in source text but not in a cited quote"
+  }
+ ]
+}
