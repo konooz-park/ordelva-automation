@@ -1,0 +1,54 @@
+{
+ "ok": true,
+ "problems": [],
+ "details": [
+  {
+   "claim": "In 1938, a ship burial was discovered at Sutton Hoo, Suffolk, England.",
+   "quote_found": true
+  },
+  {
+   "claim": "Archaeologists found a suite of gold and gems, a ceremonial helmet, a shield, a sword, a lyre, and silver plate from the Eastern Roman Empire.",
+   "quote_found": true
+  },
+  {
+   "claim": "The burial, believed to be of King Raedwald, dates from the 7th century.",
+   "quote_found": true
+  },
+  {
+   "claim": "National scholars took over the excavation, uncovering more artifacts and burials.",
+   "quote_found": true
+  },
+  {
+   "claim": "Sutton Hoo offers a unique insight into Anglo-Saxon culture, lacking in historical records.",
+   "quote_found": true
+  },
+  {
+   "claim": "The site, now cared for by the National Trust, includes a visitor centre and reconstructed burial chamber.",
+   "quote_found": true
+  },
+  {
+   "number": "500",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "1600",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "7",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "1980",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "2000",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "1960",
+   "note": "in source text but not in a cited quote"
+  }
+ ]
+}

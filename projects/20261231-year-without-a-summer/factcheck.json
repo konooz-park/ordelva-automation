@@ -1,0 +1,40 @@
+{
+ "ok": false,
+ "problems": [
+  "quote not found in source: In Europe, 1816 was the coldest summer on record between 1766 and 2000."
+ ],
+ "details": [
+  {
+   "claim": "The year 1816 is known as the Year Without a Summer.",
+   "quote_found": true
+  },
+  {
+   "claim": "The eruption of Mount Tambora in 1815 caused a temporary drop in the Earth's average land temperature of about one degree Celsius.",
+   "quote_found": true
+  },
+  {
+   "claim": "Europe and North America faced extreme weather, leading to crop failures and major food shortages.",
+   "quote_found": false
+  },
+  {
+   "number": "2000",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "1766",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "extra_statement": "In Europe, 1816 was the coldest summer on record between 1766 and 2000, exacerbated by the ongoing recovery from the Napoleonic Wars.",
+   "verdict": "SUPPORTED"
+  },
+  {
+   "extra_statement": "In North America, a persistent 'dry fog' dimmed sunlight, causing unusual cold and frost, particularly in the eastern United States.",
+   "verdict": "SUPPORTED"
+  },
+  {
+   "extra_statement": "Famine and food riots were common, with the situation exacerbated by the ongoing recovery from the Napoleonic Wars.",
+   "verdict": "SUPPORTED"
+  }
+ ]
+}
