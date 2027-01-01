@@ -1,0 +1,211 @@
+{
+ "id": "20270101-mohenjo-daro",
+ "format": "short",
+ "title": "Mohenjo-daro",
+ "pillar": "history",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "mystery",
+  "seed": 78
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "Mohenjo-daro, one of the world's oldest cities, thrived on the Indus River in what is now Pakistan.",
+   "say": "Mohenjo-daro, one of the world's oldest cities, thrived on the Indus River in what is now Pakistan.",
+   "scene": {
+    "type": "landscape",
+    "mood": "dawn",
+    "label": "",
+    "disclaimer": "ILLUSTRATION"
+   },
+   "sfx": []
+  },
+  {
+   "text": "Built around 2500 BCE, it was home to at least 40,000 people, with sophisticated urban planning.",
+   "say": "Built around 2500 BCE, it was home to at least 40,000 people, with sophisticated urban planning.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20270101-mohenjo-daro/media/0b7e2c12c317.jpg",
+    "credit": "Junhi Han / CC BY-SA 3.0 igo"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The Great Bath, a 2.4m deep pool, was a central feature, possibly for religious rituals.",
+   "say": "The Great Bath, a 2.4m deep pool, was a central feature, possibly for religious rituals.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20270101-mohenjo-daro/media/4c5ee43b8da0.jpg",
+    "credit": "Saqib Qayyum / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Excavations from the 1920s onwards revealed the city's advanced engineering and layout.",
+   "say": "Excavations from the 1920s onwards revealed the city's advanced engineering and layout.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20270101-mohenjo-daro/media/52d5617d2fe7.jpg",
+    "credit": "Saqib Qayyum / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Rediscovered in the 1920s, Mohenjo-daro was designated a UNESCO World Heritage Site in 1980.",
+   "say": "Rediscovered in the 1920s, Mohenjo-daro was designated a UNESCO World Heritage Site in 1980.",
+   "scene": {
+    "type": "map_pin",
+    "lat": 27.32916667,
+    "lon": 68.13888889,
+    "name": "Mohenjo-daro"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Its planned layout and public baths hint at a highly organised society.",
+   "say": "Its planned layout and public baths hint at a highly organised society.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20270101-mohenjo-daro/media/4c5ee43b8da0.jpg",
+    "credit": "Saqib Qayyum / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Fortifications, including guard towers, suggest Mohenjo-daro was a major administrative center.",
+   "say": "Fortifications, including guard towers, suggest Mohenjo-daro was a major administrative center.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20270101-mohenjo-daro/media/52d5617d2fe7.jpg",
+    "credit": "Saqib Qayyum / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The Great Bath, a 2.4m deep pool, was a central feature, possibly for religious rituals.",
+   "say": "The Great Bath, a 2.4m deep pool, was a central feature, possibly for religious rituals.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20270101-mohenjo-daro/media/4c5ee43b8da0.jpg",
+    "credit": "Saqib Qayyum / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Follow ORDELVA for more on ancient civilizations.",
+   "say": "Follow ORDELVA for more on ancient civilizations.",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20270101-mohenjo-daro/media/0b7e2c12c317.jpg",
+    "credit": "Junhi Han / CC BY-SA 3.0 igo"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Mohenjo-daro was built around 2500 BCE.",
+   "quote": "Mohenjo-daro was built around 2500 BCE.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mohenjo-daro"
+   ]
+  },
+  {
+   "claim": "It was one of the largest cities of the ancient Indus Valley Civilisation.",
+   "quote": "It was one of the largest cities of the ancient Indus Valley Civilisation, also known as the Harappan Civilisation.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mohenjo-daro"
+   ]
+  },
+  {
+   "claim": "Significant excavation has since been conducted at the site.",
+   "quote": "Significant excavation has since been conducted at the site of the city, which was designated a UNESCO World Heritage Site in 1980, the first site in South Asia to be so designated.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mohenjo-daro"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "Archaeological Ruins at Moenjodaro (Pakistan)",
+   "source": "https://commons.wikimedia.org/wiki/File:Archaeological_Ruins_at_Moenjodaro-108221.jpg",
+   "author": "Junhi Han",
+   "licence": "CC BY-SA 3.0 igo"
+  },
+  {
+   "what": "The Great Bath. A 2.4m deep, 12m long, and 7m wide pool known as \"The Great Bath\" is located at the centre of the Citade",
+   "source": "https://commons.wikimedia.org/wiki/File:Great_bath_view_Mohenjodaro.JPG",
+   "author": "Saqib Qayyum",
+   "licence": "CC BY-SA 3.0"
+  },
+  {
+   "what": "Excavated ruins of Mohenjo-daro, with the Great Bath in the foreground and the granary mound in the background",
+   "source": "https://commons.wikimedia.org/wiki/File:Mohenjo-daro.jpg",
+   "author": "Saqib Qayyum",
+   "licence": "CC BY-SA 3.0"
+  }
+ ],
+ "youtube": {
+  "title": "Mohenjo-daro: The Ancient City of the Indus Valley #shorts",
+  "description": "Explore the ancient city of Mohenjo-daro, one of the world's oldest urban settlements. Discover its sophisticated engineering, planned layout, and UNESCO World Heritage status. Follow ORDELVA for more on ancient civilizations.\n\nSources:\n- https://en.wikipedia.org/wiki/Mohenjo-daro\n\nImage credits (Wikimedia Commons):\n- Junhi Han – CC BY-SA 3.0 igo – https://commons.wikimedia.org/wiki/File:Archaeological_Ruins_at_Moenjodaro-108221.jpg\n- Saqib Qayyum – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:Great_bath_view_Mohenjodaro.JPG\n- Saqib Qayyum – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:Mohenjo-daro.jpg\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Mohenjo-daro",
+   "ancient city",
+   "Indus Valley",
+   "UNESCO",
+   "history",
+   "civilization",
+   "archaeology",
+   "Pakistan"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "ANCIENT INDUS CITY",
+   "MOHENJO-DARO #SHOR"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Mohenjo-daro"
+}

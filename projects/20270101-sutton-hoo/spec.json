@@ -1,0 +1,209 @@
+{
+ "id": "20270101-sutton-hoo",
+ "format": "short",
+ "title": "Sutton Hoo",
+ "pillar": "history",
+ "voice": "bm_george",
+ "voice_lang": "en-gb",
+ "speed": 1.05,
+ "music": {
+  "mood": "mystery",
+  "seed": 922
+ },
+ "tail": 1.2,
+ "beats": [
+  {
+   "text": "In 1938, a ship burial was discovered at Sutton Hoo, Suffolk, England.",
+   "say": "nineteen thirty-eight",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20270101-sutton-hoo/media/ff2ac75aa2ba.jpg",
+    "credit": "Gary Todd from Xinzheng, China / CC0"
+   },
+   "sfx": []
+  },
+  {
+   "text": "The burial contained over 200 artefacts, including a gold helmet and a lyre, providing insights into Anglo-Saxon life.",
+   "say": "over two hundred artefacts",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20270101-sutton-hoo/media/73ea1ea317c7.jpg",
+    "credit": "Nilfanion / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Archaeologists believe it belonged to King Raedwald of East Anglia, a historical figure.",
+   "say": "King Raedwald of East Anglia",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20270101-sutton-hoo/media/72d7a05bce75.jpg",
+    "credit": "Geni / CC BY-SA 4.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The site also includes a second burial mound, excavated in 2000, revealing more of the Anglo-Saxon era.",
+   "say": "second burial mound",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20270101-sutton-hoo/media/7ede80251dd0.jpg",
+    "credit": "Sutton_Hoo_Burial_Mound.jpg: Geoff Dalli / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Sutton Hoo overlooks the River Deben, part of a trading network during the Anglo-Saxon period.",
+   "say": "River Deben",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20270101-sutton-hoo/media/0e65b15a1fa3.jpg",
+    "credit": "Alex Healing / CC BY 2.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "The site is managed by the National Trust, with artefacts on display for visitors to explore.",
+   "say": "National Trust",
+   "scene": {
+    "type": "image",
+    "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20270101-sutton-hoo/media/e491cd5d9615.jpg",
+    "credit": "Jononmac46 / CC BY-SA 3.0"
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "text": "Follow ORDELVA for more.",
+   "say": "more",
+   "scene": {
+    "type": "title",
+    "title": "MORE",
+    "subtitle": "FIND US ONLINE",
+    "bg": {
+     "type": "image",
+     "path": "/home/runner/work/ordelva-automation/ordelva-automation/projects/20270101-sutton-hoo/media/e491cd5d9615.jpg",
+     "note": false
+    }
+   },
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The burial contained over 200 artefacts, including a gold helmet and a lyre, providing insights into Anglo-Saxon life.",
+   "quote": "The artefacts found in the ship's burial chamber included a suite of dress fittings in gold and gems, a ceremonial helmet, a shield, a sword, a lyre, and silver plate from the Eastern Roman Empire.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sutton_Hoo"
+   ]
+  },
+  {
+   "claim": "Archaeologists believe it belonged to King Raedwald of East Anglia, a historical figure.",
+   "quote": "Scholars believe that Rædwald, the first king of the East Angles who was an actual historical figure, is the most likely person to have been buried in the ship.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sutton_Hoo"
+   ]
+  },
+  {
+   "claim": "The site also includes a second burial mound, excavated in 2000, revealing more of the Anglo-Saxon era.",
+   "quote": "A second burial ground, situated on a hill-spur about 500 m (1,600 ft) upstream of the first mound, was discovered and partially explored in 2000, during preliminary work for the construction of a new tourist visitor centre.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sutton_Hoo"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "what": "Narration voice",
+   "source": "Kokoro-82M (hexgrad) via kokoro-onnx",
+   "licence": "Apache-2.0"
+  },
+  {
+   "what": "Music and sound effects",
+   "source": "ordelva/audio.py (original)",
+   "licence": "Owned by channel"
+  },
+  {
+   "what": "Maps",
+   "source": "NOAA ETOPO + GLOBE land mask",
+   "licence": "Public domain"
+  },
+  {
+   "what": "Fonts",
+   "source": "Cinzel, Montserrat, Anton",
+   "licence": "SIL Open Font License 1.1"
+  },
+  {
+   "what": "Sutton Hoo Exhibit, British Museum, London, England, UK. Complete indexed photo collection at WorldHistoryPics.com.",
+   "source": "https://commons.wikimedia.org/wiki/File:Anglo-Saxon_Sword_Belt_End_Ornament_from_Sutton_Hoo_Burial,_625-630_AD.jpg",
+   "author": "Gary Todd from Xinzheng, China",
+   "licence": "CC0"
+  },
+  {
+   "what": "Relief map of England, UK.\nEquirectangular map projection on WGS 84 datum, with N/S stretched 170%\nGeographic limits:\n\nW",
+   "source": "https://commons.wikimedia.org/wiki/File:England_relief_location_map.jpg",
+   "author": "Nilfanion",
+   "licence": "CC BY-SA 3.0"
+  },
+  {
+   "what": "Sutton hoo Great_gold_buckle 1939,1010.1",
+   "source": "https://commons.wikimedia.org/wiki/File:Great_gold_buckle_sutton_hoo.JPG",
+   "author": "Geni",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "what": "Items from the Sutton Hoo Ship burial in the British Museum",
+   "source": "https://commons.wikimedia.org/wiki/File:Sutton_Hoo_(4)_(cropped).JPG",
+   "author": "Jononmac46",
+   "licence": "CC BY-SA 3.0"
+  },
+  {
+   "what": "Burial mound 2 at Sutton Hoo, Suffolk, UK. The photo was taken close to sunset on 21 June 2006 (day of the Summer Solsti",
+   "source": "https://commons.wikimedia.org/wiki/File:Sutton_Hoo_Burial_Mound_cleaned.jpg",
+   "author": "Sutton_Hoo_Burial_Mound.jpg: Geoff Dallimore\nderivative work: SilkTork (talk)",
+   "licence": "CC BY-SA 3.0"
+  },
+  {
+   "what": "Sutton Hoo burial site",
+   "source": "https://commons.wikimedia.org/wiki/File:Sutton_Hoo_burial_site.jpg",
+   "author": "Alex Healing",
+   "licence": "CC BY 2.0"
+  }
+ ],
+ "youtube": {
+  "title": "Sutton Hoo: Anglo-Saxon Treasures #shorts",
+  "description": "Explore the legendary Sutton Hoo ship burial, which yielded over 200 artefacts and provided insights into Anglo-Saxon life. Discover the site managed by the National Trust. #SuttonHoo #AngloSaxon #NationalTrust\n\nSources:\n- https://en.wikipedia.org/wiki/Sutton_Hoo\n\nImage credits (Wikimedia Commons):\n- Gary Todd from Xinzheng, China – CC0 – https://commons.wikimedia.org/wiki/File:Anglo-Saxon_Sword_Belt_End_Ornament_from_Sutton_Hoo_Burial,_625-630_AD.jpg\n- Nilfanion – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:England_relief_location_map.jpg\n- Geni – CC BY-SA 4.0 – https://commons.wikimedia.org/wiki/File:Great_gold_buckle_sutton_hoo.JPG\n- Jononmac46 – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:Sutton_Hoo_(4)_(cropped).JPG\n- Sutton_Hoo_Burial_Mound.jpg: Geoff Dallimore\nderivative work – CC BY-SA 3.0 – https://commons.wikimedia.org/wiki/File:Sutton_Hoo_Burial_Mound_cleaned.jpg\n- Alex Healing – CC BY 2.0 – https://commons.wikimedia.org/wiki/File:Sutton_Hoo_burial_site.jpg\n\nNarration: AI voice (Kokoro TTS). Music: original. Maps: NOAA ETOPO.",
+  "tags": [
+   "Sutton Hoo",
+   "Anglo-Saxon",
+   "National Trust",
+   "Archaeology",
+   "History",
+   "Burial Mound",
+   "Ship Burial",
+   "England",
+   "Suffolk"
+  ],
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "thumbnail": {
+  "lines": [
+   "SUTTON HOO, ENGLAN",
+   "ANGLO-SAXON TREASU"
+  ]
+ },
+ "source_url": "https://en.wikipedia.org/wiki/Sutton_Hoo"
+}

@@ -1,0 +1,28 @@
+{
+ "ok": false,
+ "problems": [
+  "number 200 in narration not found in sources"
+ ],
+ "details": [
+  {
+   "claim": "The burial contained over 200 artefacts, including a gold helmet and a lyre, providing insights into Anglo-Saxon life.",
+   "quote_found": true
+  },
+  {
+   "claim": "Archaeologists believe it belonged to King Raedwald of East Anglia, a historical figure.",
+   "quote_found": true
+  },
+  {
+   "claim": "The site also includes a second burial mound, excavated in 2000, revealing more of the Anglo-Saxon era.",
+   "quote_found": true
+  },
+  {
+   "number": "1938",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "extra_statement": "Sutton Hoo overlooks the River Deben, part of a trading network during the Anglo-Saxon period.",
+   "verdict": "SUPPORTED"
+  }
+ ]
+}

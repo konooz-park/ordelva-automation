@@ -1,0 +1,55 @@
+{
+ "ok": false,
+ "problems": [
+  "statement without source: Excavations from the 1920s onwards revealed the city's advanced engineering and layout. (The quote discusses the planned layout of Mohenjo-daro, including public baths, )",
+  "statement without source: Rediscovered in the 1920s, Mohenjo-daro was designated a UNESCO World Heritage Site in 1980. (The quote explicitly states that Mohenjo-daro was designated a UNESCO World Heri)",
+  "statement without source: Its planned layout and public baths hint at a highly organised society. (The quote describes the planned layout and public baths in Mohenjo-daro, which s)",
+  "statement without source: Fortifications, including guard towers, suggest Mohenjo-daro was a major administrative center. (The quote mentions that scholars have postulated Mohenjo-daro as an administrati)"
+ ],
+ "details": [
+  {
+   "claim": "Mohenjo-daro was built around 2500 BCE.",
+   "quote_found": true
+  },
+  {
+   "claim": "It was one of the largest cities of the ancient Indus Valley Civilisation.",
+   "quote_found": true
+  },
+  {
+   "claim": "Significant excavation has since been conducted at the site.",
+   "quote_found": true
+  },
+  {
+   "number": "40000",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "1920",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "number": "2.4",
+   "note": "in source text but not in a cited quote"
+  },
+  {
+   "extra_statement": "Mohenjo-daro, one of the world's oldest cities, thrived on the Indus River in what is now Pakistan.",
+   "verdict": "SUPPORTED"
+  },
+  {
+   "extra_statement": "Excavations from the 1920s onwards revealed the city's advanced engineering and layout.",
+   "verdict": null
+  },
+  {
+   "extra_statement": "Rediscovered in the 1920s, Mohenjo-daro was designated a UNESCO World Heritage Site in 1980.",
+   "verdict": null
+  },
+  {
+   "extra_statement": "Its planned layout and public baths hint at a highly organised society.",
+   "verdict": null
+  },
+  {
+   "extra_statement": "Fortifications, including guard towers, suggest Mohenjo-daro was a major administrative center.",
+   "verdict": null
+  }
+ ]
+}
